@@ -217,7 +217,10 @@ dasha_years = {
 # not sure if i use these or not; better leave them for now
 nak = 13 + (1 / 3)
 true_node = 11
+mean_node = 10
 rahu = 11
+# EphContext.node_type -> Swiss Ephemeris north-node body id (Rahu); Ketu is its antipode
+NODE_TYPES = {"true": true_node, "mean": mean_node}
 ketu = 10
 earth = 12
 calendardays = [

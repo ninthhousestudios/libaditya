@@ -82,6 +82,9 @@ class EphContext:
     cot_savana_day: bool = True # False option not yet implemented
     cot_planet_order: str = "vedic" # other option is "solar_system"
 
+    # lunar node model for Rahu and Ketu (appended last so positional construction keeps working)
+    node_type: str = "true" # "true" (osculating node) or "mean" (smoothed node)
+
     """
 
     # basic chart information
@@ -119,6 +122,23 @@ class EphContext:
     # if cot_savana_day is False, will use calendar days, so card changes at midnight local
     cot_savana_day: bool = True  # False option not yet implemented
     cot_planet_order: str = "vedic"  # other option is "solar_system"
+
+    # lunar node model for Rahu and Ketu: "true" follows the Moon's actual
+    # wobbling node, "mean" is the smoothed average node. Ketu is always the
+    # exact antipode of Rahu. Appended last so positional construction keeps
+    # working.
+    node_type: str = "true"
+
+    def __post_init__(self):
+        if self.node_type not in const.NODE_TYPES:
+            raise ValueError(
+                f"node_type must be one of {sorted(const.NODE_TYPES)}, "
+                f"not {self.node_type!r}"
+            )
+
+    def node_swe_id(self) -> int:
+        """Swiss Ephemeris body id of the north node (Rahu) for this context."""
+        return const.NODE_TYPES[self.node_type]
 
     # this is mostly used for pyhd
     # need to change the xx business

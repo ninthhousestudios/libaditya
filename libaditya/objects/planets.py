@@ -289,7 +289,7 @@ class Planet(CelestialObject, Longitude, PlanetBala):
                 return 5
             case swe.SATURN:
                 return 6
-            case swe.TRUE_NODE:
+            case swe.TRUE_NODE | swe.MEAN_NODE:
                 return 7
             case swe.URANUS:
                 return 9
@@ -718,7 +718,10 @@ class Moon(Planet, SWEFirstLast):
 
     def next_crossing_of_rahu(self) -> str:
         """
-        JulianDay of the next time Moon is conjunct true node Rahu
+        JulianDay of the next time the Moon crosses the ecliptic (latitude zero)
+
+        this is the physical crossing event, so it does not depend on
+        EphContext.node_type (a node model, true or mean, is not involved)
         """
         jd_cross, moon_longitude, moon_latitude = swe.mooncross_node_ut(
             self.context.timeJD.jd_number()
@@ -1406,7 +1409,8 @@ class Saturn(Planet):
 
 class Rahu(Planet):
     def __init__(self, context=EphContext(), master=None):
-        super().__init__(swe.TRUE_NODE, context, master)
+        # true or mean node, chosen by EphContext.node_type
+        super().__init__(context.node_swe_id(), context, master)
         self.planet_name = const.names[context.names_type]["planets"][10]
         self._id = "Rahu"
 
@@ -1440,7 +1444,8 @@ class Rahu(Planet):
 
 class Ketu(Planet):
     def __init__(self, context=EphContext(), master=None):
-        super().__init__(swe.TRUE_NODE, context, master)
+        # Rahu's Swiss id (true or mean node, per EphContext.node_type); Ketu is its antipode
+        super().__init__(context.node_swe_id(), context, master)
         self.planet_name = const.names[context.names_type]["planets"][11]
         self._id = "Ketu"
 
