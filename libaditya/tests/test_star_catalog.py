@@ -64,6 +64,15 @@ def test_spica_is_the_same_star_by_every_name(name):
     assert star._declination == pytest.approx(-11.161, abs=0.5)
 
 
+def test_polaris_is_in_the_catalog():
+    ids = {fields[0]: fields[1] for _, fields in catalog()}
+    assert ids.get("Polaris") == "alfUMi"
+    by_id = FixedStar("alfUMi")
+    polaris = FixedStar("Polaris", by_id.context)
+    assert polaris.swe_id().lstrip(",") == "alfUMi"
+    assert (polaris.long, polaris.lat) == (by_id.long, by_id.lat)
+
+
 @pytest.mark.parametrize(
     "name, swe_builtin_id, catalog_id, magnitude",
     [

@@ -2,6 +2,8 @@
 
 This directory contains `sefstars.txt`, a fixed star data file for the Swiss Ephemeris (`swe_fixstar()` / `swe_fixstar2()`), and `make_swe_stars.py`, the script that generates it from SIMBAD data.
 
+The catalog libaditya reads is `../ephe/sefstars.txt`, not the copy in this directory, which is older and has fewer names. It is copied from the Ephemeris Dashboard's `assets/ephe/sefstars.txt`; make catalog corrections there too, or the next copy will undo them.
+
 ## sefstars.txt format
 
 The stock Swiss Ephemeris `sefstars.txt` stores one data line per star, with the long-form name (e.g., "Alpha Tauri") as the lookup key. To find a star by its traditional name ("Aldebaran") or HIP number, you need to already know the Bayer designation convention.
