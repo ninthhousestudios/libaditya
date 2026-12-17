@@ -102,6 +102,7 @@ def reduce_context(ctx, recurse):
             "sign_names": ctx.sign_names,
             "cot_savana_day": ctx.cot_savana_day,
             "cot_planet_order": ctx.cot_planet_order,
+            "node_type": ctx.node_type,
         }
     )
 

@@ -21,6 +21,7 @@
         "utcoffset": -5.0
       },
       "name": "nyc",
+      "node_type": "true",
       "rashi_aspects": "quadrant",
       "rashi_temporary_friendships": true,
       "sign_names": "adityas",

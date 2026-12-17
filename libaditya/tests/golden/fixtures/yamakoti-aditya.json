@@ -21,6 +21,7 @@
         "utcoffset": 12.0
       },
       "name": "yamakoti",
+      "node_type": "true",
       "rashi_aspects": "quadrant",
       "rashi_temporary_friendships": true,
       "sign_names": "adityas",

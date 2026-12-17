@@ -23,6 +23,7 @@
         "utcoffset": 0.0
       },
       "name": "reykjavik",
+      "node_type": "true",
       "rashi_aspects": "quadrant",
       "rashi_temporary_friendships": true,
       "sign_names": "zodiac",
