@@ -174,7 +174,7 @@ class Longitude:
         return float of rahus "ecliptic_longitude"
         """
         if self.context.sysflg == const.DRAC:
-            return swe.calc_ut(self.jd, swe.TRUE_NODE)[0][0]
+            return swe.calc_ut(self.jd, self.context.node_swe_id())[0][0]
         else:
             return 0
 

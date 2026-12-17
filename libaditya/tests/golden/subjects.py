@@ -270,6 +270,16 @@ def cases() -> list[Case]:
             "tropical",
             context_overrides={"sysflg": const.TOPO},
         ),
+        # mean lunar node (EphContext.node_type): Rahu and Ketu, what derives from
+        # them (nakshatra, vargas, bodygraph). Every other case keeps the default
+        # true node.
+        Case(
+            "nyc-aditya-meannode",
+            s["nyc"],
+            "aditya",
+            context_overrides={"node_type": "mean"},
+            extra_views=("vedic_derived", "feature_modules"),
+        ),
         # representative ayanamsa set: 1 Lahiri, 3 Raman, 5 Krishnamurti,
         # 27 True Citra (sidereal() default), 36 GAL_CENT_MULA_WILHELM (the code
         # aditya's 98 internally maps signs to), 97 true-sidereal, 98 aditya-default.
