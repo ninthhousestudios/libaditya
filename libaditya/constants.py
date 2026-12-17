@@ -50,6 +50,7 @@ HELIO = swe.FLG_HELCTR
 BARY = swe.FLG_BARYCTR
 SID = swe.FLG_SIDEREAL
 TOPO = swe.FLG_TOPOCTR
+# draconic is not a swe flag: never pass it to swe, use EphContext.swe_sysflg()
 DRAC = -8
 
 

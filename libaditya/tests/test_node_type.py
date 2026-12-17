@@ -176,11 +176,10 @@ def test_mean_nakshatra_follows_the_mean_longitude():
 
 
 def test_get_rahu_follows_node_type():
-    """Longitude.get_rahu reads the context's node.
+    """Longitude.get_rahu is the node a draconic chart is measured from.
 
-    It only answers in a draconic context, hence draconic() here. This says
-    nothing about draconic positions: Chart.draconic() does not use get_rahu and
-    currently returns tropical longitudes whatever the node_type.
+    It is 0 in every other system, hence draconic() here. The draconic positions
+    themselves are tested in test_draconic.py.
     """
     mean = Chart(_context(node_type="mean")).draconic().rashi().planets().sun()
     true = Chart(_context()).draconic().rashi().planets().sun()

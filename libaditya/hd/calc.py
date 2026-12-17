@@ -28,7 +28,9 @@ def unconscious_context(context=EphContext()):
     """
     return an EphContext where the time is the hd unconscious "design" date, 88 degrees of the Sun's motion before the conscious "personality" date, i.e., the birth date and time
     """
-    sun = Sun(context)
+    # swe_sysflg: a draconic chart has the same design date as the tropical one; searched
+    # in draconic longitude, the moving node would put it days off
+    sun = Sun(replace(context, sysflg=context.swe_sysflg()))
     sought_longitude = (sun.ecliptic_longitude() - 88) % 360
 
     # go back before 88 degrees
@@ -46,7 +48,9 @@ def dream_context(context=EphContext()):
     """
     return an EphContext where the time is the hd unconscious "design" date, 88 degrees of the Sun's motion before the conscious "personality" date, i.e., the birth date and time
     """
-    moon = Moon(context)
+    # swe_sysflg: a draconic chart has the same dream date as the tropical one; searched
+    # in draconic longitude, the moving node would put it hours off
+    moon = Moon(replace(context, sysflg=context.swe_sysflg()))
     sought_longitude = (moon.ecliptic_longitude() - 88) % 360
 
     # go back before 88 degrees

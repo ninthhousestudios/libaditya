@@ -18,6 +18,8 @@
 #    You should have received a copy of the GNU Affero General Public License
 #    along with libaditya.  If not, see <https://www.gnu.org/licenses/>.
 
+from dataclasses import replace
+
 from libaditya.objects import EphContext, Sun
 
 
@@ -41,8 +43,10 @@ class Returns:
         """
         if year == None:
             year = int(self.context.timeJD.current_age())
-        context = self.context
-        original_sun = self.planets().sun()
+        # swe_sysflg: a draconic chart returns when the tropical one does. The Sun comes
+        # back to its draconic longitude every 346.6 days, which are not years of life
+        context = replace(self.context, sysflg=self.context.swe_sysflg())
+        original_sun = Sun(context)
         return_longitude = original_sun.ecliptic_longitude()
         while year > 0:
             this_sun = Sun(context)
@@ -51,4 +55,4 @@ class Returns:
             next_sun = this_sun.ingress(return_longitude)
             context = next_sun.context
             year -= 1
-        return self.master._new_context(context)
+        return self.master._new_context(replace(context, sysflg=self.context.sysflg))

@@ -438,6 +438,14 @@ def vedanga_ecliptic_aval(jd):
     return 360.0 - (solequ + 5 * naksize)
 
 
+def shift_coords(coords, offset):
+    """coords as swe returns them, with offset added to the longitude only.
+
+    Speeds stay those of the frame the coords were calculated in.
+    """
+    return ((coords[0] + offset) % 360.0, *coords[1:])
+
+
 def set_swe_true_sidereal_ayanamsa():
     """
     this is used by calling TheStars.set_true_sidereal_hd_ayanamsa()

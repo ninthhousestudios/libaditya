@@ -207,11 +207,6 @@ the nakshatra information in a dictionary in constants.py
 
 
 #
-something way off with draconic coordinates. i wish it worked. try later
-restructure entire way of doing draconic
-
-
-#
 fix next_vara
     it basically works. it is just that sometimes if it is literally at the
 beginning of the vara, it will say the vara that is beginning, not the next one

@@ -23,6 +23,7 @@ from enum import Enum
 
 from .julian_day import JulianDay
 from .location import Location
+from libaditya import _swe as swe
 from libaditya import constants as const
 from libaditya.hd import constants as hdc
 
@@ -139,6 +140,27 @@ class EphContext:
     def node_swe_id(self) -> int:
         """Swiss Ephemeris body id of the north node (Rahu) for this context."""
         return const.NODE_TYPES[self.node_type]
+
+    def swe_sysflg(self) -> int:
+        """
+        sysflg as Swiss Ephemeris flags: the only form of it to pass to swe
+
+        draconic is our own code, not a swe flag; its positions are calculated
+        tropical and then measured from the node (see draconic_node)
+        """
+        return const.TROP if self.sysflg == const.DRAC else self.sysflg
+
+    def draconic_node(self) -> float:
+        """
+        tropical longitude of the point this context measures longitudes from:
+        the north node if it is draconic, 0 in every other system
+        """
+        if self.sysflg != const.DRAC:
+            return 0.0
+        # same flags as Planet.init_coords, so that Rahu comes out at exactly 0
+        return swe.calc_ut(
+            self.timeJD.jd_number(), self.node_swe_id(), const.TROP | swe.FLG_SPEED
+        )[0][0]
 
     # this is mostly used for pyhd
     # need to change the xx business

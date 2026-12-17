@@ -24,6 +24,7 @@ from .longitude import Longitude
 from .context import EphContext
 
 from libaditya import constants as const
+from libaditya import utils
 from libaditya.custom_ayanamsa import apply_sid_mode
 
 
@@ -190,7 +191,8 @@ class Cusps:
         cusps will be a 12-tuple with cusps 1-12
         """
         flag = 0
-        vedanga = False
+        # added to the tropical cusps, for frames swe does not have
+        offset = None
         # Sidereal iff the SIDEREAL flag is present: plain sidereal or
         # sidereal+topocentric — same discriminator as Planet.init_coords. The old
         # test (== FLG_SIDEREAL or == FLG_TOPOCTR) wrongly siderealized pure
@@ -204,35 +206,37 @@ class Cusps:
                 # TROPICAL cusps (flag stays 0) and apply the ecliptic solstice offset
                 # below, matching the planet path and the nakshatra frame
                 # (SPEC-KUTA-AYA-001 3.3).
-                vedanga = True
+                offset = utils.vedanga_ecliptic_aval(self.jd)
             elif self.ayanamsa == 98:
                 flag = swe.FLG_SIDEREAL
                 swe.set_sid_mode(36)
             else:
                 flag = swe.FLG_SIDEREAL
                 apply_sid_mode(self.ayanamsa)
+        elif self.system == const.DRAC:
+            offset = -self.context.draconic_node()
         cusps, ascmc, speeds, ascmcspeeds = swe.houses_ex2(
             self.jd, self.location.lat, self.location.long, self.hsys, flag
         )
-        if vedanga:
-            from libaditya import utils
-
-            aval = utils.vedanga_ecliptic_aval(self.jd)
-            cusps = tuple((c + aval) % 360.0 for c in cusps)
-            # Shift every ecliptic-longitude ascmc entry into the Vedanga frame
+        if offset is not None:
+            cusps = tuple((c + offset) % 360.0 for c in cusps)
+            # Shift every ecliptic-longitude ascmc entry into the same frame
             # (0=Asc, 1=MC, 3=Vertex, 4=equatorial asc, 5/6=co-ascendants,
             # 7=polar asc). ARMC (index 2, used as self._armc) is sidereal time in
             # degrees, not an ecliptic longitude — leave it untouched.
             ascmc = tuple(
-                v if i == 2 else (v + aval) % 360.0 for i, v in enumerate(ascmc)
+                v if i == 2 else (v + offset) % 360.0 for i, v in enumerate(ascmc)
             )
             if self.hsys == b"W":
                 # Whole Sign cusps are sign boundaries of the frame they are in.
-                # Shifting the tropical ones by aval leaves them aval degrees
+                # Shifting the tropical ones leaves them partway
                 # into a sign, and cusp 1 can land in the sign before the
                 # Ascendant's: rebuild them from the shifted Ascendant.
                 first = (ascmc[0] // 30.0) * 30.0
                 cusps = tuple((first + 30.0 * n) % 360.0 for n in range(12))
+            elif self.hsys == b"N":
+                # house 1 is the first sign of the frame, whatever the Ascendant
+                cusps = tuple(30.0 * n for n in range(12))
         retcusps = []
         for n, cusp in enumerate(cusps):
             retcusps.append(

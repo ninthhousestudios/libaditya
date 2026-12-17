@@ -253,6 +253,13 @@ class Chart(API):
 
         sysflg=const.DRAC
 
+        draconic longitude = tropical longitude - tropical longitude of the north node,
+        so Rahu is at 0 and Ketu at 180. The node is the one node_type names ("true" or "mean")
+
+        only longitudes (and so signs, houses and vargas) are draconic. Speeds and retrogrades,
+        latitude, right ascension, declination, rise/set and nakshatras are those of the
+        tropical chart. The circle stays as it is in this context
+
         **kwargs can take any keyword argument that can be used for EphContext
         so if you want to change the ayanamsa, pass Chart.aditya(ayanamsa=27) and it will give you a new chart for that
         """

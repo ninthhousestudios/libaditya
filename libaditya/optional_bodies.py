@@ -48,11 +48,7 @@ class AdditionalBody(Planet):
 
 def calculate_body(name, context, master=None):
     body = BODY_BY_NAME[name]
-    if (
-        name == "Lilith"
-        and context.sysflg >= 0
-        and context.sysflg & (swe.FLG_HELCTR | swe.FLG_BARYCTR)
-    ):
+    if name == "Lilith" and context.swe_sysflg() & (swe.FLG_HELCTR | swe.FLG_BARYCTR):
         raise BodyUnavailable(
             "Black Moon Lilith requires a geocentric or topocentric chart."
         )

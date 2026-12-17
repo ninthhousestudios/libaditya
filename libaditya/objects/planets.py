@@ -70,7 +70,7 @@ class Planet(CelestialObject, Longitude, PlanetBala):
         self.jd = self.timeJD.jd
         self._ayanamsa = self.context.ayanamsa
         self.system = self.context.sysflg
-        self.sysflg = self.system | swe.FLG_SPEED
+        self.sysflg = self.context.swe_sysflg() | swe.FLG_SPEED
         self.sysflgstr = const.sysflgstr(context.sysflg)
         # if a longitude is passed, we are in a varga not equal to 1
         (
@@ -175,19 +175,18 @@ class Planet(CelestialObject, Longitude, PlanetBala):
             apply_sid_mode(self.ayanamsa())
         if self.system == const.TOPO or self.system == (const.SID | const.TOPO):
             swe.set_topo(loc[0], loc[1], loc[2])
-        # for draconic charts i choose -8 to indicate that system
-        # but swe doesnt accept that, so replace it if necessary
+        body = self.pnumber
         if (
             isinstance(self, Earth)
             and self.context.sysflg != const.HELIO
             and self.context.sysflg != const.BARY
         ):
-            return swe.calc_ut(
-                self.jd, swe.SUN, self.sysflg if self.sysflg >= 0 else 0
-            )[0]
-        return swe.calc_ut(
-            self.jd, self.pnumber, self.sysflg if self.sysflg >= 0 else 0
-        )[0]
+            body = swe.SUN
+        coords = swe.calc_ut(self.jd, body, self.sysflg)[0]
+        if self.system == const.DRAC:
+            # speeds stay tropical, so retrogrades (Rahu's too) are the usual ones
+            return utils.shift_coords(coords, -self.context.draconic_node())
+        return coords
 
     def _vedanga_coords(self, loc):
         """Tropical calc + Vedanga ecliptic solstice offset (ayanamsa 99/100).
@@ -199,17 +198,16 @@ class Planet(CelestialObject, Longitude, PlanetBala):
         if self.system == const.TOPO or self.system == (const.SID | const.TOPO):
             swe.set_topo(loc[0], loc[1], loc[2])
         aval = utils.vedanga_ecliptic_aval(self.jd)
-        trop_flg = self.sysflg & ~swe.FLG_SIDEREAL if self.sysflg >= 0 else 0
+        trop_flg = self.sysflg & ~swe.FLG_SIDEREAL
         if (
             isinstance(self, Earth)
             and self.context.sysflg != const.HELIO
             and self.context.sysflg != const.BARY
         ):
-            coords = list(swe.calc_ut(self.jd, swe.SUN, trop_flg)[0])
+            coords = swe.calc_ut(self.jd, swe.SUN, trop_flg)[0]
         else:
-            coords = list(swe.calc_ut(self.jd, self.pnumber, trop_flg)[0])
-        coords[0] = (coords[0] + aval) % 360.0
-        return coords
+            coords = swe.calc_ut(self.jd, self.pnumber, trop_flg)[0]
+        return utils.shift_coords(coords, aval)
 
     def name(self) -> str:
         return self.planet_name + self.retrostr()
@@ -607,7 +605,12 @@ class Sun(Planet):
             )
         # difference between current longitude and desired longitude
         diff = self.degrees_apart(next_long)
-        shift_factor = diff * self.lowest_daily_speed()
+        # days per degree: has to fall short of next_long, or the search goes around
+        # again. the sun gains up to 1.28 degrees a day on the true node
+        days_per_degree = (
+            0.75 if self.system == const.DRAC else self.lowest_daily_speed()
+        )
+        shift_factor = diff * days_per_degree
         return Sun(
             replace(self.context, timeJD=self.timeJD.shift("f", "days", shift_factor))
         ).ingress(next_long)

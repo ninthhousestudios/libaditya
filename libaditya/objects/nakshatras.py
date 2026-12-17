@@ -30,7 +30,9 @@ class Nakshatra:
         self._occupant = occupant
         self.context = occupant.context
         self.timeJD = occupant.timeJD
-        self.base_long = self._occupant.ecliptic_longitude()
+        # nakshatras belong to the real sky: in a draconic chart they come from the
+        # tropical longitude, not from the one measured from the node
+        self.base_long = self._occupant.undraconic_longitude()
         self.ayanamsa = self.context.ayanamsa
         self._naksize = 360 / 28 if self.ayanamsa == 101 else 13 + (1 / 3)
         # ashlong means the number of degrees from ashvini; in most cases, the sidereal longitude

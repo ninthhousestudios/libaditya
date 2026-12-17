@@ -177,7 +177,7 @@ class Rashi(
         lat = self.context.location.latitude()
         eo = self.context.timeJD.ecliptic_obliquity()
         planet = self.planets()[planet]
-        planet_coords = (planet.ecliptic_longitude(), planet.latitude())
+        planet_coords = (planet.undraconic_longitude(), planet.latitude())
         if hsys == None:
             hsys = self.context.hsys
         return swe.house_pos(armc, lat, eo, planet_coords, hsys.encode())

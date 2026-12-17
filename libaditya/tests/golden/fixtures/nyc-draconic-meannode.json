@@ -1,0 +1,3410 @@
+{
+  "meta": {
+    "case": "nyc-draconic-meannode",
+    "config": "draconic",
+    "config_kwargs": {},
+    "context": {
+      "amsha": 1,
+      "ayanamsa": 98,
+      "circle": {
+        "__enum__": "Circle.ADITYA"
+      },
+      "cot_planet_order": "vedic",
+      "cot_savana_day": true,
+      "hsys": "C",
+      "location": {
+        "alt": 10.0,
+        "lat": 40.7128,
+        "long": -74.006,
+        "placename": "New York",
+        "planet": "Earth",
+        "utcoffset": -5.0
+      },
+      "name": "nyc",
+      "node_type": "mean",
+      "rashi_aspects": "quadrant",
+      "rashi_temporary_friendships": true,
+      "sign_names": "adityas",
+      "sysflg": -8,
+      "timeJD": {
+        "datetime": [
+          1990,
+          2,
+          13,
+          22.5
+        ],
+        "jd": 2447936.4375,
+        "utcoffset": -5.0
+      }
+    },
+    "context_overrides": {
+      "node_type": "mean"
+    },
+    "subject": "nyc"
+  },
+  "schema": 1,
+  "snapshot": {
+    "ephemeris": {
+      "obliquity": 23.442487263923848
+    },
+    "panchanga": {
+      "karana": "balava",
+      "karana_elapsed": 5.963272097415839,
+      "karana_index": [
+        18,
+        1
+      ],
+      "karana_number": 37.99387868290264,
+      "karana_remaining": 0.03672790258416114,
+      "moonrise": {
+        "datetime": [
+          1990,
+          2,
+          14,
+          2.6043500639498234
+        ],
+        "jd": 2447936.608514586,
+        "utcoffset": -5.0
+      },
+      "moonset": {
+        "datetime": [
+          1990,
+          2,
+          14,
+          14.12167938798666
+        ],
+        "jd": 2447937.088403308,
+        "utcoffset": -5.0
+      },
+      "nakshatra": "hasta",
+      "sunrise": {
+        "datetime": [
+          1990,
+          2,
+          14,
+          11.93505384027958
+        ],
+        "jd": 2447936.99729391,
+        "utcoffset": -5.0
+      },
+      "sunset": {
+        "datetime": [
+          1990,
+          2,
+          14,
+          22.41454568132758
+        ],
+        "jd": 2447937.4339394034,
+        "utcoffset": -5.0
+      },
+      "tithi": 19,
+      "tithi_elapsed": 11.963272097415839,
+      "tithi_number": 19,
+      "tithi_remaining": 0.03672790258416114,
+      "tithi_type": "ṛkta",
+      "vara": "maṅgalavāra",
+      "yoga_elapsed": 11.55179882264425,
+      "yoga_index": 8,
+      "yoga_name": "śula",
+      "yoga_raw": 8.866384911698319,
+      "yoga_remaining": 1.7815345106890845
+    },
+    "rashi": {
+      "armc": 47.18781786723193,
+      "ascmc": [
+        190.07024758585285,
+        93.50235135918666,
+        47.18781786723193,
+        331.09222377636394,
+        178.58691602648628,
+        159.8125752918598,
+        192.96087461025755,
+        339.8125752918598
+      ],
+      "ascmc_speed": [
+        282.5795922571326,
+        357.3076730409705,
+        360.98564733498665,
+        412.3668819698758,
+        362.0238515249701,
+        421.0933999174369,
+        259.0817646523313,
+        421.0933999174369
+      ],
+      "cusps": [
+        {
+          "amsha_index": 6,
+          "amsha_longitude": 190.07024758585285,
+          "daily_speed": 282.5795922571326,
+          "ecliptic_index": 6,
+          "ecliptic_longitude": 190.07024758585285,
+          "nakshatra": {
+            "ashvini_longitude": 128.85385552713973,
+            "ayanamsa": 98,
+            "base_longitude": 146.20536991827066,
+            "index": 9,
+            "naksize": 13.333333333333334,
+            "name": "Magha",
+            "pada": 3
+          },
+          "number": 1,
+          "sign": 8,
+          "sign_name": "viṣṇu"
+        },
+        {
+          "amsha_index": 7,
+          "amsha_longitude": 219.22940302629604,
+          "daily_speed": 303.261814310454,
+          "ecliptic_index": 7,
+          "ecliptic_longitude": 219.22940302629604,
+          "nakshatra": {
+            "ashvini_longitude": 156.15200312236126,
+            "ayanamsa": 98,
+            "base_longitude": 175.36452535871376,
+            "index": 11,
+            "naksize": 13.333333333333334,
+            "name": "U. Phalguni",
+            "pada": 3
+          },
+          "number": 2,
+          "sign": 9,
+          "sign_name": "aṃśu"
+        },
+        {
+          "amsha_index": 8,
+          "amsha_longitude": 246.08291526326852,
+          "daily_speed": 337.2495793091173,
+          "ecliptic_index": 8,
+          "ecliptic_longitude": 246.08291526326852,
+          "nakshatra": {
+            "ashvini_longitude": 180.94958844151418,
+            "ayanamsa": 98,
+            "base_longitude": 202.21803759568627,
+            "index": 13,
+            "naksize": 13.333333333333334,
+            "name": "Chitra",
+            "pada": 3
+          },
+          "number": 3,
+          "sign": 10,
+          "sign_name": "bhaga"
+        },
+        {
+          "amsha_index": 9,
+          "amsha_longitude": 273.5023513591866,
+          "daily_speed": 357.3076730409705,
+          "ecliptic_index": 9,
+          "ecliptic_longitude": 273.5023513591866,
+          "nakshatra": {
+            "ashvini_longitude": 207.5941505160223,
+            "ayanamsa": 98,
+            "base_longitude": 229.63747369160433,
+            "index": 15,
+            "naksize": 13.333333333333334,
+            "name": "Vishakha",
+            "pada": 3
+          },
+          "number": 4,
+          "sign": 11,
+          "sign_name": "pūṣā"
+        },
+        {
+          "amsha_index": 10,
+          "amsha_longitude": 304.00737881407247,
+          "daily_speed": 342.65876182408795,
+          "ecliptic_index": 10,
+          "ecliptic_longitude": 304.00737881407247,
+          "nakshatra": {
+            "ashvini_longitude": 239.68174432055372,
+            "ayanamsa": 98,
+            "base_longitude": 260.1425011464903,
+            "index": 17,
+            "naksize": 13.333333333333334,
+            "name": "Jyeshtha",
+            "pada": 4
+          },
+          "number": 5,
+          "sign": 12,
+          "sign_name": "parjanya"
+        },
+        {
+          "amsha_index": 11,
+          "amsha_longitude": 337.442944379208,
+          "daily_speed": 301.2771840003659,
+          "ecliptic_index": 11,
+          "ecliptic_longitude": 337.442944379208,
+          "nakshatra": {
+            "ashvini_longitude": 275.84665346120056,
+            "ayanamsa": 98,
+            "base_longitude": 293.57806671162575,
+            "index": 20,
+            "naksize": 13.333333333333334,
+            "name": "U. Ashadha",
+            "pada": 3
+          },
+          "number": 6,
+          "sign": 1,
+          "sign_name": "dhātā"
+        },
+        {
+          "amsha_index": 0,
+          "amsha_longitude": 10.070247585852883,
+          "daily_speed": 282.5795922571326,
+          "ecliptic_index": 0,
+          "ecliptic_longitude": 10.070247585852883,
+          "nakshatra": {
+            "ashvini_longitude": 308.8538555271397,
+            "ayanamsa": 98,
+            "base_longitude": 326.20536991827066,
+            "index": 23,
+            "naksize": 13.333333333333334,
+            "name": "Shatabhisha",
+            "pada": 1
+          },
+          "number": 7,
+          "sign": 2,
+          "sign_name": "aryamā"
+        },
+        {
+          "amsha_index": 1,
+          "amsha_longitude": 39.22940302629604,
+          "daily_speed": 303.261814310454,
+          "ecliptic_index": 1,
+          "ecliptic_longitude": 39.22940302629604,
+          "nakshatra": {
+            "ashvini_longitude": 336.15200312236135,
+            "ayanamsa": 98,
+            "base_longitude": 355.3645253587138,
+            "index": 25,
+            "naksize": 13.333333333333334,
+            "name": "U. Bhadrapada",
+            "pada": 1
+          },
+          "number": 8,
+          "sign": 3,
+          "sign_name": "mitra"
+        },
+        {
+          "amsha_index": 2,
+          "amsha_longitude": 66.08291526326849,
+          "daily_speed": 337.2495793091173,
+          "ecliptic_index": 2,
+          "ecliptic_longitude": 66.08291526326849,
+          "nakshatra": {
+            "ashvini_longitude": 0.9495884415141695,
+            "ayanamsa": 98,
+            "base_longitude": 22.21803759568627,
+            "index": 0,
+            "naksize": 13.333333333333334,
+            "name": "Ashvini",
+            "pada": 1
+          },
+          "number": 9,
+          "sign": 4,
+          "sign_name": "varuṇa"
+        },
+        {
+          "amsha_index": 3,
+          "amsha_longitude": 93.50235135918666,
+          "daily_speed": 357.3076730409705,
+          "ecliptic_index": 3,
+          "ecliptic_longitude": 93.50235135918666,
+          "nakshatra": {
+            "ashvini_longitude": 27.594150516022445,
+            "ayanamsa": 98,
+            "base_longitude": 49.63747369160444,
+            "index": 2,
+            "naksize": 13.333333333333334,
+            "name": "Krittika",
+            "pada": 1
+          },
+          "number": 10,
+          "sign": 5,
+          "sign_name": "indra"
+        },
+        {
+          "amsha_index": 4,
+          "amsha_longitude": 124.00737881407247,
+          "daily_speed": 342.65876182408795,
+          "ecliptic_index": 4,
+          "ecliptic_longitude": 124.00737881407247,
+          "nakshatra": {
+            "ashvini_longitude": 59.68174432055369,
+            "ayanamsa": 98,
+            "base_longitude": 80.14250114649025,
+            "index": 4,
+            "naksize": 13.333333333333334,
+            "name": "Mrigashira",
+            "pada": 2
+          },
+          "number": 11,
+          "sign": 6,
+          "sign_name": "vivasvān"
+        },
+        {
+          "amsha_index": 5,
+          "amsha_longitude": 157.44294437920797,
+          "daily_speed": 301.2771840003659,
+          "ecliptic_index": 5,
+          "ecliptic_longitude": 157.44294437920797,
+          "nakshatra": {
+            "ashvini_longitude": 95.8466534612006,
+            "ayanamsa": 98,
+            "base_longitude": 113.57806671162575,
+            "index": 7,
+            "naksize": 13.333333333333334,
+            "name": "Pushya",
+            "pada": 1
+          },
+          "number": 12,
+          "sign": 7,
+          "sign_name": "tvaṣṭā"
+        }
+      ],
+      "lagna_sign": 8,
+      "planets": {
+        "Chiron": {
+          "amsha": 1,
+          "amsha_index": 4,
+          "amsha_longitude": 145.06663082539487,
+          "ayanamsa_id": 98,
+          "declination": 15.816406896200883,
+          "dist": 10.50134909081371,
+          "dist_speed": 0.009576184920222941,
+          "ecliptic_index": 4,
+          "ecliptic_longitude": 145.06663082539487,
+          "equatorial_distance": 10.501349090813711,
+          "id": "Chiron",
+          "lat": -7.177787165709758,
+          "lat_speed": 0.00693306568111615,
+          "long": 145.06663082539487,
+          "long_speed": -0.04183325106427221,
+          "nakshatra": {
+            "ashvini_longitude": 81.96237441399262,
+            "ayanamsa": 98,
+            "base_longitude": 101.20175315781262,
+            "index": 6,
+            "naksize": 13.333333333333334,
+            "name": "Punarvasu",
+            "pada": 1
+          },
+          "pnumber": 15,
+          "retrograde": true,
+          "right_ascension": 101.5560417646995,
+          "sign": 6,
+          "sign_name": "vivasvān",
+          "sysflg": 256,
+          "system": -8
+        },
+        "Earth": {
+          "amsha": 1,
+          "amsha_index": 6,
+          "amsha_longitude": 188.82859800273155,
+          "ayanamsa_id": 98,
+          "declination": 0.0,
+          "dist": 0.9874845494693028,
+          "dist_speed": 0.00019744895382165412,
+          "ecliptic_index": 6,
+          "ecliptic_longitude": 188.82859800273155,
+          "equatorial_distance": 0.0,
+          "id": "Earth",
+          "lat": -0.00013249933476306355,
+          "lat_speed": -1.910329435140659e-05,
+          "long": 188.82859800273155,
+          "long_speed": 1.0103223799531786,
+          "nakshatra": {
+            "ashvini_longitude": 340.4063326492931,
+            "ayanamsa": 98,
+            "base_longitude": 144.96372033514933,
+            "index": 25,
+            "naksize": 13.333333333333334,
+            "name": "U. Bhadrapada",
+            "pada": 3
+          },
+          "pnumber": 14,
+          "retrograde": false,
+          "right_ascension": 0.0,
+          "sign": 8,
+          "sign_name": "viṣṇu",
+          "sysflg": 256,
+          "system": -8
+        },
+        "Jupiter": {
+          "amsha": 1,
+          "amsha_index": 4,
+          "amsha_longitude": 134.86993216790069,
+          "ayanamsa_id": 98,
+          "declination": 23.425732172119336,
+          "dist": 4.523656798959688,
+          "dist_speed": 0.013145788324086511,
+          "ecliptic_index": 4,
+          "ecliptic_longitude": 134.86993216790069,
+          "equatorial_distance": 4.5236567989596885,
+          "id": "Jupiter",
+          "lat": -0.01293322474097223,
+          "lat_speed": 0.002218111707744163,
+          "long": 134.86993216790069,
+          "long_speed": -0.0361793951910477,
+          "nakshatra": {
+            "ashvini_longitude": 71.50167948305068,
+            "ayanamsa": 98,
+            "base_longitude": 91.00505450031847,
+            "index": 5,
+            "naksize": 13.333333333333334,
+            "name": "Ardra",
+            "pada": 2
+          },
+          "pnumber": 5,
+          "retrograde": true,
+          "right_ascension": 91.09534683375756,
+          "sign": 6,
+          "sign_name": "vivasvān",
+          "sysflg": 256,
+          "system": -8
+        },
+        "Ketu": {
+          "amsha": 1,
+          "amsha_index": 6,
+          "amsha_longitude": 180.0,
+          "ayanamsa_id": 98,
+          "declination": 16.002489560852815,
+          "dist": 0.0025695552897999903,
+          "dist_speed": 0.0,
+          "ecliptic_index": 6,
+          "ecliptic_longitude": 180.0,
+          "equatorial_distance": 0.0025695552897999903,
+          "id": "Ketu",
+          "lat": 0.0,
+          "lat_speed": 0.0,
+          "long": 180.0,
+          "long_speed": -0.05298306245766343,
+          "nakshatra": {
+            "ashvini_longitude": 119.00020199777919,
+            "ayanamsa": 98,
+            "base_longitude": 136.13512233241778,
+            "index": 8,
+            "naksize": 13.333333333333334,
+            "name": "Ashlesha",
+            "pada": 4
+          },
+          "pnumber": 10,
+          "retrograde": true,
+          "right_ascension": 138.59386934848607,
+          "sign": 8,
+          "sign_name": "viṣṇu",
+          "sysflg": 256,
+          "system": -8
+        },
+        "Mars": {
+          "amsha": 1,
+          "amsha_index": 10,
+          "amsha_longitude": 324.9766023931855,
+          "ayanamsa_id": 98,
+          "declination": -23.533275894165314,
+          "dist": 2.0368418019359122,
+          "dist_speed": -0.006566587881450017,
+          "ecliptic_index": 10,
+          "ecliptic_longitude": 324.9766023931855,
+          "equatorial_distance": 2.036841801935912,
+          "id": "Mars",
+          "lat": -0.5576757760470686,
+          "lat_speed": -0.013051978188201386,
+          "long": 324.9766023931855,
+          "long_speed": 0.7281463931182067,
+          "nakshatra": {
+            "ashvini_longitude": 262.5401706909412,
+            "ayanamsa": 98,
+            "base_longitude": 281.11172472560327,
+            "index": 19,
+            "naksize": 13.333333333333334,
+            "name": "P. Ashadha",
+            "pada": 3
+          },
+          "pnumber": 4,
+          "retrograde": false,
+          "right_ascension": 282.13383804164806,
+          "sign": 12,
+          "sign_name": "parjanya",
+          "sysflg": 256,
+          "system": -8
+        },
+        "Mercury": {
+          "amsha": 1,
+          "amsha_index": 11,
+          "amsha_longitude": 346.4472490232053,
+          "ayanamsa_id": 98,
+          "declination": -20.521801365455183,
+          "dist": 1.186720106445547,
+          "dist_speed": 0.012121139217060107,
+          "ecliptic_index": 11,
+          "ecliptic_longitude": 346.4472490232053,
+          "equatorial_distance": 1.186720106445547,
+          "id": "Mercury",
+          "lat": -0.961381499971826,
+          "lat_speed": -0.11608343664668042,
+          "long": 346.4472490232053,
+          "long_speed": 1.3866794691033126,
+          "nakshatra": {
+            "ashvini_longitude": 285.50042430265654,
+            "ayanamsa": 98,
+            "base_longitude": 302.5823713556231,
+            "index": 21,
+            "naksize": 13.333333333333334,
+            "name": "Shravana",
+            "pada": 2
+          },
+          "pnumber": 2,
+          "retrograde": false,
+          "right_ascension": 305.0940916533634,
+          "sign": 1,
+          "sign_name": "dhātā",
+          "sysflg": 256,
+          "system": -8
+        },
+        "Moon": {
+          "amsha": 1,
+          "amsha_index": 7,
+          "amsha_longitude": 236.7918701001474,
+          "ayanamsa_id": 98,
+          "declination": -9.156119208575,
+          "dist": 0.0026768891198923543,
+          "dist_speed": 1.921039794667383e-05,
+          "ecliptic_index": 7,
+          "ecliptic_longitude": 236.7918701001474,
+          "equatorial_distance": 0.002676889119892354,
+          "id": "Moon",
+          "lat": -4.400182759438505,
+          "lat_speed": -0.6149324500970177,
+          "long": 236.7918701001474,
+          "long_speed": 12.135987928696204,
+          "nakshatra": {
+            "ashvini_longitude": 170.5643912735838,
+            "ayanamsa": 98,
+            "base_longitude": 192.92699243256516,
+            "index": 12,
+            "naksize": 13.333333333333334,
+            "name": "Hasta",
+            "pada": 4
+          },
+          "pnumber": 1,
+          "retrograde": false,
+          "right_ascension": 190.15805862429067,
+          "sign": 9,
+          "sign_name": "aṃśu",
+          "sysflg": 256,
+          "system": -8
+        },
+        "Neptune": {
+          "amsha": 1,
+          "amsha_index": 10,
+          "amsha_longitude": 327.44154570832785,
+          "ayanamsa_id": 98,
+          "declination": -21.90707934921841,
+          "dist": 30.943144749194627,
+          "dist_speed": -0.01127826077353878,
+          "ecliptic_index": 10,
+          "ecliptic_longitude": 327.44154570832785,
+          "equatorial_distance": 30.94314474919463,
+          "id": "Neptune",
+          "lat": 0.8472950919336537,
+          "lat_speed": 0.00015495787630211564,
+          "long": 327.44154570832785,
+          "long_speed": 0.030279982308737463,
+          "nakshatra": {
+            "ashvini_longitude": 265.0607840786393,
+            "ayanamsa": 98,
+            "base_longitude": 283.57666804074563,
+            "index": 19,
+            "naksize": 13.333333333333334,
+            "name": "P. Ashadha",
+            "pada": 4
+          },
+          "pnumber": 8,
+          "retrograde": false,
+          "right_ascension": 284.6544514293462,
+          "sign": 12,
+          "sign_name": "parjanya",
+          "sysflg": 256,
+          "system": -8
+        },
+        "Pluto": {
+          "amsha": 1,
+          "amsha_index": 9,
+          "amsha_longitude": 271.6439899404862,
+          "ayanamsa_id": 98,
+          "declination": -2.1129041236895865,
+          "dist": 29.521493676416533,
+          "dist_speed": -0.016538611014629563,
+          "ecliptic_index": 9,
+          "ecliptic_longitude": 271.6439899404862,
+          "equatorial_distance": 29.52149367641653,
+          "id": "Pluto",
+          "lat": 15.610164166768078,
+          "lat_speed": 0.008100988810675877,
+          "long": 271.6439899404862,
+          "long_speed": 0.0031539569061241547,
+          "nakshatra": {
+            "ashvini_longitude": 210.04209400475514,
+            "ayanamsa": 98,
+            "base_longitude": 227.77911227290406,
+            "index": 15,
+            "naksize": 13.333333333333334,
+            "name": "Vishakha",
+            "pada": 4
+          },
+          "pnumber": 9,
+          "retrograde": false,
+          "right_ascension": 229.63576135546202,
+          "sign": 11,
+          "sign_name": "pūṣā",
+          "sysflg": 256,
+          "system": -8
+        },
+        "Rahu": {
+          "amsha": 1,
+          "amsha_index": 0,
+          "amsha_longitude": 0.0,
+          "ayanamsa_id": 98,
+          "declination": -16.002489560852815,
+          "dist": 0.0025695552897999903,
+          "dist_speed": 0.0,
+          "ecliptic_index": 0,
+          "ecliptic_longitude": 0.0,
+          "equatorial_distance": 0.0025695552897999903,
+          "id": "Rahu",
+          "lat": 0.0,
+          "lat_speed": 0.0,
+          "long": 0.0,
+          "long_speed": -0.05298306245766343,
+          "nakshatra": {
+            "ashvini_longitude": 299.0002019977792,
+            "ayanamsa": 98,
+            "base_longitude": 316.1351223324178,
+            "index": 22,
+            "naksize": 13.333333333333334,
+            "name": "Danishtha",
+            "pada": 2
+          },
+          "pnumber": 10,
+          "retrograde": true,
+          "right_ascension": 318.59386934848607,
+          "sign": 2,
+          "sign_name": "aryamā",
+          "sysflg": 256,
+          "system": -8
+        },
+        "Saturn": {
+          "amsha": 1,
+          "amsha_index": 11,
+          "amsha_longitude": 334.4958775522854,
+          "ayanamsa_id": 98,
+          "declination": -21.61555478220749,
+          "dist": 10.823776922022885,
+          "dist_speed": -0.009427047583138538,
+          "ecliptic_index": 11,
+          "ecliptic_longitude": 334.4958775522854,
+          "equatorial_distance": 10.823776922022887,
+          "id": "Saturn",
+          "lat": 0.24573322942854872,
+          "lat_speed": -0.0009946950567458583,
+          "long": 334.4958775522854,
+          "long_speed": 0.10470337210962657,
+          "nakshatra": {
+            "ashvini_longitude": 272.677914477666,
+            "ayanamsa": 98,
+            "base_longitude": 290.6309998847032,
+            "index": 20,
+            "naksize": 13.333333333333334,
+            "name": "U. Ashadha",
+            "pada": 2
+          },
+          "pnumber": 6,
+          "retrograde": false,
+          "right_ascension": 292.27158182837286,
+          "sign": 1,
+          "sign_name": "dhātā",
+          "sysflg": 256,
+          "system": -8
+        },
+        "Sun": {
+          "amsha": 1,
+          "amsha_index": 0,
+          "amsha_longitude": 8.828598002731553,
+          "ayanamsa_id": 98,
+          "declination": -13.202501935500171,
+          "dist": 0.9874845494693028,
+          "dist_speed": 0.00019744895382165412,
+          "ecliptic_index": 0,
+          "ecliptic_longitude": 8.828598002731553,
+          "equatorial_distance": 0.9874845494693028,
+          "id": "Sun",
+          "lat": -0.00013249933476306355,
+          "lat_speed": -1.910329435140659e-05,
+          "long": 8.828598002731553,
+          "long_speed": 1.0103223799531786,
+          "nakshatra": {
+            "ashvini_longitude": 307.6540742157271,
+            "ayanamsa": 98,
+            "base_longitude": 324.96372033514933,
+            "index": 23,
+            "naksize": 13.333333333333334,
+            "name": "Shatabhisha",
+            "pada": 1
+          },
+          "pnumber": 0,
+          "retrograde": false,
+          "right_ascension": 327.247741566434,
+          "sign": 2,
+          "sign_name": "aryamā",
+          "sysflg": 256,
+          "system": -8
+        },
+        "Uranus": {
+          "amsha": 1,
+          "amsha_index": 10,
+          "amsha_longitude": 322.0253889348521,
+          "ayanamsa_id": 98,
+          "declination": -23.471017446388842,
+          "dist": 20.050407683004067,
+          "dist_speed": -0.012212246289083049,
+          "ecliptic_index": 10,
+          "ecliptic_longitude": 322.0253889348521,
+          "equatorial_distance": 20.050407683004064,
+          "id": "Uranus",
+          "lat": -0.28039132253425186,
+          "lat_speed": -0.0003096875229703793,
+          "long": 322.0253889348521,
+          "long_speed": 0.04560649124973411,
+          "nakshatra": {
+            "ashvini_longitude": 259.3085538960403,
+            "ayanamsa": 98,
+            "base_longitude": 278.16051126726984,
+            "index": 19,
+            "naksize": 13.333333333333334,
+            "name": "P. Ashadha",
+            "pada": 2
+          },
+          "pnumber": 7,
+          "retrograde": false,
+          "right_ascension": 278.90222124674716,
+          "sign": 12,
+          "sign_name": "parjanya",
+          "sysflg": 256,
+          "system": -8
+        },
+        "Venus": {
+          "amsha": 1,
+          "amsha_index": 11,
+          "amsha_longitude": 335.39012023530273,
+          "ayanamsa_id": 98,
+          "declination": -15.014103891976804,
+          "dist": 0.35839258673233676,
+          "dist_speed": 0.005926209792882662,
+          "ecliptic_index": 11,
+          "ecliptic_longitude": 335.39012023530273,
+          "equatorial_distance": 0.3583925867323367,
+          "id": "Venus",
+          "lat": 6.787467934636946,
+          "lat_speed": -0.09270788869858176,
+          "long": 335.39012023530273,
+          "long_speed": 0.21339172133458195,
+          "nakshatra": {
+            "ashvini_longitude": 272.5677337063087,
+            "ayanamsa": 98,
+            "base_longitude": 291.5252425677205,
+            "index": 20,
+            "naksize": 13.333333333333334,
+            "name": "U. Ashadha",
+            "pada": 2
+          },
+          "pnumber": 3,
+          "retrograde": false,
+          "right_ascension": 292.16140105701555,
+          "sign": 1,
+          "sign_name": "dhātā",
+          "sysflg": 256,
+          "system": -8
+        }
+      }
+    },
+    "vargas": {
+      "-10": {
+        "amsha": -10,
+        "lagna_sign": 7,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 8,
+            "amsha_longitude": 250.66630825394867
+          },
+          "Earth": {
+            "amsha_index": 4,
+            "amsha_longitude": 148.28598002731553
+          },
+          "Jupiter": {
+            "amsha_index": 4,
+            "amsha_longitude": 148.69932167900686
+          },
+          "Ketu": {
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
+          },
+          "Mars": {
+            "amsha_index": 2,
+            "amsha_longitude": 69.76602393185487
+          },
+          "Mercury": {
+            "amsha_index": 4,
+            "amsha_longitude": 134.47249023205302
+          },
+          "Moon": {
+            "amsha_index": 3,
+            "amsha_longitude": 117.91870100147406
+          },
+          "Neptune": {
+            "amsha_index": 3,
+            "amsha_longitude": 94.41545708327851
+          },
+          "Pluto": {
+            "amsha_index": 9,
+            "amsha_longitude": 286.4398994048622
+          },
+          "Rahu": {
+            "amsha_index": 8,
+            "amsha_longitude": 240.0
+          },
+          "Saturn": {
+            "amsha_index": 0,
+            "amsha_longitude": 14.958775522853784
+          },
+          "Sun": {
+            "amsha_index": 10,
+            "amsha_longitude": 328.28598002731553
+          },
+          "Uranus": {
+            "amsha_index": 1,
+            "amsha_longitude": 40.25388934852117
+          },
+          "Venus": {
+            "amsha_index": 0,
+            "amsha_longitude": 23.901202353027315
+          }
+        }
+      },
+      "-100": {
+        "amsha": -100,
+        "lagna_sign": 1,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 4,
+            "amsha_longitude": 130.66630825394867
+          },
+          "Earth": {
+            "amsha_index": 0,
+            "amsha_longitude": 28.285980027315535
+          },
+          "Jupiter": {
+            "amsha_index": 8,
+            "amsha_longitude": 268.69932167900686
+          },
+          "Ketu": {
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
+          },
+          "Mars": {
+            "amsha_index": 10,
+            "amsha_longitude": 309.7660239318549
+          },
+          "Mercury": {
+            "amsha_index": 4,
+            "amsha_longitude": 134.47249023205302
+          },
+          "Moon": {
+            "amsha_index": 3,
+            "amsha_longitude": 117.91870100147406
+          },
+          "Neptune": {
+            "amsha_index": 9,
+            "amsha_longitude": 274.4154570832785
+          },
+          "Pluto": {
+            "amsha_index": 9,
+            "amsha_longitude": 286.4398994048622
+          },
+          "Rahu": {
+            "amsha_index": 8,
+            "amsha_longitude": 240.0
+          },
+          "Saturn": {
+            "amsha_index": 0,
+            "amsha_longitude": 14.958775522853784
+          },
+          "Sun": {
+            "amsha_index": 6,
+            "amsha_longitude": 208.28598002731553
+          },
+          "Uranus": {
+            "amsha_index": 11,
+            "amsha_longitude": 340.25388934852117
+          },
+          "Venus": {
+            "amsha_index": 0,
+            "amsha_longitude": 23.901202353027315
+          }
+        }
+      },
+      "-12": {
+        "amsha": -12,
+        "lagna_sign": 12,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 2,
+            "amsha_longitude": 60.799569904738405
+          },
+          "Earth": {
+            "amsha_index": 9,
+            "amsha_longitude": 285.94317603277864
+          },
+          "Jupiter": {
+            "amsha_index": 9,
+            "amsha_longitude": 298.43918601480823
+          },
+          "Ketu": {
+            "amsha_index": 6,
+            "amsha_longitude": 180.0
+          },
+          "Mars": {
+            "amsha_index": 7,
+            "amsha_longitude": 239.71922871822585
+          },
+          "Mercury": {
+            "amsha_index": 5,
+            "amsha_longitude": 167.36698827846362
+          },
+          "Moon": {
+            "amsha_index": 5,
+            "amsha_longitude": 171.50244120176887
+          },
+          "Neptune": {
+            "amsha_index": 8,
+            "amsha_longitude": 269.2985484999342
+          },
+          "Pluto": {
+            "amsha_index": 9,
+            "amsha_longitude": 289.72787928583466
+          },
+          "Rahu": {
+            "amsha_index": 0,
+            "amsha_longitude": 0.0
+          },
+          "Saturn": {
+            "amsha_index": 0,
+            "amsha_longitude": 23.95053062742454
+          },
+          "Sun": {
+            "amsha_index": 3,
+            "amsha_longitude": 105.94317603277864
+          },
+          "Uranus": {
+            "amsha_index": 6,
+            "amsha_longitude": 204.3046672182254
+          },
+          "Venus": {
+            "amsha_index": 1,
+            "amsha_longitude": 34.68144282363278
+          }
+        }
+      },
+      "-16": {
+        "amsha": -16,
+        "lagna_sign": 10,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 8,
+            "amsha_longitude": 251.06609320631787
+          },
+          "Earth": {
+            "amsha_index": 7,
+            "amsha_longitude": 231.25756804370485
+          },
+          "Jupiter": {
+            "amsha_index": 2,
+            "amsha_longitude": 87.91891468641097
+          },
+          "Ketu": {
+            "amsha_index": 3,
+            "amsha_longitude": 90.0
+          },
+          "Mars": {
+            "amsha_index": 8,
+            "amsha_longitude": 249.6256382909678
+          },
+          "Mercury": {
+            "amsha_index": 7,
+            "amsha_longitude": 233.15598437128483
+          },
+          "Moon": {
+            "amsha_index": 9,
+            "amsha_longitude": 278.6699216023585
+          },
+          "Neptune": {
+            "amsha_index": 9,
+            "amsha_longitude": 289.0647313332456
+          },
+          "Pluto": {
+            "amsha_index": 3,
+            "amsha_longitude": 116.30383904777955
+          },
+          "Rahu": {
+            "amsha_index": 3,
+            "amsha_longitude": 90.0
+          },
+          "Saturn": {
+            "amsha_index": 1,
+            "amsha_longitude": 41.934040836566055
+          },
+          "Sun": {
+            "amsha_index": 7,
+            "amsha_longitude": 231.25756804370485
+          },
+          "Uranus": {
+            "amsha_index": 6,
+            "amsha_longitude": 202.40622295763387
+          },
+          "Venus": {
+            "amsha_index": 1,
+            "amsha_longitude": 56.241923764843705
+          }
+        }
+      },
+      "-2": {
+        "amsha": -2,
+        "lagna_sign": 8,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 10,
+            "amsha_longitude": 320.13326165078973
+          },
+          "Earth": {
+            "amsha_index": 6,
+            "amsha_longitude": 197.6571960054631
+          },
+          "Jupiter": {
+            "amsha_index": 4,
+            "amsha_longitude": 149.73986433580137
+          },
+          "Ketu": {
+            "amsha_index": 6,
+            "amsha_longitude": 180.0
+          },
+          "Mars": {
+            "amsha_index": 4,
+            "amsha_longitude": 139.95320478637097
+          },
+          "Mercury": {
+            "amsha_index": 5,
+            "amsha_longitude": 152.8944980464106
+          },
+          "Moon": {
+            "amsha_index": 1,
+            "amsha_longitude": 53.58374020029481
+          },
+          "Neptune": {
+            "amsha_index": 4,
+            "amsha_longitude": 144.8830914166557
+          },
+          "Pluto": {
+            "amsha_index": 9,
+            "amsha_longitude": 273.28797988097244
+          },
+          "Rahu": {
+            "amsha_index": 0,
+            "amsha_longitude": 0.0
+          },
+          "Saturn": {
+            "amsha_index": 11,
+            "amsha_longitude": 338.99175510457076
+          },
+          "Sun": {
+            "amsha_index": 0,
+            "amsha_longitude": 17.657196005463106
+          },
+          "Uranus": {
+            "amsha_index": 4,
+            "amsha_longitude": 134.05077786970423
+          },
+          "Venus": {
+            "amsha_index": 11,
+            "amsha_longitude": 340.78024047060546
+          }
+        }
+      },
+      "-20": {
+        "amsha": -20,
+        "lagna_sign": 3,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 7,
+            "amsha_longitude": 231.33261650789734
+          },
+          "Earth": {
+            "amsha_index": 0,
+            "amsha_longitude": 26.571960054631063
+          },
+          "Jupiter": {
+            "amsha_index": 0,
+            "amsha_longitude": 27.398643358013715
+          },
+          "Ketu": {
+            "amsha_index": 7,
+            "amsha_longitude": 210.0
+          },
+          "Mars": {
+            "amsha_index": 7,
+            "amsha_longitude": 229.53204786370975
+          },
+          "Mercury": {
+            "amsha_index": 9,
+            "amsha_longitude": 298.94498046410604
+          },
+          "Moon": {
+            "amsha_index": 8,
+            "amsha_longitude": 265.8374020029481
+          },
+          "Neptune": {
+            "amsha_index": 9,
+            "amsha_longitude": 278.830914166557
+          },
+          "Pluto": {
+            "amsha_index": 8,
+            "amsha_longitude": 242.87979880972443
+          },
+          "Rahu": {
+            "amsha_index": 7,
+            "amsha_longitude": 210.0
+          },
+          "Saturn": {
+            "amsha_index": 1,
+            "amsha_longitude": 59.91755104570757
+          },
+          "Sun": {
+            "amsha_index": 0,
+            "amsha_longitude": 26.571960054631063
+          },
+          "Uranus": {
+            "amsha_index": 5,
+            "amsha_longitude": 170.50777869704234
+          },
+          "Venus": {
+            "amsha_index": 2,
+            "amsha_longitude": 77.80240470605463
+          }
+        }
+      },
+      "-24": {
+        "amsha": -24,
+        "lagna_sign": 12,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 10,
+            "amsha_longitude": 301.5991398094768
+          },
+          "Earth": {
+            "amsha_index": 9,
+            "amsha_longitude": 271.8863520655573
+          },
+          "Jupiter": {
+            "amsha_index": 1,
+            "amsha_longitude": 56.87837202961646
+          },
+          "Ketu": {
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
+          },
+          "Mars": {
+            "amsha_index": 9,
+            "amsha_longitude": 299.4384574364517
+          },
+          "Mercury": {
+            "amsha_index": 4,
+            "amsha_longitude": 124.73397655692725
+          },
+          "Moon": {
+            "amsha_index": 0,
+            "amsha_longitude": 13.00488240353775
+          },
+          "Neptune": {
+            "amsha_index": 11,
+            "amsha_longitude": 358.5970969998684
+          },
+          "Pluto": {
+            "amsha_index": 4,
+            "amsha_longitude": 129.45575857166932
+          },
+          "Rahu": {
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
+          },
+          "Saturn": {
+            "amsha_index": 6,
+            "amsha_longitude": 197.90106125484908
+          },
+          "Sun": {
+            "amsha_index": 9,
+            "amsha_longitude": 271.8863520655573
+          },
+          "Uranus": {
+            "amsha_index": 7,
+            "amsha_longitude": 228.6093344364508
+          },
+          "Venus": {
+            "amsha_index": 7,
+            "amsha_longitude": 219.36288564726556
+          }
+        }
+      },
+      "-240": {
+        "amsha": -240,
+        "lagna_sign": 8,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 6,
+            "amsha_longitude": 181.5991398094768
+          },
+          "Earth": {
+            "amsha_index": 7,
+            "amsha_longitude": 211.88635206555728
+          },
+          "Jupiter": {
+            "amsha_index": 3,
+            "amsha_longitude": 116.87837202961646
+          },
+          "Ketu": {
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
+          },
+          "Mars": {
+            "amsha_index": 7,
+            "amsha_longitude": 239.4384574364517
+          },
+          "Mercury": {
+            "amsha_index": 4,
+            "amsha_longitude": 124.73397655692725
+          },
+          "Moon": {
+            "amsha_index": 0,
+            "amsha_longitude": 13.00488240353775
+          },
+          "Neptune": {
+            "amsha_index": 5,
+            "amsha_longitude": 178.59709699986843
+          },
+          "Pluto": {
+            "amsha_index": 4,
+            "amsha_longitude": 129.45575857166932
+          },
+          "Rahu": {
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
+          },
+          "Saturn": {
+            "amsha_index": 6,
+            "amsha_longitude": 197.90106125484908
+          },
+          "Sun": {
+            "amsha_index": 7,
+            "amsha_longitude": 211.88635206555728
+          },
+          "Uranus": {
+            "amsha_index": 9,
+            "amsha_longitude": 288.6093344364508
+          },
+          "Venus": {
+            "amsha_index": 7,
+            "amsha_longitude": 219.36288564726556
+          }
+        }
+      },
+      "-27": {
+        "amsha": -27,
+        "lagna_sign": 7,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 0,
+            "amsha_longitude": 16.799032285661383
+          },
+          "Earth": {
+            "amsha_index": 3,
+            "amsha_longitude": 118.37214607375194
+          },
+          "Jupiter": {
+            "amsha_index": 3,
+            "amsha_longitude": 101.48816853331851
+          },
+          "Ketu": {
+            "amsha_index": 8,
+            "amsha_longitude": 240.0
+          },
+          "Mars": {
+            "amsha_index": 6,
+            "amsha_longitude": 194.36826461600822
+          },
+          "Mercury": {
+            "amsha_index": 1,
+            "amsha_longitude": 54.075723626543095
+          },
+          "Moon": {
+            "amsha_index": 11,
+            "amsha_longitude": 333.3804927039798
+          },
+          "Neptune": {
+            "amsha_index": 8,
+            "amsha_longitude": 260.9217341248519
+          },
+          "Pluto": {
+            "amsha_index": 6,
+            "amsha_longitude": 194.387728393128
+          },
+          "Rahu": {
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
+          },
+          "Saturn": {
+            "amsha_index": 3,
+            "amsha_longitude": 91.38869391170522
+          },
+          "Sun": {
+            "amsha_index": 9,
+            "amsha_longitude": 298.37214607375194
+          },
+          "Uranus": {
+            "amsha_index": 3,
+            "amsha_longitude": 114.68550124100716
+          },
+          "Venus": {
+            "amsha_index": 3,
+            "amsha_longitude": 115.53324635317375
+          }
+        }
+      },
+      "-3": {
+        "amsha": -3,
+        "lagna_sign": 12,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 0,
+            "amsha_longitude": 15.1998924761846
+          },
+          "Earth": {
+            "amsha_index": 6,
+            "amsha_longitude": 206.48579400819466
+          },
+          "Jupiter": {
+            "amsha_index": 8,
+            "amsha_longitude": 254.60979650370206
+          },
+          "Ketu": {
+            "amsha_index": 6,
+            "amsha_longitude": 180.0
+          },
+          "Mars": {
+            "amsha_index": 6,
+            "amsha_longitude": 194.92980717955646
+          },
+          "Mercury": {
+            "amsha_index": 3,
+            "amsha_longitude": 109.3417470696159
+          },
+          "Moon": {
+            "amsha_index": 3,
+            "amsha_longitude": 110.37561030044222
+          },
+          "Neptune": {
+            "amsha_index": 6,
+            "amsha_longitude": 202.32463712498355
+          },
+          "Pluto": {
+            "amsha_index": 9,
+            "amsha_longitude": 274.93196982145867
+          },
+          "Rahu": {
+            "amsha_index": 0,
+            "amsha_longitude": 0.0
+          },
+          "Saturn": {
+            "amsha_index": 11,
+            "amsha_longitude": 343.48763265685614
+          },
+          "Sun": {
+            "amsha_index": 0,
+            "amsha_longitude": 26.48579400819466
+          },
+          "Uranus": {
+            "amsha_index": 6,
+            "amsha_longitude": 186.07616680455635
+          },
+          "Venus": {
+            "amsha_index": 11,
+            "amsha_longitude": 346.1703607059082
+          }
+        }
+      },
+      "-4": {
+        "amsha": -4,
+        "lagna_sign": 11,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 1,
+            "amsha_longitude": 40.26652330157947
+          },
+          "Earth": {
+            "amsha_index": 9,
+            "amsha_longitude": 275.3143920109262
+          },
+          "Jupiter": {
+            "amsha_index": 7,
+            "amsha_longitude": 239.47972867160274
+          },
+          "Ketu": {
+            "amsha_index": 6,
+            "amsha_longitude": 180.0
+          },
+          "Mars": {
+            "amsha_index": 7,
+            "amsha_longitude": 219.90640957274195
+          },
+          "Mercury": {
+            "amsha_index": 5,
+            "amsha_longitude": 155.7889960928212
+          },
+          "Moon": {
+            "amsha_index": 4,
+            "amsha_longitude": 137.16748040058962
+          },
+          "Neptune": {
+            "amsha_index": 7,
+            "amsha_longitude": 229.7661828333114
+          },
+          "Pluto": {
+            "amsha_index": 9,
+            "amsha_longitude": 276.5759597619449
+          },
+          "Rahu": {
+            "amsha_index": 0,
+            "amsha_longitude": 0.0
+          },
+          "Saturn": {
+            "amsha_index": 11,
+            "amsha_longitude": 347.9835102091415
+          },
+          "Sun": {
+            "amsha_index": 3,
+            "amsha_longitude": 95.31439201092621
+          },
+          "Uranus": {
+            "amsha_index": 4,
+            "amsha_longitude": 148.10155573940847
+          },
+          "Venus": {
+            "amsha_index": 11,
+            "amsha_longitude": 351.5604809412109
+          }
+        }
+      },
+      "-40": {
+        "amsha": -40,
+        "lagna_sign": 8,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 2,
+            "amsha_longitude": 72.66523301579468
+          },
+          "Earth": {
+            "amsha_index": 4,
+            "amsha_longitude": 143.14392010926213
+          },
+          "Jupiter": {
+            "amsha_index": 0,
+            "amsha_longitude": 24.79728671602743
+          },
+          "Ketu": {
+            "amsha_index": 5,
+            "amsha_longitude": 150.0
+          },
+          "Mars": {
+            "amsha_index": 2,
+            "amsha_longitude": 69.0640957274195
+          },
+          "Mercury": {
+            "amsha_index": 8,
+            "amsha_longitude": 267.8899609282121
+          },
+          "Moon": {
+            "amsha_index": 10,
+            "amsha_longitude": 321.67480400589625
+          },
+          "Neptune": {
+            "amsha_index": 5,
+            "amsha_longitude": 167.66182833311404
+          },
+          "Pluto": {
+            "amsha_index": 1,
+            "amsha_longitude": 35.75959761944887
+          },
+          "Rahu": {
+            "amsha_index": 5,
+            "amsha_longitude": 150.0
+          },
+          "Saturn": {
+            "amsha_index": 4,
+            "amsha_longitude": 149.83510209141514
+          },
+          "Sun": {
+            "amsha_index": 4,
+            "amsha_longitude": 143.14392010926213
+          },
+          "Uranus": {
+            "amsha_index": 10,
+            "amsha_longitude": 311.0155573940847
+          },
+          "Venus": {
+            "amsha_index": 6,
+            "amsha_longitude": 185.60480941210926
+          }
+        }
+      },
+      "-45": {
+        "amsha": -45,
+        "lagna_sign": 8,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 8,
+            "amsha_longitude": 257.99838714276893
+          },
+          "Earth": {
+            "amsha_index": 4,
+            "amsha_longitude": 127.28691012291989
+          },
+          "Jupiter": {
+            "amsha_index": 5,
+            "amsha_longitude": 159.14694755553091
+          },
+          "Ketu": {
+            "amsha_index": 3,
+            "amsha_longitude": 90.0
+          },
+          "Mars": {
+            "amsha_index": 8,
+            "amsha_longitude": 253.94710769334688
+          },
+          "Mercury": {
+            "amsha_index": 11,
+            "amsha_longitude": 350.12620604423864
+          },
+          "Moon": {
+            "amsha_index": 11,
+            "amsha_longitude": 335.6341545066332
+          },
+          "Neptune": {
+            "amsha_index": 0,
+            "amsha_longitude": 4.869556874753243
+          },
+          "Pluto": {
+            "amsha_index": 5,
+            "amsha_longitude": 163.97954732187998
+          },
+          "Rahu": {
+            "amsha_index": 3,
+            "amsha_longitude": 90.0
+          },
+          "Saturn": {
+            "amsha_index": 5,
+            "amsha_longitude": 172.31448985284203
+          },
+          "Sun": {
+            "amsha_index": 4,
+            "amsha_longitude": 127.28691012291989
+          },
+          "Uranus": {
+            "amsha_index": 4,
+            "amsha_longitude": 121.14250206834527
+          },
+          "Venus": {
+            "amsha_index": 7,
+            "amsha_longitude": 212.55541058862286
+          }
+        }
+      },
+      "-60": {
+        "amsha": -60,
+        "lagna_sign": 4,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 6,
+            "amsha_longitude": 183.99784952369203
+          },
+          "Earth": {
+            "amsha_index": 11,
+            "amsha_longitude": 349.7158801638932
+          },
+          "Jupiter": {
+            "amsha_index": 9,
+            "amsha_longitude": 292.19593007404114
+          },
+          "Ketu": {
+            "amsha_index": 6,
+            "amsha_longitude": 180.0
+          },
+          "Mars": {
+            "amsha_index": 11,
+            "amsha_longitude": 358.59614359112925
+          },
+          "Mercury": {
+            "amsha_index": 7,
+            "amsha_longitude": 236.83494139231811
+          },
+          "Moon": {
+            "amsha_index": 0,
+            "amsha_longitude": 17.512206008844373
+          },
+          "Neptune": {
+            "amsha_index": 4,
+            "amsha_longitude": 146.49274249967107
+          },
+          "Pluto": {
+            "amsha_index": 0,
+            "amsha_longitude": 8.639396429173303
+          },
+          "Rahu": {
+            "amsha_index": 0,
+            "amsha_longitude": 0.0
+          },
+          "Saturn": {
+            "amsha_index": 7,
+            "amsha_longitude": 239.7526531371227
+          },
+          "Sun": {
+            "amsha_index": 5,
+            "amsha_longitude": 169.7158801638932
+          },
+          "Uranus": {
+            "amsha_index": 6,
+            "amsha_longitude": 181.52333609112702
+          },
+          "Venus": {
+            "amsha_index": 9,
+            "amsha_longitude": 293.4072141181639
+          }
+        }
+      },
+      "12": {
+        "amsha": 12,
+        "lagna_sign": 5,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 9,
+            "amsha_longitude": 270.7995699047383
+          },
+          "Earth": {
+            "amsha_index": 2,
+            "amsha_longitude": 75.94317603277887
+          },
+          "Jupiter": {
+            "amsha_index": 4,
+            "amsha_longitude": 148.43918601480823
+          },
+          "Ketu": {
+            "amsha_index": 11,
+            "amsha_longitude": 330.0
+          },
+          "Mars": {
+            "amsha_index": 8,
+            "amsha_longitude": 269.7192287182261
+          },
+          "Mercury": {
+            "amsha_index": 5,
+            "amsha_longitude": 167.3669882784643
+          },
+          "Moon": {
+            "amsha_index": 9,
+            "amsha_longitude": 291.5024412017692
+          },
+          "Neptune": {
+            "amsha_index": 9,
+            "amsha_longitude": 299.29854849993444
+          },
+          "Pluto": {
+            "amsha_index": 11,
+            "amsha_longitude": 349.72787928583466
+          },
+          "Rahu": {
+            "amsha_index": 11,
+            "amsha_longitude": 330.0
+          },
+          "Saturn": {
+            "amsha_index": 0,
+            "amsha_longitude": 23.950530627424087
+          },
+          "Sun": {
+            "amsha_index": 2,
+            "amsha_longitude": 75.94317603277864
+          },
+          "Uranus": {
+            "amsha_index": 7,
+            "amsha_longitude": 234.3046672182254
+          },
+          "Venus": {
+            "amsha_index": 1,
+            "amsha_longitude": 34.681442823633006
+          }
+        }
+      },
+      "2": {
+        "amsha": 2,
+        "lagna_sign": 3,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 10,
+            "amsha_longitude": 320.13326165078973
+          },
+          "Earth": {
+            "amsha_index": 1,
+            "amsha_longitude": 47.657196005463106
+          },
+          "Jupiter": {
+            "amsha_index": 9,
+            "amsha_longitude": 299.73986433580137
+          },
+          "Ketu": {
+            "amsha_index": 1,
+            "amsha_longitude": 30.0
+          },
+          "Mars": {
+            "amsha_index": 10,
+            "amsha_longitude": 319.953204786371
+          },
+          "Mercury": {
+            "amsha_index": 0,
+            "amsha_longitude": 2.894498046410604
+          },
+          "Moon": {
+            "amsha_index": 4,
+            "amsha_longitude": 143.58374020029493
+          },
+          "Neptune": {
+            "amsha_index": 10,
+            "amsha_longitude": 324.8830914166557
+          },
+          "Pluto": {
+            "amsha_index": 7,
+            "amsha_longitude": 213.28797988097244
+          },
+          "Rahu": {
+            "amsha_index": 1,
+            "amsha_longitude": 30.0
+          },
+          "Saturn": {
+            "amsha_index": 11,
+            "amsha_longitude": 338.99175510457076
+          },
+          "Sun": {
+            "amsha_index": 1,
+            "amsha_longitude": 47.657196005463106
+          },
+          "Uranus": {
+            "amsha_index": 10,
+            "amsha_longitude": 314.05077786970423
+          },
+          "Venus": {
+            "amsha_index": 11,
+            "amsha_longitude": 340.78024047060546
+          }
+        }
+      },
+      "3": {
+        "amsha": 3,
+        "lagna_sign": 11,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 4,
+            "amsha_longitude": 135.19989247618457
+          },
+          "Earth": {
+            "amsha_index": 8,
+            "amsha_longitude": 266.4857940081947
+          },
+          "Jupiter": {
+            "amsha_index": 3,
+            "amsha_longitude": 104.60979650370206
+          },
+          "Ketu": {
+            "amsha_index": 8,
+            "amsha_longitude": 240.0
+          },
+          "Mars": {
+            "amsha_index": 10,
+            "amsha_longitude": 314.9298071795565
+          },
+          "Mercury": {
+            "amsha_index": 0,
+            "amsha_longitude": 19.341747069616076
+          },
+          "Moon": {
+            "amsha_index": 1,
+            "amsha_longitude": 50.375610300442304
+          },
+          "Neptune": {
+            "amsha_index": 10,
+            "amsha_longitude": 322.3246371249836
+          },
+          "Pluto": {
+            "amsha_index": 5,
+            "amsha_longitude": 154.93196982145867
+          },
+          "Rahu": {
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
+          },
+          "Saturn": {
+            "amsha_index": 11,
+            "amsha_longitude": 343.487632656856
+          },
+          "Sun": {
+            "amsha_index": 2,
+            "amsha_longitude": 86.48579400819466
+          },
+          "Uranus": {
+            "amsha_index": 10,
+            "amsha_longitude": 306.07616680455635
+          },
+          "Venus": {
+            "amsha_index": 11,
+            "amsha_longitude": 346.17036070590825
+          }
+        }
+      },
+      "30": {
+        "amsha": 30,
+        "lagna_sign": 5,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 6,
+            "amsha_longitude": 181.99892476184596
+          },
+          "Earth": {
+            "amsha_index": 1,
+            "amsha_longitude": 54.85794008194625
+          },
+          "Jupiter": {
+            "amsha_index": 7,
+            "amsha_longitude": 236.0979650370209
+          },
+          "Ketu": {
+            "amsha_index": 5,
+            "amsha_longitude": 150.0
+          },
+          "Mars": {
+            "amsha_index": 5,
+            "amsha_longitude": 179.2980717955652
+          },
+          "Mercury": {
+            "amsha_index": 3,
+            "amsha_longitude": 103.41747069615849
+          },
+          "Moon": {
+            "amsha_index": 1,
+            "amsha_longitude": 53.756103004423494
+          },
+          "Neptune": {
+            "amsha_index": 8,
+            "amsha_longitude": 253.24637124983565
+          },
+          "Pluto": {
+            "amsha_index": 0,
+            "amsha_longitude": 19.319698214587333
+          },
+          "Rahu": {
+            "amsha_index": 5,
+            "amsha_longitude": 150.0
+          },
+          "Saturn": {
+            "amsha_index": 3,
+            "amsha_longitude": 104.87632656856113
+          },
+          "Sun": {
+            "amsha_index": 1,
+            "amsha_longitude": 54.85794008194671
+          },
+          "Uranus": {
+            "amsha_index": 3,
+            "amsha_longitude": 90.76166804556306
+          },
+          "Venus": {
+            "amsha_index": 4,
+            "amsha_longitude": 131.70360705908206
+          }
+        }
+      },
+      "60": {
+        "amsha": 60,
+        "lagna_sign": 9,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 1,
+            "amsha_longitude": 33.99784952369191
+          },
+          "Earth": {
+            "amsha_index": 4,
+            "amsha_longitude": 139.7158801638925
+          },
+          "Jupiter": {
+            "amsha_index": 4,
+            "amsha_longitude": 142.19593007404183
+          },
+          "Ketu": {
+            "amsha_index": 11,
+            "amsha_longitude": 330.0
+          },
+          "Mars": {
+            "amsha_index": 0,
+            "amsha_longitude": 28.596143591130385
+          },
+          "Mercury": {
+            "amsha_index": 7,
+            "amsha_longitude": 236.83494139231698
+          },
+          "Moon": {
+            "amsha_index": 4,
+            "amsha_longitude": 137.512206008847
+          },
+          "Neptune": {
+            "amsha_index": 5,
+            "amsha_longitude": 176.4927424996713
+          },
+          "Pluto": {
+            "amsha_index": 2,
+            "amsha_longitude": 68.63939642917467
+          },
+          "Rahu": {
+            "amsha_index": 11,
+            "amsha_longitude": 330.0
+          },
+          "Saturn": {
+            "amsha_index": 7,
+            "amsha_longitude": 239.75265313712225
+          },
+          "Sun": {
+            "amsha_index": 4,
+            "amsha_longitude": 139.71588016389342
+          },
+          "Uranus": {
+            "amsha_index": 7,
+            "amsha_longitude": 211.5233360911261
+          },
+          "Venus": {
+            "amsha_index": 9,
+            "amsha_longitude": 293.4072141181641
+          }
+        }
+      },
+      "7": {
+        "amsha": 7,
+        "lagna_sign": 4,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 3,
+            "amsha_longitude": 115.46641577776427
+          },
+          "Earth": {
+            "amsha_index": 2,
+            "amsha_longitude": 61.8001860191207
+          },
+          "Jupiter": {
+            "amsha_index": 1,
+            "amsha_longitude": 44.08952517530497
+          },
+          "Ketu": {
+            "amsha_index": 0,
+            "amsha_longitude": 0.0
+          },
+          "Mars": {
+            "amsha_index": 9,
+            "amsha_longitude": 294.83621675229824
+          },
+          "Mercury": {
+            "amsha_index": 2,
+            "amsha_longitude": 85.13074316243728
+          },
+          "Moon": {
+            "amsha_index": 1,
+            "amsha_longitude": 37.54309070103204
+          },
+          "Neptune": {
+            "amsha_index": 10,
+            "amsha_longitude": 312.090819958295
+          },
+          "Pluto": {
+            "amsha_index": 9,
+            "amsha_longitude": 281.5079295834039
+          },
+          "Rahu": {
+            "amsha_index": 6,
+            "amsha_longitude": 180.0
+          },
+          "Saturn": {
+            "amsha_index": 0,
+            "amsha_longitude": 1.4711428659979902
+          },
+          "Sun": {
+            "amsha_index": 8,
+            "amsha_longitude": 241.80018601912087
+          },
+          "Uranus": {
+            "amsha_index": 9,
+            "amsha_longitude": 274.1777225439646
+          },
+          "Venus": {
+            "amsha_index": 0,
+            "amsha_longitude": 7.730841647119178
+          }
+        }
+      },
+      "9": {
+        "amsha": 9,
+        "lagna_sign": 7,
+        "planets": {
+          "Chiron": {
+            "amsha_index": 3,
+            "amsha_longitude": 105.5996774285536
+          },
+          "Earth": {
+            "amsha_index": 4,
+            "amsha_longitude": 139.4573820245837
+          },
+          "Jupiter": {
+            "amsha_index": 0,
+            "amsha_longitude": 13.829389511106228
+          },
+          "Ketu": {
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
+          },
+          "Mars": {
+            "amsha_index": 9,
+            "amsha_longitude": 284.78942153866956
+          },
+          "Mercury": {
+            "amsha_index": 3,
+            "amsha_longitude": 118.02524120884755
+          },
+          "Moon": {
+            "amsha_index": 7,
+            "amsha_longitude": 211.12683090132668
+          },
+          "Neptune": {
+            "amsha_index": 10,
+            "amsha_longitude": 306.97391137495015
+          },
+          "Pluto": {
+            "amsha_index": 5,
+            "amsha_longitude": 164.79590946437565
+          },
+          "Rahu": {
+            "amsha_index": 8,
+            "amsha_longitude": 240.0
+          },
+          "Saturn": {
+            "amsha_index": 0,
+            "amsha_longitude": 10.462897970568065
+          },
+          "Sun": {
+            "amsha_index": 10,
+            "amsha_longitude": 319.457382024584
+          },
+          "Uranus": {
+            "amsha_index": 8,
+            "amsha_longitude": 258.2285004136693
+          },
+          "Venus": {
+            "amsha_index": 0,
+            "amsha_longitude": 18.511082117724527
+          }
+        }
+      }
+    },
+    "vimshottari": {
+      "age": -7.923293455187846,
+      "first_lord": 3,
+      "periods": [
+        {
+          "length": 3652.4220000000005,
+          "start": {
+            "datetime": [
+              1982,
+              3,
+              14,
+              0.3928123600780964
+            ],
+            "jd": 2445042.5163671817,
+            "utcoffset": -5.0
+          },
+          "sub": [
+            {
+              "length": 304.36850000000004,
+              "start": {
+                "datetime": [
+                  1982,
+                  3,
+                  14,
+                  0.3928123600780964
+                ],
+                "jd": 2445042.5163671817,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 213.05795000000003,
+              "start": {
+                "datetime": [
+                  1983,
+                  1,
+                  12,
+                  9.236812356859446
+                ],
+                "jd": 2445346.8848671815,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 547.8633,
+              "start": {
+                "datetime": [
+                  1983,
+                  8,
+                  13,
+                  10.627612352371216
+                ],
+                "jd": 2445559.9428171813,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 486.9896,
+              "start": {
+                "datetime": [
+                  1985,
+                  2,
+                  11,
+                  7.3468123488128185
+                ],
+                "jd": 2446107.806117181,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 578.30015,
+              "start": {
+                "datetime": [
+                  1986,
+                  6,
+                  13,
+                  7.097212348133326
+                ],
+                "jd": 2446594.795717181,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 517.42645,
+              "start": {
+                "datetime": [
+                  1988,
+                  1,
+                  12,
+                  14.300812348723412
+                ],
+                "jd": 2447173.095867181,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 213.05795000000003,
+              "start": {
+                "datetime": [
+                  1989,
+                  6,
+                  13,
+                  0.5356123521924019
+                ],
+                "jd": 2447690.5223171813,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 608.7370000000001,
+              "start": {
+                "datetime": [
+                  1990,
+                  1,
+                  12,
+                  1.9264123477041721
+                ],
+                "jd": 2447903.580267181,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 182.6211,
+              "start": {
+                "datetime": [
+                  1991,
+                  9,
+                  12,
+                  19.61441235244274
+                ],
+                "jd": 2448512.3172671814,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            }
+          ]
+        },
+        {
+          "length": 2556.6954,
+          "start": {
+            "datetime": [
+              1992,
+              3,
+              13,
+              10.5208123549819
+            ],
+            "jd": 2448694.9383671815,
+            "utcoffset": -5.0
+          },
+          "sub": [
+            {
+              "length": 149.140565,
+              "start": {
+                "datetime": [
+                  1992,
+                  3,
+                  13,
+                  10.5208123549819
+                ],
+                "jd": 2448694.9383671815,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 383.50431000000003,
+              "start": {
+                "datetime": [
+                  1992,
+                  8,
+                  9,
+                  13.8943723551929
+                ],
+                "jd": 2448844.0789321815,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 340.89272000000005,
+              "start": {
+                "datetime": [
+                  1993,
+                  8,
+                  28,
+                  1.9978123605251312
+                ],
+                "jd": 2449227.5832421817,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 404.810105,
+              "start": {
+                "datetime": [
+                  1994,
+                  8,
+                  3,
+                  23.423092357814312
+                ],
+                "jd": 2449568.4759621816,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 362.19851500000004,
+              "start": {
+                "datetime": [
+                  1995,
+                  9,
+                  12,
+                  18.865612361580133
+                ],
+                "jd": 2449973.2860671817,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 149.140565,
+              "start": {
+                "datetime": [
+                  1996,
+                  9,
+                  8,
+                  23.629972357302904
+                ],
+                "jd": 2450335.4845821816,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 426.11590000000007,
+              "start": {
+                "datetime": [
+                  1997,
+                  2,
+                  5,
+                  3.0035323575139046
+                ],
+                "jd": 2450484.6251471816,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 127.83477,
+              "start": {
+                "datetime": [
+                  1998,
+                  4,
+                  7,
+                  5.785132359713316
+                ],
+                "jd": 2450910.7410471817,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 213.05795000000003,
+              "start": {
+                "datetime": [
+                  1998,
+                  8,
+                  13,
+                  1.8196123614907265
+                ],
+                "jd": 2451038.5758171817,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            }
+          ]
+        },
+        {
+          "length": 6574.359600000001,
+          "start": {
+            "datetime": [
+              1999,
+              3,
+              14,
+              3.2104123570024967
+            ],
+            "jd": 2451251.6337671815,
+            "utcoffset": -5.0
+          },
+          "sub": [
+            {
+              "length": 986.1539400000001,
+              "start": {
+                "datetime": [
+                  1999,
+                  3,
+                  14,
+                  3.2104123570024967
+                ],
+                "jd": 2451251.6337671815,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 876.58128,
+              "start": {
+                "datetime": [
+                  2001,
+                  11,
+                  24,
+                  6.904972359538078
+                ],
+                "jd": 2452237.7877071816,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 1040.94027,
+              "start": {
+                "datetime": [
+                  2004,
+                  4,
+                  18,
+                  20.855692360550165
+                ],
+                "jd": 2453114.3689871817,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 931.36761,
+              "start": {
+                "datetime": [
+                  2007,
+                  2,
+                  23,
+                  19.422172363847494
+                ],
+                "jd": 2454155.309257182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 383.50431000000003,
+              "start": {
+                "datetime": [
+                  2009,
+                  9,
+                  12,
+                  4.244812365621328
+                ],
+                "jd": 2455086.676867182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 1095.7266,
+              "start": {
+                "datetime": [
+                  2010,
+                  9,
+                  30,
+                  16.34825237095356
+                ],
+                "jd": 2455470.181177182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 328.71798,
+              "start": {
+                "datetime": [
+                  2013,
+                  9,
+                  30,
+                  9.786652375012636
+                ],
+                "jd": 2456565.9077771823,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 547.8633,
+              "start": {
+                "datetime": [
+                  2014,
+                  8,
+                  25,
+                  3.0181723795831203
+                ],
+                "jd": 2456894.6257571825,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 383.50431000000003,
+              "start": {
+                "datetime": [
+                  2016,
+                  2,
+                  23,
+                  23.737372376024723
+                ],
+                "jd": 2457442.4890571823,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            }
+          ]
+        },
+        {
+          "length": 5843.8752,
+          "start": {
+            "datetime": [
+              2017,
+              3,
+              13,
+              11.840812359005213
+            ],
+            "jd": 2457825.9933671816,
+            "utcoffset": -5.0
+          },
+          "sub": [
+            {
+              "length": 779.18336,
+              "start": {
+                "datetime": [
+                  2017,
+                  3,
+                  13,
+                  11.840812359005213
+                ],
+                "jd": 2457825.9933671816,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 925.28024,
+              "start": {
+                "datetime": [
+                  2019,
+                  5,
+                  1,
+                  16.241452362388372
+                ],
+                "jd": 2458605.1767271818,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 827.88232,
+              "start": {
+                "datetime": [
+                  2021,
+                  11,
+                  11,
+                  22.96721236780286
+                ],
+                "jd": 2459530.456967182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 340.89272000000005,
+              "start": {
+                "datetime": [
+                  2024,
+                  2,
+                  17,
+                  20.142892364412546
+                ],
+                "jd": 2460358.339287182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 973.9792,
+              "start": {
+                "datetime": [
+                  2025,
+                  1,
+                  23,
+                  17.568172361701727
+                ],
+                "jd": 2460699.2320071817,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 292.19376000000005,
+              "start": {
+                "datetime": [
+                  2027,
+                  9,
+                  24,
+                  17.06897236034274
+                ],
+                "jd": 2461673.2112071817,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 486.9896,
+              "start": {
+                "datetime": [
+                  2028,
+                  7,
+                  12,
+                  21.719212364405394
+                ],
+                "jd": 2461965.404967182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 340.89272000000005,
+              "start": {
+                "datetime": [
+                  2029,
+                  11,
+                  11,
+                  21.4696123637259
+                ],
+                "jd": 2462452.394567182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 876.58128,
+              "start": {
+                "datetime": [
+                  2030,
+                  10,
+                  18,
+                  18.89489236101508
+                ],
+                "jd": 2462793.2872871817,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            }
+          ]
+        },
+        {
+          "length": 6939.6018,
+          "start": {
+            "datetime": [
+              2033,
+              3,
+              13,
+              8.845612362027168
+            ],
+            "jd": 2463669.8685671818,
+            "utcoffset": -5.0
+          },
+          "sub": [
+            {
+              "length": 1098.770285,
+              "start": {
+                "datetime": [
+                  2033,
+                  3,
+                  13,
+                  8.845612362027168
+                ],
+                "jd": 2463669.8685671818,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 983.1102550000002,
+              "start": {
+                "datetime": [
+                  2036,
+                  3,
+                  16,
+                  3.3324523642659187
+                ],
+                "jd": 2464768.638852182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 404.810105,
+              "start": {
+                "datetime": [
+                  2038,
+                  11,
+                  24,
+                  5.978572368621826
+                ],
+                "jd": 2465751.749107182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 1156.6003,
+              "start": {
+                "datetime": [
+                  2040,
+                  1,
+                  3,
+                  1.4210923723876476
+                ],
+                "jd": 2466156.559212182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 346.98009,
+              "start": {
+                "datetime": [
+                  2043,
+                  3,
+                  4,
+                  15.82829237356782
+                ],
+                "jd": 2467313.159512182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 578.30015,
+              "start": {
+                "datetime": [
+                  2044,
+                  2,
+                  14,
+                  15.35045237839222
+                ],
+                "jd": 2467660.1396021824,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 404.810105,
+              "start": {
+                "datetime": [
+                  2045,
+                  9,
+                  14,
+                  22.554052378982306
+                ],
+                "jd": 2468238.4397521825,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 1040.94027,
+              "start": {
+                "datetime": [
+                  2046,
+                  10,
+                  24,
+                  17.996572382748127
+                ],
+                "jd": 2468643.2498571826,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 925.28024,
+              "start": {
+                "datetime": [
+                  2049,
+                  8,
+                  30,
+                  16.563052386045456
+                ],
+                "jd": 2469684.1901271828,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            }
+          ]
+        },
+        {
+          "length": 6209.1174,
+          "start": {
+            "datetime": [
+              2052,
+              3,
+              12,
+              23.28881235793233
+            ],
+            "jd": 2470609.4703671816,
+            "utcoffset": -5.0
+          },
+          "sub": [
+            {
+              "length": 879.624965,
+              "start": {
+                "datetime": [
+                  2052,
+                  3,
+                  12,
+                  23.28881235793233
+                ],
+                "jd": 2470609.4703671816,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 362.19851500000004,
+              "start": {
+                "datetime": [
+                  2054,
+                  8,
+                  9,
+                  14.28797235712409
+                ],
+                "jd": 2471489.0953321815,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 1034.8529,
+              "start": {
+                "datetime": [
+                  2055,
+                  8,
+                  6,
+                  19.05233235284686
+                ],
+                "jd": 2471851.2938471814,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 310.45587,
+              "start": {
+                "datetime": [
+                  2058,
+                  6,
+                  6,
+                  15.52193234860897
+                ],
+                "jd": 2472886.146747181,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 517.42645,
+              "start": {
+                "datetime": [
+                  2059,
+                  4,
+                  13,
+                  2.462812352925539
+                ],
+                "jd": 2473196.6026171814,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 362.19851500000004,
+              "start": {
+                "datetime": [
+                  2060,
+                  9,
+                  11,
+                  12.69761235639453
+                ],
+                "jd": 2473714.0290671815,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 931.36761,
+              "start": {
+                "datetime": [
+                  2061,
+                  9,
+                  8,
+                  17.4619723521173
+                ],
+                "jd": 2474076.2275821813,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 827.88232,
+              "start": {
+                "datetime": [
+                  2064,
+                  3,
+                  28,
+                  2.2846123538911343
+                ],
+                "jd": 2475007.5951921814,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 983.1102550000002,
+              "start": {
+                "datetime": [
+                  2066,
+                  7,
+                  3,
+                  23.460292350500822
+                ],
+                "jd": 2475835.4775121813,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            }
+          ]
+        },
+        {
+          "length": 2556.6954,
+          "start": {
+            "datetime": [
+              2069,
+              3,
+              13,
+              2.1064123548567295
+            ],
+            "jd": 2476818.5877671815,
+            "utcoffset": -5.0
+          },
+          "sub": [
+            {
+              "length": 149.140565,
+              "start": {
+                "datetime": [
+                  2069,
+                  3,
+                  13,
+                  2.1064123548567295
+                ],
+                "jd": 2476818.5877671815,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 426.11590000000007,
+              "start": {
+                "datetime": [
+                  2069,
+                  8,
+                  9,
+                  5.47997235506773
+                ],
+                "jd": 2476967.7283321815,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 127.83477,
+              "start": {
+                "datetime": [
+                  2070,
+                  10,
+                  9,
+                  8.261572357267141
+                ],
+                "jd": 2477393.8442321816,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 213.05795000000003,
+              "start": {
+                "datetime": [
+                  2071,
+                  2,
+                  14,
+                  4.296052359044552
+                ],
+                "jd": 2477521.6790021816,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 149.140565,
+              "start": {
+                "datetime": [
+                  2071,
+                  9,
+                  15,
+                  5.686852354556322
+                ],
+                "jd": 2477734.7369521814,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 383.50431000000003,
+              "start": {
+                "datetime": [
+                  2072,
+                  2,
+                  11,
+                  9.060412354767323
+                ],
+                "jd": 2477883.8775171814,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 340.89272000000005,
+              "start": {
+                "datetime": [
+                  2073,
+                  2,
+                  28,
+                  21.163852360099554
+                ],
+                "jd": 2478267.3818271817,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 404.810105,
+              "start": {
+                "datetime": [
+                  2074,
+                  2,
+                  4,
+                  18.589132357388735
+                ],
+                "jd": 2478608.2745471816,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 362.19851500000004,
+              "start": {
+                "datetime": [
+                  2075,
+                  3,
+                  16,
+                  14.031652361154556
+                ],
+                "jd": 2479013.0846521817,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            }
+          ]
+        },
+        {
+          "length": 7304.844000000001,
+          "start": {
+            "datetime": [
+              2076,
+              3,
+              12,
+              18.796012356877327
+            ],
+            "jd": 2479375.2831671815,
+            "utcoffset": -5.0
+          },
+          "sub": [
+            {
+              "length": 1217.4740000000002,
+              "start": {
+                "datetime": [
+                  2076,
+                  3,
+                  12,
+                  18.796012356877327
+                ],
+                "jd": 2479375.2831671815,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 365.2422,
+              "start": {
+                "datetime": [
+                  2079,
+                  7,
+                  13,
+                  6.172012355178595
+                ],
+                "jd": 2480592.7571671815,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 608.7370000000001,
+              "start": {
+                "datetime": [
+                  2080,
+                  7,
+                  12,
+                  11.98481236025691
+                ],
+                "jd": 2480957.9993671817,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 426.11590000000007,
+              "start": {
+                "datetime": [
+                  2082,
+                  3,
+                  13,
+                  5.67281236499548
+                ],
+                "jd": 2481566.736367182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 1095.7266,
+              "start": {
+                "datetime": [
+                  2083,
+                  5,
+                  13,
+                  8.454412367194891
+                ],
+                "jd": 2481992.852267182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 973.9792,
+              "start": {
+                "datetime": [
+                  2086,
+                  5,
+                  13,
+                  1.8928123712539673
+                ],
+                "jd": 2483088.578867182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 1156.6003,
+              "start": {
+                "datetime": [
+                  2089,
+                  1,
+                  11,
+                  1.3936123698949814
+                ],
+                "jd": 2484062.558067182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 1034.8529,
+              "start": {
+                "datetime": [
+                  2092,
+                  3,
+                  12,
+                  15.800812371075153
+                ],
+                "jd": 2485219.158367182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 426.11590000000007,
+              "start": {
+                "datetime": [
+                  2095,
+                  1,
+                  11,
+                  12.270412366837263
+                ],
+                "jd": 2486254.011267182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            }
+          ]
+        },
+        {
+          "length": 2191.4532,
+          "start": {
+            "datetime": [
+              2096,
+              3,
+              12,
+              15.052012357860804
+            ],
+            "jd": 2486680.1271671816,
+            "utcoffset": -5.0
+          },
+          "sub": [
+            {
+              "length": 109.57266,
+              "start": {
+                "datetime": [
+                  2096,
+                  3,
+                  12,
+                  15.052012357860804
+                ],
+                "jd": 2486680.1271671816,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 182.6211,
+              "start": {
+                "datetime": [
+                  2096,
+                  6,
+                  30,
+                  4.795852359384298
+                ],
+                "jd": 2486789.6998271816,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 127.83477,
+              "start": {
+                "datetime": [
+                  2096,
+                  12,
+                  29,
+                  19.702252361923456
+                ],
+                "jd": 2486972.3209271817,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 328.71798,
+              "start": {
+                "datetime": [
+                  2097,
+                  5,
+                  6,
+                  15.736732363700867
+                ],
+                "jd": 2487100.155697182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 292.19376000000005,
+              "start": {
+                "datetime": [
+                  2098,
+                  3,
+                  31,
+                  8.96825236827135
+                ],
+                "jd": 2487428.873677182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 346.98009,
+              "start": {
+                "datetime": [
+                  2099,
+                  1,
+                  17,
+                  13.618492372334003
+                ],
+                "jd": 2487721.067437182,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 310.45587,
+              "start": {
+                "datetime": [
+                  2099,
+                  12,
+                  30,
+                  13.140652377158403
+                ],
+                "jd": 2488068.0475271824,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 127.83477,
+              "start": {
+                "datetime": [
+                  2100,
+                  11,
+                  6,
+                  0.08153238147497177
+                ],
+                "jd": 2488378.5033971826,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            },
+            {
+              "length": 365.2422,
+              "start": {
+                "datetime": [
+                  2101,
+                  3,
+                  13,
+                  20.116012383252382
+                ],
+                "jd": 2488506.3381671826,
+                "utcoffset": -5.0
+              },
+              "sub": []
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

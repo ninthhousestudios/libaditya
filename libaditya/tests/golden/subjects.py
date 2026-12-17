@@ -258,6 +258,13 @@ def cases() -> list[Case]:
         Case("nyc-heliocentric", s["nyc"], "heliocentric"),
         Case("nyc-barycentric", s["nyc"], "barycentric"),
         Case("nyc-draconic", s["nyc"], "draconic"),
+        # draconic longitudes are measured from the node that node_type names
+        Case(
+            "nyc-draconic-meannode",
+            s["nyc"],
+            "draconic",
+            context_overrides={"node_type": "mean"},
+        ),
         Case(
             "nyc-equatorial",
             s["nyc"],
@@ -271,8 +278,8 @@ def cases() -> list[Case]:
             context_overrides={"sysflg": const.TOPO},
         ),
         # mean lunar node (EphContext.node_type): Rahu and Ketu, what derives from
-        # them (nakshatra, vargas, bodygraph). Every other case keeps the default
-        # true node.
+        # them (nakshatra, vargas, bodygraph). Every other case but
+        # nyc-draconic-meannode keeps the default true node.
         Case(
             "nyc-aditya-meannode",
             s["nyc"],

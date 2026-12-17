@@ -145,8 +145,8 @@ swap, `Circle.ZODIAC`), `tropical`, `heliocentric`, `barycentric`, `draconic`,
 true-sidereal, 98 aditya-default). The remaining subjects cover the other edges:
 `sydney` adds the `SID | TOPO` topocentric branch, `reykjavik` carries the full
 `houses_by_system` sweep, and `equator` (≈ J2000) carries the `ayanamsa_sweep`.
-`nyc-aditya-meannode` freezes the mean lunar node (a `node_type="mean"`
-override); every other case is on the true node.
+`nyc-aditya-meannode` and `nyc-draconic-meannode` freeze the mean lunar node (a
+`node_type="mean"` override); every other case is on the true node.
 Configuration knobs the builder methods set for themselves — the raw `sysflg`
 and `circle` — are applied *after* the builder via `Chart._new_chart`, since
 passing them as keywords would clash with the value the builder already sets.

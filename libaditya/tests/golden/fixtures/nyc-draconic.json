@@ -110,14 +110,14 @@
     "rashi": {
       "armc": 47.18781786723193,
       "ascmc": [
-        146.20536991827063,
-        49.63747369160442,
+        189.75810959073178,
+        93.19021336406558,
         47.18781786723193,
-        287.2273461087817,
-        134.72203835890406,
-        115.94769762427757,
-        149.09599694267533,
-        295.94769762427757
+        330.78008578124286,
+        178.2747780313652,
+        159.5004372967387,
+        192.64873661513647,
+        339.5004372967387
       ],
       "ascmc_speed": [
         282.5795922571326,
@@ -131,106 +131,106 @@
       ],
       "cusps": [
         {
-          "amsha_index": 4,
-          "amsha_longitude": 146.20536991827063,
+          "amsha_index": 6,
+          "amsha_longitude": 189.75810959073178,
           "daily_speed": 282.5795922571326,
-          "ecliptic_index": 4,
-          "ecliptic_longitude": 146.20536991827063,
+          "ecliptic_index": 6,
+          "ecliptic_longitude": 189.75810959073178,
           "nakshatra": {
-            "ashvini_longitude": 128.8538555271397,
+            "ashvini_longitude": 128.85385552713973,
             "ayanamsa": 98,
-            "base_longitude": 146.20536991827063,
+            "base_longitude": 146.20536991827066,
             "index": 9,
             "naksize": 13.333333333333334,
             "name": "Magha",
             "pada": 3
           },
           "number": 1,
-          "sign": 6,
-          "sign_name": "vivasvān"
+          "sign": 8,
+          "sign_name": "viṣṇu"
         },
         {
-          "amsha_index": 5,
-          "amsha_longitude": 175.36452535871382,
+          "amsha_index": 7,
+          "amsha_longitude": 218.91726503117496,
           "daily_speed": 303.261814310454,
-          "ecliptic_index": 5,
-          "ecliptic_longitude": 175.36452535871382,
+          "ecliptic_index": 7,
+          "ecliptic_longitude": 218.91726503117496,
           "nakshatra": {
-            "ashvini_longitude": 156.15200312236135,
+            "ashvini_longitude": 156.15200312236126,
             "ayanamsa": 98,
-            "base_longitude": 175.36452535871382,
+            "base_longitude": 175.36452535871376,
             "index": 11,
             "naksize": 13.333333333333334,
             "name": "U. Phalguni",
             "pada": 3
           },
           "number": 2,
-          "sign": 7,
-          "sign_name": "tvaṣṭā"
+          "sign": 9,
+          "sign_name": "aṃśu"
         },
         {
-          "amsha_index": 6,
-          "amsha_longitude": 202.2180375956863,
+          "amsha_index": 8,
+          "amsha_longitude": 245.77077726814744,
           "daily_speed": 337.2495793091173,
-          "ecliptic_index": 6,
-          "ecliptic_longitude": 202.2180375956863,
+          "ecliptic_index": 8,
+          "ecliptic_longitude": 245.77077726814744,
           "nakshatra": {
             "ashvini_longitude": 180.94958844151418,
             "ayanamsa": 98,
-            "base_longitude": 202.2180375956863,
+            "base_longitude": 202.21803759568627,
             "index": 13,
             "naksize": 13.333333333333334,
             "name": "Chitra",
             "pada": 3
           },
           "number": 3,
-          "sign": 8,
-          "sign_name": "viṣṇu"
+          "sign": 10,
+          "sign_name": "bhaga"
         },
         {
-          "amsha_index": 7,
-          "amsha_longitude": 229.6374736916044,
+          "amsha_index": 9,
+          "amsha_longitude": 273.1902133640656,
           "daily_speed": 357.3076730409705,
-          "ecliptic_index": 7,
-          "ecliptic_longitude": 229.6374736916044,
+          "ecliptic_index": 9,
+          "ecliptic_longitude": 273.1902133640656,
           "nakshatra": {
-            "ashvini_longitude": 207.5941505160224,
+            "ashvini_longitude": 207.59415051602244,
             "ayanamsa": 98,
-            "base_longitude": 229.6374736916044,
+            "base_longitude": 229.63747369160444,
             "index": 15,
             "naksize": 13.333333333333334,
             "name": "Vishakha",
             "pada": 3
           },
           "number": 4,
-          "sign": 9,
-          "sign_name": "aṃśu"
+          "sign": 11,
+          "sign_name": "pūṣā"
         },
         {
-          "amsha_index": 8,
-          "amsha_longitude": 260.14250114649025,
+          "amsha_index": 10,
+          "amsha_longitude": 303.6952408189514,
           "daily_speed": 342.65876182408795,
-          "ecliptic_index": 8,
-          "ecliptic_longitude": 260.14250114649025,
+          "ecliptic_index": 10,
+          "ecliptic_longitude": 303.6952408189514,
           "nakshatra": {
-            "ashvini_longitude": 239.68174432055366,
+            "ashvini_longitude": 239.68174432055372,
             "ayanamsa": 98,
-            "base_longitude": 260.14250114649025,
+            "base_longitude": 260.1425011464903,
             "index": 17,
             "naksize": 13.333333333333334,
             "name": "Jyeshtha",
             "pada": 4
           },
           "number": 5,
-          "sign": 10,
-          "sign_name": "bhaga"
+          "sign": 12,
+          "sign_name": "parjanya"
         },
         {
-          "amsha_index": 9,
-          "amsha_longitude": 293.57806671162575,
+          "amsha_index": 11,
+          "amsha_longitude": 337.1308063840869,
           "daily_speed": 301.2771840003659,
-          "ecliptic_index": 9,
-          "ecliptic_longitude": 293.57806671162575,
+          "ecliptic_index": 11,
+          "ecliptic_longitude": 337.1308063840869,
           "nakshatra": {
             "ashvini_longitude": 275.84665346120056,
             "ayanamsa": 98,
@@ -241,15 +241,15 @@
             "pada": 3
           },
           "number": 6,
-          "sign": 11,
-          "sign_name": "pūṣā"
+          "sign": 1,
+          "sign_name": "dhātā"
         },
         {
-          "amsha_index": 10,
-          "amsha_longitude": 326.20536991827066,
+          "amsha_index": 0,
+          "amsha_longitude": 9.758109590731806,
           "daily_speed": 282.5795922571326,
-          "ecliptic_index": 10,
-          "ecliptic_longitude": 326.20536991827066,
+          "ecliptic_index": 0,
+          "ecliptic_longitude": 9.758109590731806,
           "nakshatra": {
             "ashvini_longitude": 308.8538555271397,
             "ayanamsa": 98,
@@ -260,15 +260,15 @@
             "pada": 1
           },
           "number": 7,
-          "sign": 12,
-          "sign_name": "parjanya"
+          "sign": 2,
+          "sign_name": "aryamā"
         },
         {
-          "amsha_index": 11,
-          "amsha_longitude": 355.3645253587138,
+          "amsha_index": 1,
+          "amsha_longitude": 38.91726503117496,
           "daily_speed": 303.261814310454,
-          "ecliptic_index": 11,
-          "ecliptic_longitude": 355.3645253587138,
+          "ecliptic_index": 1,
+          "ecliptic_longitude": 38.91726503117496,
           "nakshatra": {
             "ashvini_longitude": 336.15200312236135,
             "ayanamsa": 98,
@@ -279,15 +279,15 @@
             "pada": 1
           },
           "number": 8,
-          "sign": 1,
-          "sign_name": "dhātā"
+          "sign": 3,
+          "sign_name": "mitra"
         },
         {
-          "amsha_index": 0,
-          "amsha_longitude": 22.21803759568627,
+          "amsha_index": 2,
+          "amsha_longitude": 65.77077726814741,
           "daily_speed": 337.2495793091173,
-          "ecliptic_index": 0,
-          "ecliptic_longitude": 22.21803759568627,
+          "ecliptic_index": 2,
+          "ecliptic_longitude": 65.77077726814741,
           "nakshatra": {
             "ashvini_longitude": 0.9495884415141695,
             "ayanamsa": 98,
@@ -298,34 +298,34 @@
             "pada": 1
           },
           "number": 9,
-          "sign": 2,
-          "sign_name": "aryamā"
+          "sign": 4,
+          "sign_name": "varuṇa"
         },
         {
-          "amsha_index": 1,
-          "amsha_longitude": 49.63747369160442,
+          "amsha_index": 3,
+          "amsha_longitude": 93.19021336406558,
           "daily_speed": 357.3076730409705,
-          "ecliptic_index": 1,
-          "ecliptic_longitude": 49.63747369160442,
+          "ecliptic_index": 3,
+          "ecliptic_longitude": 93.19021336406558,
           "nakshatra": {
-            "ashvini_longitude": 27.594150516022424,
+            "ashvini_longitude": 27.594150516022445,
             "ayanamsa": 98,
-            "base_longitude": 49.63747369160442,
+            "base_longitude": 49.63747369160444,
             "index": 2,
             "naksize": 13.333333333333334,
             "name": "Krittika",
             "pada": 1
           },
           "number": 10,
-          "sign": 3,
-          "sign_name": "mitra"
+          "sign": 5,
+          "sign_name": "indra"
         },
         {
-          "amsha_index": 2,
-          "amsha_longitude": 80.14250114649025,
+          "amsha_index": 4,
+          "amsha_longitude": 123.69524081895139,
           "daily_speed": 342.65876182408795,
-          "ecliptic_index": 2,
-          "ecliptic_longitude": 80.14250114649025,
+          "ecliptic_index": 4,
+          "ecliptic_longitude": 123.69524081895139,
           "nakshatra": {
             "ashvini_longitude": 59.68174432055369,
             "ayanamsa": 98,
@@ -336,15 +336,15 @@
             "pada": 2
           },
           "number": 11,
-          "sign": 4,
-          "sign_name": "varuṇa"
+          "sign": 6,
+          "sign_name": "vivasvān"
         },
         {
-          "amsha_index": 3,
-          "amsha_longitude": 113.57806671162575,
+          "amsha_index": 5,
+          "amsha_longitude": 157.1308063840869,
           "daily_speed": 301.2771840003659,
-          "ecliptic_index": 3,
-          "ecliptic_longitude": 113.57806671162575,
+          "ecliptic_index": 5,
+          "ecliptic_longitude": 157.1308063840869,
           "nakshatra": {
             "ashvini_longitude": 95.8466534612006,
             "ayanamsa": 98,
@@ -355,65 +355,65 @@
             "pada": 1
           },
           "number": 12,
-          "sign": 5,
-          "sign_name": "indra"
+          "sign": 7,
+          "sign_name": "tvaṣṭā"
         }
       ],
-      "lagna_sign": 6,
+      "lagna_sign": 8,
       "planets": {
         "Chiron": {
           "amsha": 1,
-          "amsha_index": 3,
-          "amsha_longitude": 101.20175315781263,
+          "amsha_index": 4,
+          "amsha_longitude": 144.7544928302738,
           "ayanamsa_id": 98,
           "declination": 15.816406896200883,
-          "dist": 10.501349090813713,
-          "dist_speed": 0.0,
-          "ecliptic_index": 3,
-          "ecliptic_longitude": 101.20175315781263,
+          "dist": 10.50134909081371,
+          "dist_speed": 0.009576184920222941,
+          "ecliptic_index": 4,
+          "ecliptic_longitude": 144.7544928302738,
           "equatorial_distance": 10.501349090813711,
           "id": "Chiron",
-          "lat": -7.177787165709753,
-          "lat_speed": 0.0,
-          "long": 101.20175315781263,
-          "long_speed": 0.0,
+          "lat": -7.177787165709758,
+          "lat_speed": 0.00693306568111615,
+          "long": 144.7544928302738,
+          "long_speed": -0.04183325106427221,
           "nakshatra": {
             "ashvini_longitude": 81.96237441399262,
             "ayanamsa": 98,
-            "base_longitude": 101.20175315781263,
+            "base_longitude": 101.20175315781262,
             "index": 6,
             "naksize": 13.333333333333334,
             "name": "Punarvasu",
             "pada": 1
           },
           "pnumber": 15,
-          "retrograde": false,
+          "retrograde": true,
           "right_ascension": 101.5560417646995,
-          "sign": 5,
-          "sign_name": "indra",
-          "sysflg": -8,
+          "sign": 6,
+          "sign_name": "vivasvān",
+          "sysflg": 256,
           "system": -8
         },
         "Earth": {
           "amsha": 1,
-          "amsha_index": 4,
-          "amsha_longitude": 144.9637203351494,
+          "amsha_index": 6,
+          "amsha_longitude": 188.51646000761048,
           "ayanamsa_id": 98,
           "declination": 0.0,
-          "dist": 0.9874845494693029,
-          "dist_speed": 0.0,
-          "ecliptic_index": 4,
-          "ecliptic_longitude": 144.9637203351494,
+          "dist": 0.9874845494693028,
+          "dist_speed": 0.00019744895382165412,
+          "ecliptic_index": 6,
+          "ecliptic_longitude": 188.51646000761048,
           "equatorial_distance": 0.0,
           "id": "Earth",
-          "lat": -0.00013249933475984382,
-          "lat_speed": 0.0,
-          "long": 144.9637203351494,
-          "long_speed": 0.0,
+          "lat": -0.00013249933476306355,
+          "lat_speed": -1.910329435140659e-05,
+          "long": 188.51646000761048,
+          "long_speed": 1.0103223799531786,
           "nakshatra": {
             "ashvini_longitude": 340.4063326492931,
             "ayanamsa": 98,
-            "base_longitude": 144.9637203351494,
+            "base_longitude": 144.96372033514933,
             "index": 25,
             "naksize": 13.333333333333334,
             "name": "U. Bhadrapada",
@@ -422,60 +422,60 @@
           "pnumber": 14,
           "retrograde": false,
           "right_ascension": 0.0,
-          "sign": 6,
-          "sign_name": "vivasvān",
-          "sysflg": -8,
+          "sign": 8,
+          "sign_name": "viṣṇu",
+          "sysflg": 256,
           "system": -8
         },
         "Jupiter": {
           "amsha": 1,
-          "amsha_index": 3,
-          "amsha_longitude": 91.00505450031845,
+          "amsha_index": 4,
+          "amsha_longitude": 134.5577941727796,
           "ayanamsa_id": 98,
           "declination": 23.425732172119336,
           "dist": 4.523656798959688,
-          "dist_speed": 0.0,
-          "ecliptic_index": 3,
-          "ecliptic_longitude": 91.00505450031845,
+          "dist_speed": 0.013145788324086511,
+          "ecliptic_index": 4,
+          "ecliptic_longitude": 134.5577941727796,
           "equatorial_distance": 4.5236567989596885,
           "id": "Jupiter",
           "lat": -0.01293322474097223,
-          "lat_speed": 0.0,
-          "long": 91.00505450031845,
-          "long_speed": 0.0,
+          "lat_speed": 0.002218111707744163,
+          "long": 134.5577941727796,
+          "long_speed": -0.0361793951910477,
           "nakshatra": {
             "ashvini_longitude": 71.50167948305068,
             "ayanamsa": 98,
-            "base_longitude": 91.00505450031845,
+            "base_longitude": 91.00505450031847,
             "index": 5,
             "naksize": 13.333333333333334,
             "name": "Ardra",
             "pada": 2
           },
           "pnumber": 5,
-          "retrograde": false,
+          "retrograde": true,
           "right_ascension": 91.09534683375756,
-          "sign": 5,
-          "sign_name": "indra",
-          "sysflg": -8,
+          "sign": 6,
+          "sign_name": "vivasvān",
+          "sysflg": 256,
           "system": -8
         },
         "Ketu": {
           "amsha": 1,
-          "amsha_index": 4,
-          "amsha_longitude": 136.44726032753886,
+          "amsha_index": 6,
+          "amsha_longitude": 180.0,
           "ayanamsa_id": 98,
           "declination": 15.909129943603713,
           "dist": 0.002556600758924083,
-          "dist_speed": 0.0,
-          "ecliptic_index": 4,
-          "ecliptic_longitude": 136.44726032753886,
+          "dist_speed": -1.5954722917828003e-05,
+          "ecliptic_index": 6,
+          "ecliptic_longitude": 180.0,
           "equatorial_distance": 0.002556600758924083,
           "id": "Ketu",
           "lat": 0.0,
           "lat_speed": 0.0,
-          "long": 136.44726032753886,
-          "long_speed": 0.0,
+          "long": 180.0,
+          "long_speed": -0.020583970744928966,
           "nakshatra": {
             "ashvini_longitude": 119.30998594204249,
             "ayanamsa": 98,
@@ -486,29 +486,29 @@
             "pada": 4
           },
           "pnumber": 11,
-          "retrograde": false,
+          "retrograde": true,
           "right_ascension": 138.90365329274937,
-          "sign": 6,
-          "sign_name": "vivasvān",
-          "sysflg": -8,
+          "sign": 8,
+          "sign_name": "viṣṇu",
+          "sysflg": 256,
           "system": -8
         },
         "Mars": {
           "amsha": 1,
-          "amsha_index": 9,
-          "amsha_longitude": 281.11172472560327,
+          "amsha_index": 10,
+          "amsha_longitude": 324.6644643980644,
           "ayanamsa_id": 98,
           "declination": -23.533275894165314,
           "dist": 2.0368418019359122,
-          "dist_speed": 0.0,
-          "ecliptic_index": 9,
-          "ecliptic_longitude": 281.11172472560327,
+          "dist_speed": -0.006566587881450017,
+          "ecliptic_index": 10,
+          "ecliptic_longitude": 324.6644643980644,
           "equatorial_distance": 2.036841801935912,
           "id": "Mars",
           "lat": -0.5576757760470686,
-          "lat_speed": 0.0,
-          "long": 281.11172472560327,
-          "long_speed": 0.0,
+          "lat_speed": -0.013051978188201386,
+          "long": 324.6644643980644,
+          "long_speed": 0.7281463931182067,
           "nakshatra": {
             "ashvini_longitude": 262.5401706909412,
             "ayanamsa": 98,
@@ -521,31 +521,31 @@
           "pnumber": 4,
           "retrograde": false,
           "right_ascension": 282.13383804164806,
-          "sign": 11,
-          "sign_name": "pūṣā",
-          "sysflg": -8,
+          "sign": 12,
+          "sign_name": "parjanya",
+          "sysflg": 256,
           "system": -8
         },
         "Mercury": {
           "amsha": 1,
-          "amsha_index": 10,
-          "amsha_longitude": 302.58237135562314,
+          "amsha_index": 11,
+          "amsha_longitude": 346.1351110280842,
           "ayanamsa_id": 98,
           "declination": -20.521801365455183,
           "dist": 1.186720106445547,
-          "dist_speed": 0.0,
-          "ecliptic_index": 10,
-          "ecliptic_longitude": 302.58237135562314,
+          "dist_speed": 0.012121139217060107,
+          "ecliptic_index": 11,
+          "ecliptic_longitude": 346.1351110280842,
           "equatorial_distance": 1.186720106445547,
           "id": "Mercury",
-          "lat": -0.9613814999718288,
-          "lat_speed": 0.0,
-          "long": 302.58237135562314,
-          "long_speed": 0.0,
+          "lat": -0.961381499971826,
+          "lat_speed": -0.11608343664668042,
+          "long": 346.1351110280842,
+          "long_speed": 1.3866794691033126,
           "nakshatra": {
             "ashvini_longitude": 285.50042430265654,
             "ayanamsa": 98,
-            "base_longitude": 302.58237135562314,
+            "base_longitude": 302.5823713556231,
             "index": 21,
             "naksize": 13.333333333333334,
             "name": "Shravana",
@@ -554,31 +554,31 @@
           "pnumber": 2,
           "retrograde": false,
           "right_ascension": 305.0940916533634,
-          "sign": 12,
-          "sign_name": "parjanya",
-          "sysflg": -8,
+          "sign": 1,
+          "sign_name": "dhātā",
+          "sysflg": 256,
           "system": -8
         },
         "Moon": {
           "amsha": 1,
-          "amsha_index": 6,
-          "amsha_longitude": 192.9269924325652,
+          "amsha_index": 7,
+          "amsha_longitude": 236.47973210502633,
           "ayanamsa_id": 98,
           "declination": -9.156119208575,
           "dist": 0.0026768891198923543,
-          "dist_speed": 0.0,
-          "ecliptic_index": 6,
-          "ecliptic_longitude": 192.9269924325652,
+          "dist_speed": 1.921039794667383e-05,
+          "ecliptic_index": 7,
+          "ecliptic_longitude": 236.47973210502633,
           "equatorial_distance": 0.002676889119892354,
           "id": "Moon",
-          "lat": -4.400182759438506,
-          "lat_speed": 0.0,
-          "long": 192.9269924325652,
-          "long_speed": 0.0,
+          "lat": -4.400182759438505,
+          "lat_speed": -0.6149324500970177,
+          "long": 236.47973210502633,
+          "long_speed": 12.135987928696204,
           "nakshatra": {
             "ashvini_longitude": 170.5643912735838,
             "ayanamsa": 98,
-            "base_longitude": 192.9269924325652,
+            "base_longitude": 192.92699243256516,
             "index": 12,
             "naksize": 13.333333333333334,
             "name": "Hasta",
@@ -587,27 +587,27 @@
           "pnumber": 1,
           "retrograde": false,
           "right_ascension": 190.15805862429067,
-          "sign": 8,
-          "sign_name": "viṣṇu",
-          "sysflg": -8,
+          "sign": 9,
+          "sign_name": "aṃśu",
+          "sysflg": 256,
           "system": -8
         },
         "Neptune": {
           "amsha": 1,
-          "amsha_index": 9,
-          "amsha_longitude": 283.57666804074563,
+          "amsha_index": 10,
+          "amsha_longitude": 327.1294077132068,
           "ayanamsa_id": 98,
           "declination": -21.90707934921841,
-          "dist": 30.94314474919463,
-          "dist_speed": 0.0,
-          "ecliptic_index": 9,
-          "ecliptic_longitude": 283.57666804074563,
+          "dist": 30.943144749194627,
+          "dist_speed": -0.01127826077353878,
+          "ecliptic_index": 10,
+          "ecliptic_longitude": 327.1294077132068,
           "equatorial_distance": 30.94314474919463,
           "id": "Neptune",
-          "lat": 0.8472950919336536,
-          "lat_speed": 0.0,
-          "long": 283.57666804074563,
-          "long_speed": 0.0,
+          "lat": 0.8472950919336537,
+          "lat_speed": 0.00015495787630211564,
+          "long": 327.1294077132068,
+          "long_speed": 0.030279982308737463,
           "nakshatra": {
             "ashvini_longitude": 265.0607840786393,
             "ayanamsa": 98,
@@ -620,31 +620,31 @@
           "pnumber": 8,
           "retrograde": false,
           "right_ascension": 284.6544514293462,
-          "sign": 11,
-          "sign_name": "pūṣā",
-          "sysflg": -8,
+          "sign": 12,
+          "sign_name": "parjanya",
+          "sysflg": 256,
           "system": -8
         },
         "Pluto": {
           "amsha": 1,
-          "amsha_index": 7,
-          "amsha_longitude": 227.77911227290403,
+          "amsha_index": 9,
+          "amsha_longitude": 271.3318519453652,
           "ayanamsa_id": 98,
           "declination": -2.1129041236895865,
           "dist": 29.521493676416533,
-          "dist_speed": 0.0,
-          "ecliptic_index": 7,
-          "ecliptic_longitude": 227.77911227290403,
+          "dist_speed": -0.016538611014629563,
+          "ecliptic_index": 9,
+          "ecliptic_longitude": 271.3318519453652,
           "equatorial_distance": 29.52149367641653,
           "id": "Pluto",
-          "lat": 15.610164166768074,
-          "lat_speed": 0.0,
-          "long": 227.77911227290403,
-          "long_speed": 0.0,
+          "lat": 15.610164166768078,
+          "lat_speed": 0.008100988810675877,
+          "long": 271.3318519453652,
+          "long_speed": 0.0031539569061241547,
           "nakshatra": {
             "ashvini_longitude": 210.04209400475514,
             "ayanamsa": 98,
-            "base_longitude": 227.77911227290403,
+            "base_longitude": 227.77911227290406,
             "index": 15,
             "naksize": 13.333333333333334,
             "name": "Vishakha",
@@ -653,27 +653,27 @@
           "pnumber": 9,
           "retrograde": false,
           "right_ascension": 229.63576135546202,
-          "sign": 9,
-          "sign_name": "aṃśu",
-          "sysflg": -8,
+          "sign": 11,
+          "sign_name": "pūṣā",
+          "sysflg": 256,
           "system": -8
         },
         "Rahu": {
           "amsha": 1,
-          "amsha_index": 10,
-          "amsha_longitude": 316.44726032753886,
+          "amsha_index": 0,
+          "amsha_longitude": 0.0,
           "ayanamsa_id": 98,
           "declination": -15.909129943603713,
           "dist": 0.002556600758924083,
-          "dist_speed": 0.0,
-          "ecliptic_index": 10,
-          "ecliptic_longitude": 316.44726032753886,
+          "dist_speed": -1.5954722917828003e-05,
+          "ecliptic_index": 0,
+          "ecliptic_longitude": 0.0,
           "equatorial_distance": 0.002556600758924083,
           "id": "Rahu",
           "lat": 0.0,
           "lat_speed": 0.0,
-          "long": 316.44726032753886,
-          "long_speed": 0.0,
+          "long": 0.0,
+          "long_speed": -0.020583970744928966,
           "nakshatra": {
             "ashvini_longitude": 299.3099859420425,
             "ayanamsa": 98,
@@ -684,33 +684,33 @@
             "pada": 2
           },
           "pnumber": 11,
-          "retrograde": false,
+          "retrograde": true,
           "right_ascension": 318.90365329274937,
-          "sign": 12,
-          "sign_name": "parjanya",
-          "sysflg": -8,
+          "sign": 2,
+          "sign_name": "aryamā",
+          "sysflg": 256,
           "system": -8
         },
         "Saturn": {
           "amsha": 1,
-          "amsha_index": 9,
-          "amsha_longitude": 290.63099988470316,
+          "amsha_index": 11,
+          "amsha_longitude": 334.1837395571643,
           "ayanamsa_id": 98,
           "declination": -21.61555478220749,
-          "dist": 10.823776922022887,
-          "dist_speed": 0.0,
-          "ecliptic_index": 9,
-          "ecliptic_longitude": 290.63099988470316,
+          "dist": 10.823776922022885,
+          "dist_speed": -0.009427047583138538,
+          "ecliptic_index": 11,
+          "ecliptic_longitude": 334.1837395571643,
           "equatorial_distance": 10.823776922022887,
           "id": "Saturn",
-          "lat": 0.24573322942854636,
-          "lat_speed": 0.0,
-          "long": 290.63099988470316,
-          "long_speed": 0.0,
+          "lat": 0.24573322942854872,
+          "lat_speed": -0.0009946950567458583,
+          "long": 334.1837395571643,
+          "long_speed": 0.10470337210962657,
           "nakshatra": {
             "ashvini_longitude": 272.677914477666,
             "ayanamsa": 98,
-            "base_longitude": 290.63099988470316,
+            "base_longitude": 290.6309998847032,
             "index": 20,
             "naksize": 13.333333333333334,
             "name": "U. Ashadha",
@@ -719,31 +719,31 @@
           "pnumber": 6,
           "retrograde": false,
           "right_ascension": 292.27158182837286,
-          "sign": 11,
-          "sign_name": "pūṣā",
-          "sysflg": -8,
+          "sign": 1,
+          "sign_name": "dhātā",
+          "sysflg": 256,
           "system": -8
         },
         "Sun": {
           "amsha": 1,
-          "amsha_index": 10,
-          "amsha_longitude": 324.9637203351494,
+          "amsha_index": 0,
+          "amsha_longitude": 8.516460007610476,
           "ayanamsa_id": 98,
           "declination": -13.202501935500171,
-          "dist": 0.9874845494693029,
-          "dist_speed": 0.0,
-          "ecliptic_index": 10,
-          "ecliptic_longitude": 324.9637203351494,
+          "dist": 0.9874845494693028,
+          "dist_speed": 0.00019744895382165412,
+          "ecliptic_index": 0,
+          "ecliptic_longitude": 8.516460007610476,
           "equatorial_distance": 0.9874845494693028,
           "id": "Sun",
-          "lat": -0.00013249933475984382,
-          "lat_speed": 0.0,
-          "long": 324.9637203351494,
-          "long_speed": 0.0,
+          "lat": -0.00013249933476306355,
+          "lat_speed": -1.910329435140659e-05,
+          "long": 8.516460007610476,
+          "long_speed": 1.0103223799531786,
           "nakshatra": {
             "ashvini_longitude": 307.6540742157271,
             "ayanamsa": 98,
-            "base_longitude": 324.9637203351494,
+            "base_longitude": 324.96372033514933,
             "index": 23,
             "naksize": 13.333333333333334,
             "name": "Shatabhisha",
@@ -752,31 +752,31 @@
           "pnumber": 0,
           "retrograde": false,
           "right_ascension": 327.247741566434,
-          "sign": 12,
-          "sign_name": "parjanya",
-          "sysflg": -8,
+          "sign": 2,
+          "sign_name": "aryamā",
+          "sysflg": 256,
           "system": -8
         },
         "Uranus": {
           "amsha": 1,
-          "amsha_index": 9,
-          "amsha_longitude": 278.16051126726995,
+          "amsha_index": 10,
+          "amsha_longitude": 321.71325093973104,
           "ayanamsa_id": 98,
           "declination": -23.471017446388842,
-          "dist": 20.050407683004064,
-          "dist_speed": 0.0,
-          "ecliptic_index": 9,
-          "ecliptic_longitude": 278.16051126726995,
+          "dist": 20.050407683004067,
+          "dist_speed": -0.012212246289083049,
+          "ecliptic_index": 10,
+          "ecliptic_longitude": 321.71325093973104,
           "equatorial_distance": 20.050407683004064,
           "id": "Uranus",
-          "lat": -0.2803913225342544,
-          "lat_speed": 0.0,
-          "long": 278.16051126726995,
-          "long_speed": 0.0,
+          "lat": -0.28039132253425186,
+          "lat_speed": -0.0003096875229703793,
+          "long": 321.71325093973104,
+          "long_speed": 0.04560649124973411,
           "nakshatra": {
             "ashvini_longitude": 259.3085538960403,
             "ayanamsa": 98,
-            "base_longitude": 278.16051126726995,
+            "base_longitude": 278.16051126726984,
             "index": 19,
             "naksize": 13.333333333333334,
             "name": "P. Ashadha",
@@ -785,31 +785,31 @@
           "pnumber": 7,
           "retrograde": false,
           "right_ascension": 278.90222124674716,
-          "sign": 11,
-          "sign_name": "pūṣā",
-          "sysflg": -8,
+          "sign": 12,
+          "sign_name": "parjanya",
+          "sysflg": 256,
           "system": -8
         },
         "Venus": {
           "amsha": 1,
-          "amsha_index": 9,
-          "amsha_longitude": 291.52524256772057,
+          "amsha_index": 11,
+          "amsha_longitude": 335.07798224018165,
           "ayanamsa_id": 98,
           "declination": -15.014103891976804,
-          "dist": 0.35839258673233665,
-          "dist_speed": 0.0,
-          "ecliptic_index": 9,
-          "ecliptic_longitude": 291.52524256772057,
+          "dist": 0.35839258673233676,
+          "dist_speed": 0.005926209792882662,
+          "ecliptic_index": 11,
+          "ecliptic_longitude": 335.07798224018165,
           "equatorial_distance": 0.3583925867323367,
           "id": "Venus",
-          "lat": 6.787467934636951,
-          "lat_speed": 0.0,
-          "long": 291.52524256772057,
-          "long_speed": 0.0,
+          "lat": 6.787467934636946,
+          "lat_speed": -0.09270788869858176,
+          "long": 335.07798224018165,
+          "long_speed": 0.21339172133458195,
           "nakshatra": {
             "ashvini_longitude": 272.5677337063087,
             "ayanamsa": 98,
-            "base_longitude": 291.52524256772057,
+            "base_longitude": 291.5252425677205,
             "index": 20,
             "naksize": 13.333333333333334,
             "name": "U. Ashadha",
@@ -818,9 +818,9 @@
           "pnumber": 3,
           "retrograde": false,
           "right_ascension": 292.16140105701555,
-          "sign": 11,
-          "sign_name": "pūṣā",
-          "sysflg": -8,
+          "sign": 1,
+          "sign_name": "dhātā",
+          "sysflg": 256,
           "system": -8
         }
       }
@@ -828,187 +828,187 @@
     "vargas": {
       "-10": {
         "amsha": -10,
-        "lagna_sign": 10,
+        "lagna_sign": 7,
         "planets": {
           "Chiron": {
-            "amsha_index": 6,
-            "amsha_longitude": 202.01753157812632
+            "amsha_index": 8,
+            "amsha_longitude": 247.5449283027379
           },
           "Earth": {
-            "amsha_index": 8,
-            "amsha_longitude": 249.6372033514939
+            "amsha_index": 4,
+            "amsha_longitude": 145.16460007610476
           },
           "Jupiter": {
-            "amsha_index": 3,
-            "amsha_longitude": 100.05054500318451
+            "amsha_index": 4,
+            "amsha_longitude": 145.5779417277961
           },
           "Ketu": {
-            "amsha_index": 5,
-            "amsha_longitude": 164.47260327538856
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
           },
           "Mars": {
-            "amsha_index": 0,
-            "amsha_longitude": 21.11724725603267
+            "amsha_index": 2,
+            "amsha_longitude": 66.6446439806441
           },
           "Mercury": {
-            "amsha_index": 6,
-            "amsha_longitude": 205.82371355623138
+            "amsha_index": 4,
+            "amsha_longitude": 131.35111028084225
           },
           "Moon": {
-            "amsha_index": 6,
-            "amsha_longitude": 189.26992432565214
+            "amsha_index": 3,
+            "amsha_longitude": 114.79732105026329
           },
           "Neptune": {
-            "amsha_index": 1,
-            "amsha_longitude": 45.766680407456306
+            "amsha_index": 3,
+            "amsha_longitude": 91.29407713206774
           },
           "Pluto": {
-            "amsha_index": 0,
-            "amsha_longitude": 27.791122729040296
+            "amsha_index": 9,
+            "amsha_longitude": 283.318519453652
           },
           "Rahu": {
-            "amsha_index": 11,
-            "amsha_longitude": 344.47260327538856
+            "amsha_index": 8,
+            "amsha_longitude": 240.0
           },
           "Saturn": {
-            "amsha_index": 3,
-            "amsha_longitude": 116.30999884703158
+            "amsha_index": 0,
+            "amsha_longitude": 11.837395571643015
           },
           "Sun": {
-            "amsha_index": 2,
-            "amsha_longitude": 69.6372033514939
+            "amsha_index": 10,
+            "amsha_longitude": 325.16460007610476
           },
           "Uranus": {
-            "amsha_index": 11,
-            "amsha_longitude": 351.60511267269953
+            "amsha_index": 1,
+            "amsha_longitude": 37.1325093973104
           },
           "Venus": {
-            "amsha_index": 4,
-            "amsha_longitude": 125.25242567720568
+            "amsha_index": 0,
+            "amsha_longitude": 20.779822401816546
           }
         }
       },
       "-100": {
         "amsha": -100,
-        "lagna_sign": 6,
+        "lagna_sign": 1,
         "planets": {
           "Chiron": {
-            "amsha_index": 6,
-            "amsha_longitude": 202.01753157812632
+            "amsha_index": 4,
+            "amsha_longitude": 127.5449283027379
           },
           "Earth": {
-            "amsha_index": 4,
-            "amsha_longitude": 129.6372033514939
+            "amsha_index": 0,
+            "amsha_longitude": 25.164600076104765
           },
           "Jupiter": {
-            "amsha_index": 3,
-            "amsha_longitude": 100.05054500318451
+            "amsha_index": 8,
+            "amsha_longitude": 265.5779417277961
           },
           "Ketu": {
-            "amsha_index": 7,
-            "amsha_longitude": 224.47260327538856
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
           },
           "Mars": {
-            "amsha_index": 0,
-            "amsha_longitude": 21.11724725603267
+            "amsha_index": 10,
+            "amsha_longitude": 306.6446439806441
           },
           "Mercury": {
-            "amsha_index": 6,
-            "amsha_longitude": 205.82371355623138
+            "amsha_index": 4,
+            "amsha_longitude": 131.35111028084225
           },
           "Moon": {
-            "amsha_index": 10,
-            "amsha_longitude": 309.26992432565214
+            "amsha_index": 3,
+            "amsha_longitude": 114.79732105026329
           },
           "Neptune": {
-            "amsha_index": 1,
-            "amsha_longitude": 45.766680407456306
+            "amsha_index": 9,
+            "amsha_longitude": 271.29407713206774
           },
           "Pluto": {
-            "amsha_index": 0,
-            "amsha_longitude": 27.791122729040296
+            "amsha_index": 9,
+            "amsha_longitude": 283.318519453652
           },
           "Rahu": {
-            "amsha_index": 1,
-            "amsha_longitude": 44.47260327538856
+            "amsha_index": 8,
+            "amsha_longitude": 240.0
           },
           "Saturn": {
-            "amsha_index": 3,
-            "amsha_longitude": 116.30999884703158
+            "amsha_index": 0,
+            "amsha_longitude": 11.837395571643015
           },
           "Sun": {
-            "amsha_index": 10,
-            "amsha_longitude": 309.6372033514939
+            "amsha_index": 6,
+            "amsha_longitude": 205.16460007610476
           },
           "Uranus": {
             "amsha_index": 11,
-            "amsha_longitude": 351.60511267269953
+            "amsha_longitude": 337.1325093973104
           },
           "Venus": {
-            "amsha_index": 4,
-            "amsha_longitude": 125.25242567720568
+            "amsha_index": 0,
+            "amsha_longitude": 20.779822401816546
           }
         }
       },
       "-12": {
         "amsha": -12,
-        "lagna_sign": 4,
+        "lagna_sign": 11,
         "planets": {
           "Chiron": {
-            "amsha_index": 7,
-            "amsha_longitude": 224.4210378937516
+            "amsha_index": 1,
+            "amsha_longitude": 57.05391396328548
           },
           "Earth": {
-            "amsha_index": 1,
-            "amsha_longitude": 59.564644021792674
+            "amsha_index": 9,
+            "amsha_longitude": 282.1975200913257
           },
           "Jupiter": {
-            "amsha_index": 3,
-            "amsha_longitude": 102.06065400382141
+            "amsha_index": 9,
+            "amsha_longitude": 294.6935300733553
           },
           "Ketu": {
-            "amsha_index": 10,
-            "amsha_longitude": 317.3671239304663
+            "amsha_index": 6,
+            "amsha_longitude": 180.0
           },
           "Mars": {
-            "amsha_index": 1,
-            "amsha_longitude": 43.3406967072392
+            "amsha_index": 7,
+            "amsha_longitude": 235.97357277677293
           },
           "Mercury": {
-            "amsha_index": 11,
-            "amsha_longitude": 330.98845626747766
+            "amsha_index": 5,
+            "amsha_longitude": 163.6213323370107
           },
           "Moon": {
-            "amsha_index": 11,
-            "amsha_longitude": 335.12390919078257
+            "amsha_index": 5,
+            "amsha_longitude": 167.75678526031595
           },
           "Neptune": {
-            "amsha_index": 2,
-            "amsha_longitude": 72.92001648894757
+            "amsha_index": 8,
+            "amsha_longitude": 265.5528925584813
           },
           "Pluto": {
-            "amsha_index": 2,
-            "amsha_longitude": 63.349347274848355
+            "amsha_index": 9,
+            "amsha_longitude": 285.9822233443824
           },
           "Rahu": {
-            "amsha_index": 4,
-            "amsha_longitude": 137.36712393046628
+            "amsha_index": 0,
+            "amsha_longitude": 0.0
           },
           "Saturn": {
-            "amsha_index": 5,
-            "amsha_longitude": 157.5719986164379
+            "amsha_index": 0,
+            "amsha_longitude": 20.204874685971618
           },
           "Sun": {
-            "amsha_index": 7,
-            "amsha_longitude": 239.56464402179267
+            "amsha_index": 3,
+            "amsha_longitude": 102.19752009132571
           },
           "Uranus": {
-            "amsha_index": 0,
-            "amsha_longitude": 7.92613520723944
+            "amsha_index": 6,
+            "amsha_longitude": 200.55901127677248
           },
           "Venus": {
-            "amsha_index": 5,
-            "amsha_longitude": 168.30291081264681
+            "amsha_index": 1,
+            "amsha_longitude": 30.935786882179855
           }
         }
       },
@@ -1018,1113 +1018,1113 @@
         "planets": {
           "Chiron": {
             "amsha_index": 8,
-            "amsha_longitude": 269.2280505250021
+            "amsha_longitude": 246.07188528438064
           },
           "Earth": {
-            "amsha_index": 8,
-            "amsha_longitude": 249.41952536239023
+            "amsha_index": 7,
+            "amsha_longitude": 226.26336012176762
           },
           "Jupiter": {
-            "amsha_index": 3,
-            "amsha_longitude": 106.08087200509522
+            "amsha_index": 2,
+            "amsha_longitude": 82.92470676447374
           },
           "Ketu": {
             "amsha_index": 3,
-            "amsha_longitude": 113.1561652406217
+            "amsha_longitude": 90.0
           },
           "Mars": {
             "amsha_index": 8,
-            "amsha_longitude": 267.78759560965227
+            "amsha_longitude": 244.63143036903057
           },
           "Mercury": {
-            "amsha_index": 8,
-            "amsha_longitude": 251.3179416899702
+            "amsha_index": 7,
+            "amsha_longitude": 228.1617764493476
           },
           "Moon": {
             "amsha_index": 9,
-            "amsha_longitude": 296.8318789210434
+            "amsha_longitude": 273.67571368042127
           },
           "Neptune": {
-            "amsha_index": 10,
-            "amsha_longitude": 307.2266886519301
+            "amsha_index": 9,
+            "amsha_longitude": 284.0705234113084
           },
           "Pluto": {
-            "amsha_index": 4,
-            "amsha_longitude": 134.46579636646447
+            "amsha_index": 3,
+            "amsha_longitude": 111.30963112584323
           },
           "Rahu": {
             "amsha_index": 3,
-            "amsha_longitude": 113.1561652406217
+            "amsha_longitude": 90.0
           },
           "Saturn": {
-            "amsha_index": 2,
-            "amsha_longitude": 60.09599815525053
+            "amsha_index": 1,
+            "amsha_longitude": 36.93983291462882
           },
           "Sun": {
-            "amsha_index": 8,
-            "amsha_longitude": 249.41952536239023
+            "amsha_index": 7,
+            "amsha_longitude": 226.26336012176762
           },
           "Uranus": {
-            "amsha_index": 7,
-            "amsha_longitude": 220.56818027631925
+            "amsha_index": 6,
+            "amsha_longitude": 197.41201503569664
           },
           "Venus": {
-            "amsha_index": 2,
-            "amsha_longitude": 74.40388108352909
+            "amsha_index": 1,
+            "amsha_longitude": 51.24771584290647
           }
         }
       },
       "-2": {
         "amsha": -2,
-        "lagna_sign": 12,
+        "lagna_sign": 8,
         "planets": {
           "Chiron": {
-            "amsha_index": 3,
-            "amsha_longitude": 112.40350631562526
+            "amsha_index": 10,
+            "amsha_longitude": 319.5089856605476
           },
           "Earth": {
-            "amsha_index": 10,
-            "amsha_longitude": 319.9274406702988
+            "amsha_index": 6,
+            "amsha_longitude": 197.03292001522095
           },
           "Jupiter": {
-            "amsha_index": 3,
-            "amsha_longitude": 92.0101090006369
+            "amsha_index": 4,
+            "amsha_longitude": 149.11558834555922
           },
           "Ketu": {
-            "amsha_index": 10,
-            "amsha_longitude": 302.8945206550777
+            "amsha_index": 6,
+            "amsha_longitude": 180.0
           },
           "Mars": {
-            "amsha_index": 9,
-            "amsha_longitude": 292.22344945120653
+            "amsha_index": 4,
+            "amsha_longitude": 139.32892879612882
           },
           "Mercury": {
-            "amsha_index": 10,
-            "amsha_longitude": 305.1647427112463
+            "amsha_index": 5,
+            "amsha_longitude": 152.27022205616845
           },
           "Moon": {
-            "amsha_index": 6,
-            "amsha_longitude": 205.85398486513043
+            "amsha_index": 1,
+            "amsha_longitude": 52.95946421005266
           },
           "Neptune": {
-            "amsha_index": 9,
-            "amsha_longitude": 297.15333608149126
+            "amsha_index": 4,
+            "amsha_longitude": 144.25881542641355
           },
           "Pluto": {
-            "amsha_index": 1,
-            "amsha_longitude": 35.55822454580806
+            "amsha_index": 9,
+            "amsha_longitude": 272.6637038907304
           },
           "Rahu": {
-            "amsha_index": 4,
-            "amsha_longitude": 122.89452065507771
+            "amsha_index": 0,
+            "amsha_longitude": 0.0
           },
           "Saturn": {
-            "amsha_index": 3,
-            "amsha_longitude": 101.26199976940632
+            "amsha_index": 11,
+            "amsha_longitude": 338.3674791143286
           },
           "Sun": {
-            "amsha_index": 4,
-            "amsha_longitude": 139.92744067029878
+            "amsha_index": 0,
+            "amsha_longitude": 17.032920015220952
           },
           "Uranus": {
-            "amsha_index": 9,
-            "amsha_longitude": 286.3210225345399
+            "amsha_index": 4,
+            "amsha_longitude": 133.42650187946208
           },
           "Venus": {
-            "amsha_index": 3,
-            "amsha_longitude": 103.05048513544114
+            "amsha_index": 11,
+            "amsha_longitude": 340.1559644803633
           }
         }
       },
       "-20": {
         "amsha": -20,
-        "lagna_sign": 10,
+        "lagna_sign": 3,
         "planets": {
           "Chiron": {
-            "amsha_index": 2,
-            "amsha_longitude": 74.03506315625265
+            "amsha_index": 7,
+            "amsha_longitude": 225.0898566054758
           },
           "Earth": {
-            "amsha_index": 7,
-            "amsha_longitude": 229.2744067029878
+            "amsha_index": 0,
+            "amsha_longitude": 20.329200152209523
           },
           "Jupiter": {
-            "amsha_index": 7,
-            "amsha_longitude": 230.10109000636902
+            "amsha_index": 0,
+            "amsha_longitude": 21.155883455592175
           },
           "Ketu": {
-            "amsha_index": 1,
-            "amsha_longitude": 58.94520655077713
+            "amsha_index": 7,
+            "amsha_longitude": 210.0
           },
           "Mars": {
-            "amsha_index": 2,
-            "amsha_longitude": 72.23449451206534
+            "amsha_index": 7,
+            "amsha_longitude": 223.2892879612882
           },
           "Mercury": {
-            "amsha_index": 4,
-            "amsha_longitude": 141.64742711246276
+            "amsha_index": 9,
+            "amsha_longitude": 292.7022205616845
           },
           "Moon": {
-            "amsha_index": 3,
-            "amsha_longitude": 108.53984865130428
+            "amsha_index": 8,
+            "amsha_longitude": 259.5946421005266
           },
           "Neptune": {
-            "amsha_index": 4,
-            "amsha_longitude": 121.53336081491261
+            "amsha_index": 9,
+            "amsha_longitude": 272.5881542641355
           },
           "Pluto": {
-            "amsha_index": 2,
-            "amsha_longitude": 85.58224545808059
+            "amsha_index": 7,
+            "amsha_longitude": 236.63703890730403
           },
           "Rahu": {
-            "amsha_index": 1,
-            "amsha_longitude": 58.94520655077713
+            "amsha_index": 7,
+            "amsha_longitude": 210.0
           },
           "Saturn": {
-            "amsha_index": 8,
-            "amsha_longitude": 262.61999769406316
+            "amsha_index": 1,
+            "amsha_longitude": 53.67479114328603
           },
           "Sun": {
-            "amsha_index": 7,
-            "amsha_longitude": 229.2744067029878
+            "amsha_index": 0,
+            "amsha_longitude": 20.329200152209523
           },
           "Uranus": {
-            "amsha_index": 0,
-            "amsha_longitude": 13.210225345399067
+            "amsha_index": 5,
+            "amsha_longitude": 164.2650187946208
           },
           "Venus": {
-            "amsha_index": 9,
-            "amsha_longitude": 280.50485135441136
+            "amsha_index": 2,
+            "amsha_longitude": 71.55964480363309
           }
         }
       },
       "-24": {
         "amsha": -24,
-        "lagna_sign": 12,
+        "lagna_sign": 11,
         "planets": {
           "Chiron": {
-            "amsha_index": 11,
-            "amsha_longitude": 358.8420757875032
+            "amsha_index": 9,
+            "amsha_longitude": 294.10782792657096
           },
           "Earth": {
-            "amsha_index": 9,
-            "amsha_longitude": 299.12928804358535
+            "amsha_index": 8,
+            "amsha_longitude": 264.3950401826514
           },
           "Jupiter": {
-            "amsha_index": 3,
-            "amsha_longitude": 114.12130800764282
+            "amsha_index": 1,
+            "amsha_longitude": 49.38706014671061
           },
           "Ketu": {
-            "amsha_index": 3,
-            "amsha_longitude": 94.73424786093256
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
           },
           "Mars": {
-            "amsha_index": 11,
-            "amsha_longitude": 356.6813934144784
+            "amsha_index": 9,
+            "amsha_longitude": 291.94714555354585
           },
           "Mercury": {
-            "amsha_index": 4,
-            "amsha_longitude": 121.97691253495532
+            "amsha_index": 3,
+            "amsha_longitude": 117.2426646740214
           },
           "Moon": {
             "amsha_index": 0,
-            "amsha_longitude": 10.24781838156514
+            "amsha_longitude": 5.513570520631902
           },
           "Neptune": {
-            "amsha_index": 1,
-            "amsha_longitude": 55.840032977895135
+            "amsha_index": 11,
+            "amsha_longitude": 351.1057851169626
           },
           "Pluto": {
-            "amsha_index": 5,
-            "amsha_longitude": 156.6986945496967
+            "amsha_index": 4,
+            "amsha_longitude": 121.96444668876484
           },
           "Rahu": {
-            "amsha_index": 3,
-            "amsha_longitude": 94.73424786093256
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
           },
           "Saturn": {
-            "amsha_index": 7,
-            "amsha_longitude": 225.1439972328758
+            "amsha_index": 6,
+            "amsha_longitude": 190.40974937194324
           },
           "Sun": {
-            "amsha_index": 9,
-            "amsha_longitude": 299.12928804358535
+            "amsha_index": 8,
+            "amsha_longitude": 264.3950401826514
           },
           "Uranus": {
-            "amsha_index": 9,
-            "amsha_longitude": 285.8522704144789
+            "amsha_index": 7,
+            "amsha_longitude": 221.11802255354496
           },
           "Venus": {
-            "amsha_index": 8,
-            "amsha_longitude": 246.60582162529363
+            "amsha_index": 7,
+            "amsha_longitude": 211.8715737643597
           }
         }
       },
       "-240": {
         "amsha": -240,
-        "lagna_sign": 8,
+        "lagna_sign": 9,
         "planets": {
           "Chiron": {
-            "amsha_index": 11,
-            "amsha_longitude": 358.8420757875032
+            "amsha_index": 7,
+            "amsha_longitude": 234.10782792657096
           },
           "Earth": {
-            "amsha_index": 7,
-            "amsha_longitude": 239.12928804358535
+            "amsha_index": 8,
+            "amsha_longitude": 264.3950401826514
           },
           "Jupiter": {
             "amsha_index": 3,
-            "amsha_longitude": 114.12130800764282
+            "amsha_longitude": 109.38706014671058
           },
           "Ketu": {
-            "amsha_index": 1,
-            "amsha_longitude": 34.734247860932555
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
           },
           "Mars": {
-            "amsha_index": 11,
-            "amsha_longitude": 356.6813934144784
+            "amsha_index": 7,
+            "amsha_longitude": 231.94714555354585
           },
           "Mercury": {
-            "amsha_index": 0,
-            "amsha_longitude": 1.9769125349553152
+            "amsha_index": 3,
+            "amsha_longitude": 117.2426646740214
           },
           "Moon": {
-            "amsha_index": 4,
-            "amsha_longitude": 130.24781838156514
+            "amsha_index": 0,
+            "amsha_longitude": 5.513570520631902
           },
           "Neptune": {
-            "amsha_index": 1,
-            "amsha_longitude": 55.840032977895135
+            "amsha_index": 5,
+            "amsha_longitude": 171.10578511696258
           },
           "Pluto": {
-            "amsha_index": 5,
-            "amsha_longitude": 156.6986945496967
+            "amsha_index": 4,
+            "amsha_longitude": 121.96444668876484
           },
           "Rahu": {
-            "amsha_index": 1,
-            "amsha_longitude": 34.734247860932555
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
           },
           "Saturn": {
-            "amsha_index": 7,
-            "amsha_longitude": 225.1439972328758
+            "amsha_index": 6,
+            "amsha_longitude": 190.40974937194324
           },
           "Sun": {
-            "amsha_index": 7,
-            "amsha_longitude": 239.12928804358535
+            "amsha_index": 8,
+            "amsha_longitude": 264.3950401826514
           },
           "Uranus": {
             "amsha_index": 9,
-            "amsha_longitude": 285.8522704144789
+            "amsha_longitude": 281.11802255354496
           },
           "Venus": {
-            "amsha_index": 8,
-            "amsha_longitude": 246.60582162529363
+            "amsha_index": 7,
+            "amsha_longitude": 211.8715737643597
           }
         }
       },
       "-27": {
         "amsha": -27,
-        "lagna_sign": 3,
+        "lagna_sign": 6,
         "planets": {
           "Chiron": {
-            "amsha_index": 9,
-            "amsha_longitude": 272.44733526094103
+            "amsha_index": 0,
+            "amsha_longitude": 8.371306417392248
           },
           "Earth": {
-            "amsha_index": 0,
-            "amsha_longitude": 14.02044904903346
+            "amsha_index": 3,
+            "amsha_longitude": 109.94442020548286
           },
           "Jupiter": {
-            "amsha_index": 11,
-            "amsha_longitude": 357.13647150859816
+            "amsha_index": 3,
+            "amsha_longitude": 93.06044266504944
           },
           "Ketu": {
-            "amsha_index": 4,
-            "amsha_longitude": 144.07602884354907
+            "amsha_index": 8,
+            "amsha_longitude": 240.0
           },
           "Mars": {
-            "amsha_index": 3,
-            "amsha_longitude": 90.01656759128821
+            "amsha_index": 6,
+            "amsha_longitude": 185.94053874773897
           },
           "Mercury": {
-            "amsha_index": 10,
-            "amsha_longitude": 309.72402660182473
+            "amsha_index": 1,
+            "amsha_longitude": 45.64799775827407
           },
           "Moon": {
-            "amsha_index": 7,
-            "amsha_longitude": 229.02879567926084
+            "amsha_index": 10,
+            "amsha_longitude": 324.9527668357109
           },
           "Neptune": {
-            "amsha_index": 5,
-            "amsha_longitude": 156.57003710013203
+            "amsha_index": 8,
+            "amsha_longitude": 252.4940082565829
           },
           "Pluto": {
-            "amsha_index": 3,
-            "amsha_longitude": 90.03603136840877
+            "amsha_index": 6,
+            "amsha_longitude": 185.96000252486044
           },
           "Rahu": {
-            "amsha_index": 10,
-            "amsha_longitude": 324.0760288435491
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
           },
           "Saturn": {
-            "amsha_index": 11,
-            "amsha_longitude": 347.0369968869852
+            "amsha_index": 2,
+            "amsha_longitude": 82.96096804343614
           },
           "Sun": {
-            "amsha_index": 6,
-            "amsha_longitude": 194.02044904903346
+            "amsha_index": 9,
+            "amsha_longitude": 289.94442020548286
           },
           "Uranus": {
-            "amsha_index": 0,
-            "amsha_longitude": 10.33380421628874
+            "amsha_index": 3,
+            "amsha_longitude": 106.25777537273802
           },
           "Venus": {
-            "amsha_index": 0,
-            "amsha_longitude": 11.181549328455276
+            "amsha_index": 3,
+            "amsha_longitude": 107.10552048490467
           }
         }
       },
       "-3": {
         "amsha": -3,
-        "lagna_sign": 2,
+        "lagna_sign": 8,
         "planets": {
           "Chiron": {
-            "amsha_index": 7,
-            "amsha_longitude": 213.6052594734379
+            "amsha_index": 0,
+            "amsha_longitude": 14.26347849082137
           },
           "Earth": {
-            "amsha_index": 0,
-            "amsha_longitude": 14.891161005448168
+            "amsha_index": 6,
+            "amsha_longitude": 205.54938002283143
           },
           "Jupiter": {
-            "amsha_index": 3,
-            "amsha_longitude": 93.01516350095535
+            "amsha_index": 8,
+            "amsha_longitude": 253.67338251833883
           },
           "Ketu": {
-            "amsha_index": 8,
-            "amsha_longitude": 259.34178098261657
+            "amsha_index": 6,
+            "amsha_longitude": 180.0
           },
           "Mars": {
-            "amsha_index": 1,
-            "amsha_longitude": 33.3351741768098
+            "amsha_index": 6,
+            "amsha_longitude": 193.99339319419323
           },
           "Mercury": {
-            "amsha_index": 10,
-            "amsha_longitude": 307.7471140668694
+            "amsha_index": 3,
+            "amsha_longitude": 108.40533308425267
           },
           "Moon": {
-            "amsha_index": 10,
-            "amsha_longitude": 308.78097729769564
+            "amsha_index": 3,
+            "amsha_longitude": 109.43919631507899
           },
           "Neptune": {
-            "amsha_index": 1,
-            "amsha_longitude": 40.73000412223689
+            "amsha_index": 6,
+            "amsha_longitude": 201.38822313962032
           },
           "Pluto": {
-            "amsha_index": 11,
-            "amsha_longitude": 353.33733681871206
+            "amsha_index": 9,
+            "amsha_longitude": 273.9955558360956
           },
           "Rahu": {
-            "amsha_index": 2,
-            "amsha_longitude": 79.34178098261657
+            "amsha_index": 0,
+            "amsha_longitude": 0.0
           },
           "Saturn": {
-            "amsha_index": 5,
-            "amsha_longitude": 151.89299965410947
+            "amsha_index": 11,
+            "amsha_longitude": 342.5512186714929
           },
           "Sun": {
-            "amsha_index": 6,
-            "amsha_longitude": 194.89116100544817
+            "amsha_index": 0,
+            "amsha_longitude": 25.54938002283143
           },
           "Uranus": {
-            "amsha_index": 9,
-            "amsha_longitude": 294.48153380180986
+            "amsha_index": 6,
+            "amsha_longitude": 185.13975281919312
           },
           "Venus": {
-            "amsha_index": 5,
-            "amsha_longitude": 154.5757277031617
+            "amsha_index": 11,
+            "amsha_longitude": 345.23394672054496
           }
         }
       },
       "-4": {
         "amsha": -4,
-        "lagna_sign": 3,
+        "lagna_sign": 11,
         "planets": {
           "Chiron": {
-            "amsha_index": 6,
-            "amsha_longitude": 194.80701263125053
+            "amsha_index": 1,
+            "amsha_longitude": 39.01797132109516
           },
           "Earth": {
-            "amsha_index": 1,
-            "amsha_longitude": 39.85488134059756
+            "amsha_index": 9,
+            "amsha_longitude": 274.0658400304419
           },
           "Jupiter": {
-            "amsha_index": 3,
-            "amsha_longitude": 94.0202180012738
+            "amsha_index": 7,
+            "amsha_longitude": 238.23117669111843
           },
           "Ketu": {
-            "amsha_index": 10,
-            "amsha_longitude": 305.7890413101554
+            "amsha_index": 6,
+            "amsha_longitude": 180.0
           },
           "Mars": {
-            "amsha_index": 0,
-            "amsha_longitude": 14.446898902413068
+            "amsha_index": 7,
+            "amsha_longitude": 218.65785759225764
           },
           "Mercury": {
-            "amsha_index": 10,
-            "amsha_longitude": 310.32948542249255
+            "amsha_index": 5,
+            "amsha_longitude": 154.5404441123369
           },
           "Moon": {
-            "amsha_index": 9,
-            "amsha_longitude": 291.70796973026086
+            "amsha_index": 4,
+            "amsha_longitude": 135.91892842010532
           },
           "Neptune": {
-            "amsha_index": 0,
-            "amsha_longitude": 24.306672162982522
+            "amsha_index": 7,
+            "amsha_longitude": 228.5176308528271
           },
           "Pluto": {
-            "amsha_index": 1,
-            "amsha_longitude": 41.11644909161612
+            "amsha_index": 9,
+            "amsha_longitude": 275.3274077814608
           },
           "Rahu": {
-            "amsha_index": 4,
-            "amsha_longitude": 125.78904131015543
+            "amsha_index": 0,
+            "amsha_longitude": 0.0
           },
           "Saturn": {
-            "amsha_index": 3,
-            "amsha_longitude": 112.52399953881263
+            "amsha_index": 11,
+            "amsha_longitude": 346.7349582286572
           },
           "Sun": {
-            "amsha_index": 7,
-            "amsha_longitude": 219.85488134059756
+            "amsha_index": 3,
+            "amsha_longitude": 94.0658400304419
           },
           "Uranus": {
-            "amsha_index": 0,
-            "amsha_longitude": 2.6420450690798134
+            "amsha_index": 4,
+            "amsha_longitude": 146.85300375892416
           },
           "Venus": {
-            "amsha_index": 3,
-            "amsha_longitude": 116.10097027088227
+            "amsha_index": 11,
+            "amsha_longitude": 350.3119289607266
           }
         }
       },
       "-40": {
         "amsha": -40,
-        "lagna_sign": 5,
+        "lagna_sign": 8,
         "planets": {
           "Chiron": {
-            "amsha_index": 1,
-            "amsha_longitude": 58.070126312505295
+            "amsha_index": 2,
+            "amsha_longitude": 60.179713210951604
           },
           "Earth": {
-            "amsha_index": 2,
-            "amsha_longitude": 68.54881340597558
+            "amsha_index": 4,
+            "amsha_longitude": 130.65840030441905
           },
           "Jupiter": {
             "amsha_index": 0,
-            "amsha_longitude": 10.20218001273804
+            "amsha_longitude": 12.31176691118435
           },
           "Ketu": {
-            "amsha_index": 2,
-            "amsha_longitude": 87.89041310155426
+            "amsha_index": 5,
+            "amsha_longitude": 150.0
           },
           "Mars": {
             "amsha_index": 1,
-            "amsha_longitude": 54.46898902413068
+            "amsha_longitude": 56.57857592257642
           },
           "Mercury": {
             "amsha_index": 8,
-            "amsha_longitude": 253.29485422492553
+            "amsha_longitude": 255.404441123369
           },
           "Moon": {
             "amsha_index": 10,
-            "amsha_longitude": 307.07969730260857
+            "amsha_longitude": 309.18928420105317
           },
           "Neptune": {
             "amsha_index": 5,
-            "amsha_longitude": 153.06672162982522
+            "amsha_longitude": 155.17630852827097
           },
           "Pluto": {
-            "amsha_index": 10,
-            "amsha_longitude": 321.1644909161612
+            "amsha_index": 0,
+            "amsha_longitude": 23.274077814608063
           },
           "Rahu": {
-            "amsha_index": 2,
-            "amsha_longitude": 87.89041310155426
+            "amsha_index": 5,
+            "amsha_longitude": 150.0
           },
           "Saturn": {
-            "amsha_index": 2,
-            "amsha_longitude": 75.23999538812632
+            "amsha_index": 4,
+            "amsha_longitude": 137.34958228657206
           },
           "Sun": {
-            "amsha_index": 2,
-            "amsha_longitude": 68.54881340597558
+            "amsha_index": 4,
+            "amsha_longitude": 130.65840030441905
           },
           "Uranus": {
             "amsha_index": 9,
-            "amsha_longitude": 296.42045069079813
+            "amsha_longitude": 298.5300375892416
           },
           "Venus": {
-            "amsha_index": 3,
-            "amsha_longitude": 111.00970270882272
+            "amsha_index": 5,
+            "amsha_longitude": 173.11928960726618
           }
         }
       },
       "-45": {
         "amsha": -45,
-        "lagna_sign": 12,
+        "lagna_sign": 7,
         "planets": {
           "Chiron": {
-            "amsha_index": 7,
-            "amsha_longitude": 234.0788921015685
+            "amsha_index": 8,
+            "amsha_longitude": 243.95217736232053
           },
           "Earth": {
-            "amsha_index": 8,
-            "amsha_longitude": 253.36741508172258
+            "amsha_index": 3,
+            "amsha_longitude": 113.24070034247143
           },
           "Jupiter": {
             "amsha_index": 4,
-            "amsha_longitude": 135.2274525143303
+            "amsha_longitude": 145.1007377750824
           },
           "Ketu": {
-            "amsha_index": 7,
-            "amsha_longitude": 230.12671473924854
+            "amsha_index": 3,
+            "amsha_longitude": 90.0
           },
           "Mars": {
             "amsha_index": 7,
-            "amsha_longitude": 230.027612652147
+            "amsha_longitude": 239.90089791289847
           },
           "Mercury": {
-            "amsha_index": 10,
-            "amsha_longitude": 326.2067110030412
+            "amsha_index": 11,
+            "amsha_longitude": 336.07999626379024
           },
           "Moon": {
             "amsha_index": 10,
-            "amsha_longitude": 311.7146594654346
+            "amsha_longitude": 321.5879447261848
           },
           "Neptune": {
             "amsha_index": 11,
-            "amsha_longitude": 340.9500618335534
+            "amsha_longitude": 350.82334709430484
           },
           "Pluto": {
-            "amsha_index": 9,
-            "amsha_longitude": 290.06005228068136
+            "amsha_index": 4,
+            "amsha_longitude": 149.93333754143407
           },
           "Rahu": {
-            "amsha_index": 7,
-            "amsha_longitude": 230.12671473924854
+            "amsha_index": 3,
+            "amsha_longitude": 90.0
           },
           "Saturn": {
-            "amsha_index": 9,
-            "amsha_longitude": 298.39499481164216
+            "amsha_index": 5,
+            "amsha_longitude": 158.2682800723935
           },
           "Sun": {
-            "amsha_index": 8,
-            "amsha_longitude": 253.36741508172258
+            "amsha_index": 3,
+            "amsha_longitude": 113.24070034247143
           },
           "Uranus": {
             "amsha_index": 3,
-            "amsha_longitude": 97.2230070271479
+            "amsha_longitude": 107.09629228789686
           },
           "Venus": {
-            "amsha_index": 11,
-            "amsha_longitude": 338.6359155474256
+            "amsha_index": 6,
+            "amsha_longitude": 198.50920080817446
           }
         }
       },
       "-60": {
         "amsha": -60,
-        "lagna_sign": 10,
+        "lagna_sign": 3,
         "planets": {
           "Chiron": {
-            "amsha_index": 1,
-            "amsha_longitude": 42.10518946875794
+            "amsha_index": 5,
+            "amsha_longitude": 165.2695698164274
           },
           "Earth": {
-            "amsha_index": 5,
-            "amsha_longitude": 177.82322010896337
+            "amsha_index": 11,
+            "amsha_longitude": 330.98760045662857
           },
           "Jupiter": {
-            "amsha_index": 5,
-            "amsha_longitude": 150.30327001910706
+            "amsha_index": 9,
+            "amsha_longitude": 273.4676503667765
           },
           "Ketu": {
-            "amsha_index": 0,
-            "amsha_longitude": 26.83561965233139
+            "amsha_index": 6,
+            "amsha_longitude": 180.0
           },
           "Mars": {
-            "amsha_index": 7,
-            "amsha_longitude": 216.70348353619602
+            "amsha_index": 11,
+            "amsha_longitude": 339.86786388386463
           },
           "Mercury": {
-            "amsha_index": 3,
-            "amsha_longitude": 94.9422813373883
+            "amsha_index": 7,
+            "amsha_longitude": 218.1066616850535
           },
           "Moon": {
-            "amsha_index": 7,
-            "amsha_longitude": 235.61954595391285
+            "amsha_index": 11,
+            "amsha_longitude": 358.78392630157975
           },
           "Neptune": {
-            "amsha_index": 0,
-            "amsha_longitude": 4.600082444737836
+            "amsha_index": 4,
+            "amsha_longitude": 127.76446279240645
           },
           "Pluto": {
-            "amsha_index": 6,
-            "amsha_longitude": 196.74673637424178
+            "amsha_index": 11,
+            "amsha_longitude": 349.9111167219121
           },
           "Rahu": {
-            "amsha_index": 6,
-            "amsha_longitude": 206.8356196523314
+            "amsha_index": 0,
+            "amsha_longitude": 0.0
           },
           "Saturn": {
-            "amsha_index": 2,
-            "amsha_longitude": 67.85999308218948
+            "amsha_index": 7,
+            "amsha_longitude": 221.0243734298581
           },
           "Sun": {
-            "amsha_index": 11,
-            "amsha_longitude": 357.82322010896337
+            "amsha_index": 5,
+            "amsha_longitude": 150.98760045662857
           },
           "Uranus": {
-            "amsha_index": 1,
-            "amsha_longitude": 39.6306760361972
+            "amsha_index": 5,
+            "amsha_longitude": 162.7950563838624
           },
           "Venus": {
-            "amsha_index": 4,
-            "amsha_longitude": 121.51455406323407
+            "amsha_index": 9,
+            "amsha_longitude": 274.6789344108993
           }
         }
       },
       "12": {
         "amsha": 12,
-        "lagna_sign": 11,
+        "lagna_sign": 4,
         "planets": {
           "Chiron": {
-            "amsha_index": 3,
-            "amsha_longitude": 104.42103789375142
+            "amsha_index": 8,
+            "amsha_longitude": 267.0539139632856
           },
           "Earth": {
-            "amsha_index": 8,
-            "amsha_longitude": 269.56464402179245
+            "amsha_index": 2,
+            "amsha_longitude": 72.19752009132571
           },
           "Jupiter": {
-            "amsha_index": 11,
-            "amsha_longitude": 342.06065400382136
+            "amsha_index": 4,
+            "amsha_longitude": 144.69353007335508
           },
           "Ketu": {
-            "amsha_index": 5,
-            "amsha_longitude": 167.3671239304665
+            "amsha_index": 11,
+            "amsha_longitude": 330.0
           },
           "Mars": {
-            "amsha_index": 3,
-            "amsha_longitude": 103.3406967072392
+            "amsha_index": 8,
+            "amsha_longitude": 265.9735727767729
           },
           "Mercury": {
-            "amsha_index": 0,
-            "amsha_longitude": 0.9884562674774315
+            "amsha_index": 5,
+            "amsha_longitude": 163.62133233701115
           },
           "Moon": {
-            "amsha_index": 4,
-            "amsha_longitude": 125.1239091907828
+            "amsha_index": 9,
+            "amsha_longitude": 287.7567852603156
           },
           "Neptune": {
-            "amsha_index": 4,
-            "amsha_longitude": 132.92001648894757
+            "amsha_index": 9,
+            "amsha_longitude": 295.5528925584813
           },
           "Pluto": {
-            "amsha_index": 6,
-            "amsha_longitude": 183.3493472748487
+            "amsha_index": 11,
+            "amsha_longitude": 345.9822233443824
           },
           "Rahu": {
-            "amsha_index": 5,
-            "amsha_longitude": 167.36712393046673
+            "amsha_index": 11,
+            "amsha_longitude": 330.0
           },
           "Saturn": {
-            "amsha_index": 7,
-            "amsha_longitude": 217.57199861643767
+            "amsha_index": 0,
+            "amsha_longitude": 20.204874685971845
           },
           "Sun": {
-            "amsha_index": 8,
-            "amsha_longitude": 269.56464402179245
+            "amsha_index": 2,
+            "amsha_longitude": 72.19752009132571
           },
           "Uranus": {
-            "amsha_index": 2,
-            "amsha_longitude": 67.92613520723944
+            "amsha_index": 7,
+            "amsha_longitude": 230.55901127677225
           },
           "Venus": {
-            "amsha_index": 7,
-            "amsha_longitude": 228.3029108126466
+            "amsha_index": 1,
+            "amsha_longitude": 30.935786882179855
           }
         }
       },
       "2": {
         "amsha": 2,
-        "lagna_sign": 12,
+        "lagna_sign": 3,
         "planets": {
           "Chiron": {
-            "amsha_index": 7,
-            "amsha_longitude": 232.40350631562524
+            "amsha_index": 10,
+            "amsha_longitude": 319.5089856605476
           },
           "Earth": {
-            "amsha_index": 10,
-            "amsha_longitude": 319.9274406702988
+            "amsha_index": 1,
+            "amsha_longitude": 47.03292001522095
           },
           "Jupiter": {
-            "amsha_index": 7,
-            "amsha_longitude": 212.0101090006369
+            "amsha_index": 9,
+            "amsha_longitude": 299.1155883455592
           },
           "Ketu": {
-            "amsha_index": 10,
-            "amsha_longitude": 302.8945206550777
+            "amsha_index": 1,
+            "amsha_longitude": 30.0
           },
           "Mars": {
-            "amsha_index": 7,
-            "amsha_longitude": 232.22344945120653
+            "amsha_index": 10,
+            "amsha_longitude": 319.3289287961288
           },
           "Mercury": {
-            "amsha_index": 9,
-            "amsha_longitude": 275.1647427112463
+            "amsha_index": 0,
+            "amsha_longitude": 2.27022205616845
           },
           "Moon": {
-            "amsha_index": 1,
-            "amsha_longitude": 55.85398486513043
+            "amsha_index": 4,
+            "amsha_longitude": 142.9594642100526
           },
           "Neptune": {
-            "amsha_index": 7,
-            "amsha_longitude": 237.15333608149126
+            "amsha_index": 10,
+            "amsha_longitude": 324.25881542641355
           },
           "Pluto": {
-            "amsha_index": 4,
-            "amsha_longitude": 125.55822454580812
+            "amsha_index": 7,
+            "amsha_longitude": 212.6637038907304
           },
           "Rahu": {
-            "amsha_index": 10,
-            "amsha_longitude": 302.8945206550777
+            "amsha_index": 1,
+            "amsha_longitude": 30.0
           },
           "Saturn": {
-            "amsha_index": 8,
-            "amsha_longitude": 251.26199976940632
+            "amsha_index": 11,
+            "amsha_longitude": 338.3674791143286
           },
           "Sun": {
-            "amsha_index": 10,
-            "amsha_longitude": 319.9274406702988
+            "amsha_index": 1,
+            "amsha_longitude": 47.03292001522095
           },
           "Uranus": {
-            "amsha_index": 7,
-            "amsha_longitude": 226.3210225345399
+            "amsha_index": 10,
+            "amsha_longitude": 313.4265018794621
           },
           "Venus": {
-            "amsha_index": 8,
-            "amsha_longitude": 253.05048513544114
+            "amsha_index": 11,
+            "amsha_longitude": 340.1559644803633
           }
         }
       },
       "3": {
         "amsha": 3,
-        "lagna_sign": 6,
+        "lagna_sign": 10,
         "planets": {
           "Chiron": {
-            "amsha_index": 0,
-            "amsha_longitude": 3.6052594734378545
+            "amsha_index": 4,
+            "amsha_longitude": 134.2634784908214
           },
           "Earth": {
-            "amsha_index": 4,
-            "amsha_longitude": 134.8911610054481
+            "amsha_index": 8,
+            "amsha_longitude": 265.54938002283143
           },
           "Jupiter": {
-            "amsha_index": 11,
-            "amsha_longitude": 333.01516350095534
+            "amsha_index": 3,
+            "amsha_longitude": 103.67338251833877
           },
           "Ketu": {
-            "amsha_index": 3,
-            "amsha_longitude": 109.34178098261663
+            "amsha_index": 8,
+            "amsha_longitude": 240.0
           },
           "Mars": {
-            "amsha_index": 6,
-            "amsha_longitude": 183.3351741768098
+            "amsha_index": 10,
+            "amsha_longitude": 313.99339319419323
           },
           "Mercury": {
-            "amsha_index": 8,
-            "amsha_longitude": 247.74711406686936
+            "amsha_index": 0,
+            "amsha_longitude": 18.40533308425279
           },
           "Moon": {
-            "amsha_index": 9,
-            "amsha_longitude": 278.7809772976957
+            "amsha_index": 1,
+            "amsha_longitude": 49.4391963150789
           },
           "Neptune": {
-            "amsha_index": 6,
-            "amsha_longitude": 190.7300041222369
+            "amsha_index": 10,
+            "amsha_longitude": 321.3882231396203
           },
           "Pluto": {
-            "amsha_index": 0,
-            "amsha_longitude": 23.337336818712174
+            "amsha_index": 5,
+            "amsha_longitude": 153.9955558360956
           },
           "Rahu": {
-            "amsha_index": 9,
-            "amsha_longitude": 289.34178098261657
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
           },
           "Saturn": {
-            "amsha_index": 7,
-            "amsha_longitude": 211.89299965410942
+            "amsha_index": 11,
+            "amsha_longitude": 342.55121867149296
           },
           "Sun": {
-            "amsha_index": 10,
-            "amsha_longitude": 314.8911610054481
+            "amsha_index": 2,
+            "amsha_longitude": 85.54938002283143
           },
           "Uranus": {
-            "amsha_index": 5,
-            "amsha_longitude": 174.48153380180986
+            "amsha_index": 10,
+            "amsha_longitude": 305.13975281919306
           },
           "Venus": {
-            "amsha_index": 7,
-            "amsha_longitude": 214.57572770316165
+            "amsha_index": 11,
+            "amsha_longitude": 345.23394672054496
           }
         }
       },
       "30": {
         "amsha": 30,
-        "lagna_sign": 9,
+        "lagna_sign": 4,
         "planets": {
           "Chiron": {
-            "amsha_index": 10,
-            "amsha_longitude": 306.05259473437854
+            "amsha_index": 5,
+            "amsha_longitude": 172.634784908214
           },
           "Earth": {
-            "amsha_index": 5,
-            "amsha_longitude": 178.91161005448157
+            "amsha_index": 1,
+            "amsha_longitude": 45.493800228314285
           },
           "Jupiter": {
-            "amsha_index": 0,
-            "amsha_longitude": 0.15163500955350173
+            "amsha_index": 7,
+            "amsha_longitude": 226.73382518338803
           },
           "Ketu": {
-            "amsha_index": 9,
-            "amsha_longitude": 283.41780982616547
+            "amsha_index": 5,
+            "amsha_longitude": 150.0
           },
           "Mars": {
-            "amsha_index": 10,
-            "amsha_longitude": 303.3517417680978
+            "amsha_index": 5,
+            "amsha_longitude": 169.93393194193231
           },
           "Mercury": {
-            "amsha_index": 7,
-            "amsha_longitude": 227.47114066869472
+            "amsha_index": 3,
+            "amsha_longitude": 94.05333084252743
           },
           "Moon": {
-            "amsha_index": 5,
-            "amsha_longitude": 177.80977297695608
+            "amsha_index": 1,
+            "amsha_longitude": 44.3919631507888
           },
           "Neptune": {
-            "amsha_index": 0,
-            "amsha_longitude": 17.300041222368236
+            "amsha_index": 8,
+            "amsha_longitude": 243.88223139620277
           },
           "Pluto": {
-            "amsha_index": 4,
-            "amsha_longitude": 143.37336818712174
+            "amsha_index": 0,
+            "amsha_longitude": 9.955558360956275
           },
           "Rahu": {
-            "amsha_index": 9,
-            "amsha_longitude": 283.41780982616547
+            "amsha_index": 5,
+            "amsha_longitude": 150.0
           },
           "Saturn": {
-            "amsha_index": 7,
-            "amsha_longitude": 228.92999654109553
+            "amsha_index": 3,
+            "amsha_longitude": 95.51218671492825
           },
           "Sun": {
-            "amsha_index": 5,
-            "amsha_longitude": 178.91161005448157
+            "amsha_index": 1,
+            "amsha_longitude": 45.493800228314285
           },
           "Uranus": {
-            "amsha_index": 7,
-            "amsha_longitude": 214.81533801809928
+            "amsha_index": 2,
+            "amsha_longitude": 81.397528191932
           },
           "Venus": {
-            "amsha_index": 8,
-            "amsha_longitude": 255.75727703161647
+            "amsha_index": 4,
+            "amsha_longitude": 122.33946720544918
           }
         }
       },
       "60": {
         "amsha": 60,
-        "lagna_sign": 5,
+        "lagna_sign": 8,
         "planets": {
           "Chiron": {
-            "amsha_index": 9,
-            "amsha_longitude": 282.1051894687571
+            "amsha_index": 0,
+            "amsha_longitude": 15.269569816427975
           },
           "Earth": {
-            "amsha_index": 0,
-            "amsha_longitude": 27.82322010896314
+            "amsha_index": 4,
+            "amsha_longitude": 120.98760045662857
           },
           "Jupiter": {
-            "amsha_index": 1,
-            "amsha_longitude": 30.303270019107003
+            "amsha_index": 4,
+            "amsha_longitude": 123.46765036677607
           },
           "Ketu": {
-            "amsha_index": 7,
-            "amsha_longitude": 236.83561965233093
+            "amsha_index": 11,
+            "amsha_longitude": 330.0
           },
           "Mars": {
-            "amsha_index": 9,
-            "amsha_longitude": 276.70348353619556
+            "amsha_index": 0,
+            "amsha_longitude": 9.86786388386463
           },
           "Mercury": {
-            "amsha_index": 4,
-            "amsha_longitude": 124.94228133738943
+            "amsha_index": 7,
+            "amsha_longitude": 218.10666168505486
           },
           "Moon": {
-            "amsha_index": 0,
-            "amsha_longitude": 25.619545953912166
+            "amsha_index": 3,
+            "amsha_longitude": 118.7839263015776
           },
           "Neptune": {
-            "amsha_index": 2,
-            "amsha_longitude": 64.60008244473647
+            "amsha_index": 5,
+            "amsha_longitude": 157.76446279240554
           },
           "Pluto": {
-            "amsha_index": 10,
-            "amsha_longitude": 316.7467363742435
+            "amsha_index": 1,
+            "amsha_longitude": 49.91111672191255
           },
           "Rahu": {
-            "amsha_index": 7,
-            "amsha_longitude": 236.83561965233093
+            "amsha_index": 11,
+            "amsha_longitude": 330.0
           },
           "Saturn": {
-            "amsha_index": 4,
-            "amsha_longitude": 127.85999308219107
+            "amsha_index": 7,
+            "amsha_longitude": 221.0243734298565
           },
           "Sun": {
-            "amsha_index": 0,
-            "amsha_longitude": 27.82322010896314
+            "amsha_index": 4,
+            "amsha_longitude": 120.98760045662857
           },
           "Uranus": {
-            "amsha_index": 3,
-            "amsha_longitude": 99.63067603619857
+            "amsha_index": 6,
+            "amsha_longitude": 192.795056383864
           },
           "Venus": {
-            "amsha_index": 6,
-            "amsha_longitude": 181.51455406323294
+            "amsha_index": 9,
+            "amsha_longitude": 274.67893441089836
           }
         }
       },
       "7": {
         "amsha": 7,
-        "lagna_sign": 6,
+        "lagna_sign": 4,
         "planets": {
           "Chiron": {
-            "amsha_index": 5,
-            "amsha_longitude": 168.41227210468844
+            "amsha_index": 3,
+            "amsha_longitude": 113.28144981191645
           },
           "Earth": {
-            "amsha_index": 3,
-            "amsha_longitude": 114.74604234604567
+            "amsha_index": 1,
+            "amsha_longitude": 59.61522005327333
           },
           "Jupiter": {
-            "amsha_index": 3,
-            "amsha_longitude": 97.03538150222914
+            "amsha_index": 1,
+            "amsha_longitude": 41.904559209457375
           },
           "Ketu": {
-            "amsha_index": 1,
-            "amsha_longitude": 55.13082229277211
+            "amsha_index": 0,
+            "amsha_longitude": 0.0
           },
           "Mars": {
-            "amsha_index": 11,
-            "amsha_longitude": 347.78207307922276
+            "amsha_index": 9,
+            "amsha_longitude": 292.6512507864513
           },
           "Mercury": {
-            "amsha_index": 4,
-            "amsha_longitude": 138.07659948936225
+            "amsha_index": 2,
+            "amsha_longitude": 82.94577719658946
           },
           "Moon": {
-            "amsha_index": 3,
-            "amsha_longitude": 90.48894702795656
+            "amsha_index": 1,
+            "amsha_longitude": 35.35812473518422
           },
           "Neptune": {
-            "amsha_index": 0,
-            "amsha_longitude": 5.036676285219528
+            "amsha_index": 10,
+            "amsha_longitude": 309.90585399244765
           },
           "Pluto": {
-            "amsha_index": 11,
-            "amsha_longitude": 334.4537859103284
+            "amsha_index": 9,
+            "amsha_longitude": 279.3229636175565
           },
           "Rahu": {
-            "amsha_index": 7,
-            "amsha_longitude": 235.13082229277188
+            "amsha_index": 6,
+            "amsha_longitude": 180.0
           },
           "Saturn": {
-            "amsha_index": 1,
-            "amsha_longitude": 54.41699919292205
+            "amsha_index": 11,
+            "amsha_longitude": 359.28617690015017
           },
           "Sun": {
-            "amsha_index": 9,
-            "amsha_longitude": 294.7460423460461
+            "amsha_index": 7,
+            "amsha_longitude": 239.61522005327333
           },
           "Uranus": {
-            "amsha_index": 10,
-            "amsha_longitude": 327.12357887088956
+            "amsha_index": 9,
+            "amsha_longitude": 271.9927565781177
           },
           "Venus": {
-            "amsha_index": 2,
-            "amsha_longitude": 60.676697974044146
+            "amsha_index": 0,
+            "amsha_longitude": 5.545875681271809
           }
         }
       },
       "9": {
         "amsha": 9,
-        "lagna_sign": 5,
+        "lagna_sign": 6,
         "planets": {
           "Chiron": {
-            "amsha_index": 2,
-            "amsha_longitude": 70.81577842031334
+            "amsha_index": 3,
+            "amsha_longitude": 102.79043547246397
           },
           "Earth": {
-            "amsha_index": 3,
-            "amsha_longitude": 104.67348301634433
+            "amsha_index": 4,
+            "amsha_longitude": 136.64814006849406
           },
           "Jupiter": {
-            "amsha_index": 11,
-            "amsha_longitude": 339.04549050286596
+            "amsha_index": 0,
+            "amsha_longitude": 11.020147555016365
           },
           "Ketu": {
-            "amsha_index": 0,
-            "amsha_longitude": 28.025342947849595
+            "amsha_index": 2,
+            "amsha_longitude": 60.0
           },
           "Mars": {
-            "amsha_index": 8,
-            "amsha_longitude": 250.00552253042952
+            "amsha_index": 9,
+            "amsha_longitude": 281.98017958257924
           },
           "Mercury": {
-            "amsha_index": 2,
-            "amsha_longitude": 83.24134220060796
+            "amsha_index": 3,
+            "amsha_longitude": 115.21599925275814
           },
           "Moon": {
-            "amsha_index": 5,
-            "amsha_longitude": 176.34293189308687
+            "amsha_index": 6,
+            "amsha_longitude": 208.31758894523637
           },
           "Neptune": {
-            "amsha_index": 9,
-            "amsha_longitude": 272.19001236671056
+            "amsha_index": 10,
+            "amsha_longitude": 304.16466941886074
           },
           "Pluto": {
-            "amsha_index": 4,
-            "amsha_longitude": 130.01201045613607
+            "amsha_index": 5,
+            "amsha_longitude": 161.9866675082867
           },
           "Rahu": {
-            "amsha_index": 6,
-            "amsha_longitude": 208.02534294784982
+            "amsha_index": 8,
+            "amsha_longitude": 240.0
           },
           "Saturn": {
-            "amsha_index": 11,
-            "amsha_longitude": 335.678998962328
+            "amsha_index": 0,
+            "amsha_longitude": 7.653656014478656
           },
           "Sun": {
-            "amsha_index": 9,
-            "amsha_longitude": 284.6734830163441
+            "amsha_index": 10,
+            "amsha_longitude": 316.6481400684943
           },
           "Uranus": {
-            "amsha_index": 7,
-            "amsha_longitude": 223.4446014054297
+            "amsha_index": 8,
+            "amsha_longitude": 255.41925845757896
           },
           "Venus": {
-            "amsha_index": 11,
-            "amsha_longitude": 343.72718310948494
+            "amsha_index": 0,
+            "amsha_longitude": 15.701840161634664
           }
         }
       }

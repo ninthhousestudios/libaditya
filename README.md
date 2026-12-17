@@ -370,7 +370,7 @@ svamsha = chart.varga(9).signs()[ak.sign()]
 correspond to signs 1-12. This is true regardless of the system we are using. The system
 is set by the ```sysflg``` and by the ```circle=Circle```. ```sysflg``` can be tropical
 or sidereal (footnote: some others that aren't well implemeneted yet, e.g., helio, bary,
-draconic, true sidereal) ```circle=Circle.ZODIAC``` or ```circle=Circle.ADITYA```. In
+true sidereal) ```circle=Circle.ZODIAC``` or ```circle=Circle.ADITYA```. In
 the former, sign 1 = Aries (whether tropical or sidereal). In the later, sign 1 = Dhata,
 which is at 330 tropical ecliptic longitude.
 

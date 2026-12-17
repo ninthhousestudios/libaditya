@@ -44,7 +44,7 @@ class Longitude:
     longitude is a base floating point reference longitude already in whatever system you prefer
 
     note: this class does NOT deal with tropical, sidereal, heliocentric, topocentric, etc.
-    (..though it may at some pont deal with draconic?)
+    draconic longitudes are already measured from the node when they get here
 
     it DOES however deal with whether something is referenced to the Aditya Circle or the Zodiac Circle
     it also has to do with what varga, or "amsha" as the number itself is called, the longitude is referenced for
@@ -171,12 +171,19 @@ class Longitude:
 
     def get_rahu(self) -> float:
         """
-        return float of rahus "ecliptic_longitude"
+        in a draconic chart, the tropical longitude of Rahu, which is what its
+        longitudes are measured from; 0 in every other system
         """
-        if self.context.sysflg == const.DRAC:
-            return swe.calc_ut(self.jd, self.context.node_swe_id())[0][0]
-        else:
-            return 0
+        return self.context.draconic_node()
+
+    def undraconic_longitude(self) -> float:
+        """
+        ecliptic longitude with the draconic shift taken back out, i.e., tropical
+        in a draconic chart; in every other system it is the ecliptic longitude
+        """
+        if self.context.sysflg != const.DRAC:
+            return self.ecliptic_longitude()
+        return (self.ecliptic_longitude() + self.context.draconic_node()) % 360
 
     def in_sign_longitude(self) -> str:
         if self.context.toround[0]:

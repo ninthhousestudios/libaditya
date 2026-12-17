@@ -105,7 +105,7 @@ class FixedStar(CelestialObject, Longitude):
     ):
         self.context = context
         self.system = self.context.sysflg
-        self.sysflg = self.system | swe.FLG_SPEED
+        self.sysflg = self.context.swe_sysflg() | swe.FLG_SPEED
         self._other_names = ""
         self._swe_string = swe_string
         # swe_id is the nomenclature name of the star
@@ -183,7 +183,7 @@ class FixedStar(CelestialObject, Longitude):
     def init_coords(self):
         loc = self.context.location.swe_location()
         # the if statements are returnless statements that initialize swe
-        # sysflg is definited in __init__; it is self.system + swe.FLG_SPEED
+        # sysflg is definited in __init__; it is context.swe_sysflg() + swe.FLG_SPEED
         # so that we always get the speed
         if self.system == const.SID:
             # will need to add custom ayanamsas here
@@ -196,13 +196,13 @@ class FixedStar(CelestialObject, Longitude):
         if self.system == (const.SID | const.TOPO):
             apply_sid_mode(self.ayanamsa())
             swe.set_topo(loc[0], loc[1], loc[2])
-        if self.sysflg < 0:
-            # draconic: not a swe flag, so ask for no flags (and get no speeds)
-            return swe.fixstar2_ut(self.swe_id(), self.context.timeJD.jd_number(), 0)
         coords, name, retflags = swe.fixstar2_ut(
             self.swe_id(), self.context.timeJD.jd_number(), self.sysflg
         )
-        return (*coords[:5], self._geometric_distance_speed()), name, retflags
+        coords = (*coords[:5], self._geometric_distance_speed())
+        if self.system == const.DRAC:
+            coords = utils.shift_coords(coords, -self.context.draconic_node())
+        return coords, name, retflags
 
     def _geometric_distance_speed(self):
         """
@@ -270,6 +270,8 @@ class FixedStar(CelestialObject, Longitude):
             print("Stellarium not available...")
             return
         self.long = info["elong"]
+        if self.system == const.DRAC:
+            self.long = (self.long - self.context.draconic_node()) % 360
         self.lat = info["elat"]
         try:
             self.dist = info["distance-ly"]
