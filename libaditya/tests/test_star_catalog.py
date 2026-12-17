@@ -64,5 +64,28 @@ def test_spica_is_the_same_star_by_every_name(name):
     assert star._declination == pytest.approx(-11.161, abs=0.5)
 
 
-def test_spica_magnitude():
-    assert FixedStar("alfVir").magnitude() == 0.97
+@pytest.mark.parametrize(
+    "name, swe_builtin_id, catalog_id, magnitude",
+    [
+        ("Spica", "alVir", "alfVir", 0.97),
+        ("Revati", "zePsc", "zetPsc", 5.187),
+        ("Pushya", "deCnc", "delCnc", 3.94),
+    ],
+)
+def test_built_in_stars_resolve_to_the_catalog(
+    name, swe_builtin_id, catalog_id, magnitude
+):
+    by_id = FixedStar(catalog_id)
+    by_name = FixedStar(name, by_id.context)
+    assert by_name.name() == name
+    for star in (by_name, FixedStar(swe_builtin_id, by_id.context)):
+        assert star.swe_id().lstrip(",") == catalog_id
+        assert (star.long, star.dist_speed) == (by_id.long, by_id.dist_speed)
+        assert star.magnitude() == magnitude
+        assert star.rise().jd_number() == by_id.rise().jd_number()
+
+
+def test_every_built_in_id_maps_to_a_catalog_id():
+    ids = {fields[1] for _, fields in catalog()}
+    assert set(const.swe_builtin_star_ids.values()) <= ids
+    assert not set(const.swe_builtin_star_ids) & ids

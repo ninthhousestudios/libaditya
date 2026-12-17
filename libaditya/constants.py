@@ -28,6 +28,16 @@ from libaditya import utils
 base_path = os.path.dirname(os.path.realpath(__file__))
 ephe_path = base_path + "/ephe/"
 stars_file = ephe_path + "sefstars.txt"
+
+# a few stars are built into swe, under swe's own nomenclature names, and swe
+# answers with those even though our sefstars.txt spells the names out in full
+# swe's name -> the name in our sefstars.txt
+swe_builtin_star_ids = {
+    "alVir": "alfVir",  # Spica
+    "zePsc": "zetPsc",  # Revati
+    "deCnc": "delCnc",  # Pushya
+    "laSco": "lamSco",  # Mula
+}
 # themes are for drawing hd and sbc charts
 theme_path = base_path + "/draw/themes/"
 hd_default_theme = theme_path + "default-theme.hd"

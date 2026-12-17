@@ -41,6 +41,8 @@ def correct_nomen_name(swe_id):
     if "," in swe_id:
         # remove initial comma if there
         swe_id = swe_id[1:]
+    # swe's own name for a star that our sefstars.txt calls something else
+    swe_id = const.swe_builtin_star_ids.get(swe_id, swe_id)
     # the next lines transform a Flamsteed designation of Namennn to nnnName, where there are 1-3 n's in [0,9]
     #    if swe_id[-3:].isnumeric():
     #        return ","+swe_id[-3:]+swe_id[:-3]
@@ -125,6 +127,7 @@ class FixedStar(CelestialObject, Longitude):
             # done with this __init__
             return
         self._swe_id = correct_nomen_name(swe_id)
+        builtin_name = None
         try:
             # if it works, the swe_id is valid
             swe.fixstar2_ut(self._swe_id, self.context.timeJD.jd_number())
@@ -132,6 +135,14 @@ class FixedStar(CelestialObject, Longitude):
             # if not, assume it is a search
             # so remove "," from beginning, add "%" to end for wildcard
             self._swe_id = self._swe_id[1:] + "%"
+            name, found_id = swe.fixstar2_ut(
+                self._swe_id, self.context.timeJD.jd_number()
+            )[1].split(",")
+            if found_id in const.swe_builtin_star_ids:
+                # swe used its built-in record; use the one in sefstars.txt instead,
+                # but keep the name that was searched for
+                builtin_name = name
+                self._swe_id = const.swe_builtin_star_ids[found_id]
         # self._coords is a 6-tuple
         # will be unpacked into FixedStar.longitude(), etc., for each value in the tuple
         (
@@ -148,6 +159,8 @@ class FixedStar(CelestialObject, Longitude):
         ) = self.init_coords()
         self.dist_ly = 0  # convert self.dist in AUs to LYs
         self._name, self.returned_swe_id = self._name.split(",")
+        if builtin_name is not None:
+            self._name = builtin_name
         (
             self._right_ascension,
             self._declination,
