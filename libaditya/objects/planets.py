@@ -2177,6 +2177,7 @@ class Planets:
     def mkheader(self):
         header = f"{self.sysflgstr} coordinates\n"
         header += f"{const.circle_name(self.context.circle)}\n"
+        header += utils.node_header(self.context)
         if self.system == swe.FLG_SIDEREAL:
             # for sidereal signs we actually use swisseph 36
             # dhruva equatorial is only for nakshatras

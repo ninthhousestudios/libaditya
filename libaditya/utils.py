@@ -467,6 +467,11 @@ def set_swe_sidereal_mode(ayanamsa):
     apply_sid_mode(ayanamsa)
 
 
+def node_header(context):
+    """Header line naming the lunar node; empty for the default true node."""
+    return "Mean lunar node\n" if context.node_type == "mean" else ""
+
+
 def mkheader(obj):
     header = ""
     header += f"{obj.context.name}\n"
@@ -474,6 +479,7 @@ def mkheader(obj):
     header += f"{obj.sysflgstr} coordinates\n"
     header += f"{const.circle_name(obj.context.circle)}\n"
     header += f"House system {swe.house_name(obj.context.hsys.encode())}\n"
+    header += node_header(obj.context)
     digplace = "rashi" if obj.context.rashi_temporary_friendships else "varga"
     header += f"Dignities based on {digplace}\n"
     header += f"{obj.context.rashi_aspects} rashi aspects\n"

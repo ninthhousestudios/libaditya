@@ -143,9 +143,6 @@ TODO:
     Planet.nod_aps_ut()
 
 #
-add Mean Node option
-
-#
 devanagari output in terminal
 
 greek names?

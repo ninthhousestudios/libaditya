@@ -18,6 +18,7 @@
 #    You should have received a copy of the GNU Affero General Public License
 #    along with libaditya.  If not, see <https://www.gnu.org/licenses/>.
 
+from libaditya import utils
 from libaditya import _swe as swe
 
 from libaditya import constants as const
@@ -325,6 +326,7 @@ class Nakshatras:
     def mkheader_Planets(self):
         header = "Nakshatras of the planets:\n"
         header += f"{self.context.timeJD}\n"
+        header += utils.node_header(self.context)
         header += f"using {const.ayanamsa_name(self.context.ayanamsa)} ayanamsa\n"
         return header
 

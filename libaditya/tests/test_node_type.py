@@ -4,8 +4,8 @@
 
 The default must leave every output bit for bit as it was (true node). With
 "mean", Rahu must be Swiss Ephemeris' MEAN_NODE in every frame, Ketu its exact
-antipode, and everything derived from Rahu's position (vargas, nakshatra,
-draconic zero point) must follow.
+antipode, and everything derived from Rahu's position (vargas, nakshatra) must
+follow. Printed headers name the mean node.
 """
 
 from dataclasses import fields, replace
@@ -38,7 +38,12 @@ def _mean_tropical(jd):
 def _snapshot(chart):
     """Every number a node change could move, for every graha, in several frames."""
     out = []
-    frames = [chart, chart.tropical(), chart.sidereal(ayanamsa=1), chart.sidereal(ayanamsa=99)]
+    frames = [
+        chart,
+        chart.tropical(),
+        chart.sidereal(ayanamsa=1),
+        chart.sidereal(ayanamsa=99),
+    ]
     for frame in frames:
         for amsha in (1, 3, 9, 60):
             varga = frame.rashi() if amsha == 1 else frame.varga(amsha)
@@ -56,7 +61,6 @@ def _snapshot(chart):
                         planet.dignity(),
                     )
                 )
-    out.append(("draconic", chart.draconic().rashi().planets().sun().ecliptic_longitude()))
     return out
 
 
@@ -67,7 +71,9 @@ def test_default_is_true_node():
 
 def test_new_field_is_last_so_positional_construction_still_works():
     assert [f.name for f in fields(EphContext)][-1] == "node_type"
-    positional = EphContext("x", JulianDay(JD_PARTS, 0), Location(), const.ECL, 1, 98, "C")
+    positional = EphContext(
+        "x", JulianDay(JD_PARTS, 0), Location(), const.ECL, 1, 98, "C"
+    )
     assert positional.node_type == "true"
 
 
@@ -87,7 +93,9 @@ def test_default_rahu_is_swiss_true_node():
     rahu = Chart(_context(circle=Circle.ZODIAC)).rashi().planets().rahu()
     jd = rahu.context.timeJD.jd
     assert rahu.pnumber == swe.TRUE_NODE
-    assert rahu.ecliptic_longitude() == swe.calc_ut(jd, swe.TRUE_NODE, swe.FLG_SPEED)[0][0]
+    assert (
+        rahu.ecliptic_longitude() == swe.calc_ut(jd, swe.TRUE_NODE, swe.FLG_SPEED)[0][0]
+    )
 
 
 def test_mean_rahu_tropical():
@@ -121,13 +129,20 @@ def test_mean_rahu_vedanga():
 
 @pytest.mark.parametrize("node_type", ["true", "mean"])
 def test_ketu_is_exact_antipode(node_type):
-    for chart in (Chart(_context(node_type=node_type)), Chart(_context(node_type=node_type)).sidereal(ayanamsa=1)):
+    for chart in (
+        Chart(_context(node_type=node_type)),
+        Chart(_context(node_type=node_type)).sidereal(ayanamsa=1),
+    ):
         planets = chart.rashi().planets()
         rahu, ketu = planets.rahu(), planets.ketu()
         assert ketu.pnumber == rahu.pnumber
-        assert ketu.ecliptic_longitude() == pytest.approx((rahu.ecliptic_longitude() + 180) % 360, abs=1e-9)
+        assert ketu.ecliptic_longitude() == pytest.approx(
+            (rahu.ecliptic_longitude() + 180) % 360, abs=1e-9
+        )
         assert ketu.declination() == pytest.approx(-rahu.declination(), abs=1e-9)
-        assert ketu.right_ascension() == pytest.approx((rahu.right_ascension() + 180) % 360, abs=1e-9)
+        assert ketu.right_ascension() == pytest.approx(
+            (rahu.right_ascension() + 180) % 360, abs=1e-9
+        )
         assert (rahu.list_index(), ketu.list_index()) == (7, 8)
         assert (rahu.number(), ketu.number()) == (8, 9)
         assert (rahu.identity(), ketu.identity()) == ("Rahu", "Ketu")
@@ -140,9 +155,13 @@ def test_mean_navamsa_follows_the_mean_longitude():
     # continuous navamsa: each 3 deg 20 min of the zodiac is the next sign from Aries
     expected_sign = int(mean * 9 / 30) % 12 + 1
     assert rahu9.sign() == expected_sign
-    assert rahu9.amsha_raw_in_sign_longitude() == pytest.approx((mean * 9) % 30, abs=1e-3)
+    assert rahu9.amsha_raw_in_sign_longitude() == pytest.approx(
+        (mean * 9) % 30, abs=1e-3
+    )
     ketu9 = chart.varga(9).planets().ketu()
-    assert ketu9.amsha_raw_in_sign_longitude() == pytest.approx((((mean + 180) % 360) * 9) % 30, abs=1e-3)
+    assert ketu9.amsha_raw_in_sign_longitude() == pytest.approx(
+        (((mean + 180) % 360) * 9) % 30, abs=1e-3
+    )
 
 
 def test_mean_nakshatra_follows_the_mean_longitude():
@@ -156,13 +175,31 @@ def test_mean_nakshatra_follows_the_mean_longitude():
     assert ketu.nakshatra().index() == int(((sid + 180) % 360) // size)
 
 
-def test_draconic_reference_node_follows_node_type():
-    """Longitude.get_rahu (the draconic zero point) reads the context's node"""
+def test_get_rahu_follows_node_type():
+    """Longitude.get_rahu reads the context's node.
+
+    It only answers in a draconic context, hence draconic() here. This says
+    nothing about draconic positions: Chart.draconic() does not use get_rahu and
+    currently returns tropical longitudes whatever the node_type.
+    """
     mean = Chart(_context(node_type="mean")).draconic().rashi().planets().sun()
     true = Chart(_context()).draconic().rashi().planets().sun()
     jd = mean.context.timeJD.jd
     assert mean.get_rahu() == pytest.approx(_mean_tropical(jd), abs=1e-9)
-    assert true.get_rahu() == pytest.approx(swe.calc_ut(jd, swe.TRUE_NODE)[0][0], abs=1e-9)
+    assert true.get_rahu() == pytest.approx(
+        swe.calc_ut(jd, swe.TRUE_NODE)[0][0], abs=1e-9
+    )
+
+
+def test_headers_name_only_the_mean_node():
+    def headers(**kwargs):
+        rashi = Chart(_context(**kwargs)).rashi()
+        planets = rashi.planets()
+        return [rashi.mkheader(), planets.mkheader(), planets.nakshatras().mkheader()]
+
+    for mean, default in zip(headers(node_type="mean"), headers()):
+        assert "Mean lunar node\n" in mean
+        assert mean.replace("Mean lunar node\n", "") == default
 
 
 def test_mean_node_propagates_through_bodygraph():
