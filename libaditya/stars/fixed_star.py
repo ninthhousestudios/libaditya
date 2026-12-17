@@ -183,11 +183,36 @@ class FixedStar(CelestialObject, Longitude):
         if self.system == (const.SID | const.TOPO):
             apply_sid_mode(self.ayanamsa())
             swe.set_topo(loc[0], loc[1], loc[2])
+        if self.sysflg < 0:
+            # draconic: not a swe flag, so ask for no flags (and get no speeds)
+            return swe.fixstar2_ut(self.swe_id(), self.context.timeJD.jd_number(), 0)
+        coords, name, retflags = swe.fixstar2_ut(
+            self.swe_id(), self.context.timeJD.jd_number(), self.sysflg
+        )
+        return (*coords[:5], self._geometric_distance_speed()), name, retflags
+
+    def _geometric_distance_speed(self):
+        """
+        radial velocity of the star relative to the observer, in AU/day
+
+        the distance speed swe returns by default is differenced from positions at the
+        star's full distance while correcting for light deflection and aberration; that
+        leaves rounding noise which grows with distance and swamps the real value for
+        far stars (SgrA*). neither correction changes the distance, so leave them out.
+        J2000 and NONUT are needed too: rotating to the equator of date adds error again
+        """
+        observer = self.sysflg & (const.HELIO | const.BARY | const.TOPO)
         return swe.fixstar2_ut(
             self.swe_id(),
             self.context.timeJD.jd_number(),
-            self.sysflg if self.sysflg >= 0 else 0,
-        )
+            observer
+            | swe.FLG_SPEED
+            | swe.FLG_NOABERR
+            | swe.FLG_NOGDEFL
+            | swe.FLG_J2000
+            | swe.FLG_NONUT
+            | swe.FLG_EQUATORIAL,
+        )[0][5]
 
     def __eq__(self, fs2):
         """
