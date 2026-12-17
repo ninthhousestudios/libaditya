@@ -50,8 +50,15 @@ jobs:
       - uses: astral-sh/setup-uv@v6
         with:
           python-version: ${{ matrix.python }}
+      # pyswisseph has no wheels past cp311, so 3.12+ compile it here. If the
+      # compiler targets a CPU with FMA it fuses a*b+c, which rounds once instead
+      # of twice and moves speeds and eclipse times past the golden tolerance.
+      # CFLAGS replaces the interpreter's defaults, so -O3 has to be restated.
       - name: Install the built wheel
+        env:
+          CFLAGS: -O3 -DNDEBUG -ffp-contract=off
         run: |
+          echo "compiler target: $(gcc -Q --help=target | grep -- '-march=  ') CPPFLAGS=${CPPFLAGS:-}"
           uv venv
           uv pip install "$(ls dist/*.whl)[all]" pytest
       # run from an empty directory so nothing resolves against a source tree
