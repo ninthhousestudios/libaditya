@@ -57,6 +57,11 @@ def correct_nomen_name(swe_id):
     return "," + swe_id
 
 
+def apply_star_sid_mode(ayanamsa):
+    """apply_sid_mode with the 98->36 remap that planets and cusps also make"""
+    apply_sid_mode(36 if ayanamsa == 98 else ayanamsa)
+
+
 # if you want a Stellarium star
 # include "st:" at the beginning of swe_id
 # and pass "rc", a stars.stellarium.stellarium.Stellarium instance, which is the connection to Stellarium
@@ -185,23 +190,27 @@ class FixedStar(CelestialObject, Longitude):
         # the if statements are returnless statements that initialize swe
         # sysflg is definited in __init__; it is context.swe_sysflg() + swe.FLG_SPEED
         # so that we always get the speed
-        if self.system == const.SID:
-            # will need to add custom ayanamsas here
-            if self.ayanamsa() == 98:
-                self._ayanamsa = 36
-            if self.ayanamsa() == 97:
-                utils.set_swe_true_sidereal_ayanamsa()
-        if self.system == const.TOPO:
-            swe.set_topo(loc[0], loc[1], loc[2])
-        if self.system == (const.SID | const.TOPO):
-            apply_sid_mode(self.ayanamsa())
+        sysflg = self.sysflg
+        offset = None
+        if self.system == const.SID or self.system == (const.SID | const.TOPO):
+            if self.ayanamsa() in (99, 100):
+                # Vedanga Jyotisha has no swe sid mode: calculate tropical and
+                # shift, as Planet and Cusps do
+                sysflg &= ~swe.FLG_SIDEREAL
+                offset = utils.vedanga_ecliptic_aval(self.context.timeJD.jd_number())
+            else:
+                # swe keeps the last sid mode set on this thread, so always set ours
+                apply_star_sid_mode(self.ayanamsa())
+        if self.system == const.TOPO or self.system == (const.SID | const.TOPO):
             swe.set_topo(loc[0], loc[1], loc[2])
         coords, name, retflags = swe.fixstar2_ut(
-            self.swe_id(), self.context.timeJD.jd_number(), self.sysflg
+            self.swe_id(), self.context.timeJD.jd_number(), sysflg
         )
         coords = (*coords[:5], self._geometric_distance_speed())
         if self.system == const.DRAC:
-            coords = utils.shift_coords(coords, -self.context.draconic_node())
+            offset = -self.context.draconic_node()
+        if offset is not None:
+            coords = utils.shift_coords(coords, offset)
         return coords, name, retflags
 
     def _geometric_distance_speed(self):

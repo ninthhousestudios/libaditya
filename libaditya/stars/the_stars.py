@@ -36,7 +36,7 @@ from libaditya import _swe as swe
 
 from libaditya.objects import EphContext, Planet
 
-from .fixed_star import correct_nomen_name
+from .fixed_star import apply_star_sid_mode, correct_nomen_name
 from .fixed_star import FixedStar
 from .utilities import *
 
@@ -637,6 +637,9 @@ class TheStars:
         if not "," in pattern:
             # then they are searching a traditional name, so include wildcard
             pattern = f"{pattern}%"
+        if bitflags & swe.FLG_SIDEREAL:
+            # swe would otherwise use the last sid mode set on this thread
+            apply_star_sid_mode(self.context.ayanamsa)
         information, name, retflags = swe.fixstar2_ut(
             pattern, self.context.timeJD.jd_number(), bitflags
         )
